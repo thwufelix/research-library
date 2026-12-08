@@ -136,8 +136,9 @@
   }
   function card(p, opts = {}) {
     const tc = tcolor(p.topics[0]);
-    const summary = p.summary
-      ? `<p class="summary clamp">${esc(p.summary)}</p>`
+    const blurb = p.abstract ? p.abstract.replace(/\n\n/g, " ") : p.summary;
+    const summary = blurb
+      ? `<p class="summary clamp">${esc(blurb)}</p>`
       : `<p class="summary empty">${esc(p.relevance || "No summary yet.")}</p>`;
     return `<article class="card" style="--tc:${tc}">
       <h2>${p.priority ? '<span class="star" title="Priority: cancer screening">★</span>' : ""}<a href="#/p/${esc(p.id)}">${esc(p.title)}</a></h2>
@@ -181,6 +182,20 @@
       .filter(x => x.s >= 2).sort((a, b) => b.s - a.s || b.o.added.localeCompare(a.o.added)).slice(0, 5).map(x => x.o);
   }
 
+  function abstractBlock(p) {
+    if (p.abstract) {
+      const paras = p.abstract.split(/\n\n+/).map(t => {
+        const m = t.match(/^([A-Z][A-Za-z ,&\/-]{2,40}):\s+([\s\S]*)$/);
+        return m ? `<p><b>${esc(m[1])}:</b> ${esc(m[2])}</p>` : `<p>${esc(t)}</p>`;
+      }).join("");
+      return `<div class="abs-label">Original abstract · ${esc(p.license || "open access")}</div><div class="summary abstract">${paras}</div>`;
+    }
+    if (p.summary) {
+      return `<div class="abs-label">Summary by Claude${p.link ? ` · <a href="${esc(p.link)}" target="_blank" rel="noopener">original abstract ↗</a>` : ""}</div><p class="summary">${esc(p.summary)}</p>`;
+    }
+    return `<p class="summary empty">No summary yet for this paper.</p>`;
+  }
+
   function viewPaper(id) {
     document.body.dataset.view = "paper";
     $("#sidebar").style.display = "none";
@@ -193,7 +208,7 @@
         <div class="eyebrow">${esc(p.journal)}${p.pub_date ? " · " + esc(p.pub_date) : ""}</div>
         <h1>${p.priority ? '<span class="star">★</span>' : ""}${esc(p.title)}</h1>
         <div class="meta">${esc(p.authors)}</div>
-        ${p.summary ? `<p class="summary">${esc(p.summary)}</p>` : `<p class="summary empty">No summary yet for this paper (added before summaries were collected).</p>`}
+        ${abstractBlock(p)}
         ${p.link ? `<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Open full text ↗</a>` : ""}
         <dl class="kv">
           ${p.design ? `<dt>Design</dt><dd>${esc(p.design)}</dd>` : ""}
@@ -283,7 +298,7 @@
       META = j.meta || {};
       DATA = (j.papers || []).map(p => {
         ["topics", "hsr", "methods", "populations", "countries", "data_sources"].forEach(k => (p[k] = p[k] || []));
-        p._hay = [p.title, p.summary, p.authors, p.journal, p.relevance, p.design,
+        p._hay = [p.title, p.summary, p.abstract, p.authors, p.journal, p.relevance, p.design,
           ...p.topics, ...p.hsr, ...p.methods, ...p.populations, ...p.countries, ...p.data_sources].join(" ").toLowerCase();
         return p;
       });
