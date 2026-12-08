@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health Econ Research Library</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231F3A5F'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Georgia'>R</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">R</span>
+      <span class="brand-text"><strong>Research Library</strong><small>Health economics &amp; health services research</small></span>
+    </a>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search titles, summaries, authors…" autocomplete="off">
+    </div>
+    <button id="filtersBtn" class="filters-btn" type="button">Filters</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" class="sidebar" aria-label="Filters">
+    <div class="sidebar-head">
+      <span>Filter by label</span>
+      <button id="clearAll" type="button" class="link-btn">Clear all</button>
+    </div>
+    <div id="facets"></div>
+  </aside>
+
+  <main id="main" class="main">
+    <div id="view"></div>
+  </main>
+</div>
+
+<footer class="foot">
+  <span id="footMeta"></span>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

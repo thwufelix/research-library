@@ -1,0 +1,53 @@
+name: Deploy research library to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate library data
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          d = json.load(open("site/data/library.json", encoding="utf-8"))
+          papers = d["papers"]
+          ids = [p["id"] for p in papers]
+          assert len(ids) == len(set(ids)), "duplicate paper IDs"
+          for p in papers:
+              assert p.get("title"), f"{p.get('id')} has no title"
+          print(f"OK: {len(papers)} papers, generated {d['meta'].get('generated')}")
+          EOF
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

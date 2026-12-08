@@ -1,0 +1,4523 @@
+{
+ "meta": {
+  "generated": "2026-12-08 04:19",
+  "count": 141,
+  "topics": [
+   "Cancer Screening & Decision Modeling",
+   "Health Econ & Cost-Effectiveness",
+   "Health Inequality & Disparities",
+   "Mental Health",
+   "Causal Inference & Econometrics",
+   "Behavioral & Experimental (Health)",
+   "Telehealth & Digital Health",
+   "WTP & Preference Elicitation"
+  ],
+  "vocab": {
+   "methods": [
+    "Difference-in-differences",
+    "Synthetic control",
+    "Event study",
+    "Regression discontinuity",
+    "Instrumental variables",
+    "Natural / quasi-experiment",
+    "Interrupted time series",
+    "RCT / field experiment",
+    "Lab / survey experiment",
+    "Panel / fixed effects",
+    "GMM / dynamic panel",
+    "Cost-effectiveness analysis",
+    "Decision / simulation model",
+    "Discrete choice / conjoint",
+    "Structural model",
+    "Theoretical model",
+    "Machine learning",
+    "Cohort study",
+    "Cross-sectional / survey",
+    "Systematic / scoping review",
+    "Qualitative / mixed methods",
+    "Study protocol",
+    "Descriptive trends"
+   ],
+   "countries": [
+    "United States",
+    "Taiwan",
+    "China",
+    "Japan",
+    "South Korea",
+    "Hong Kong",
+    "Singapore",
+    "India",
+    "Bangladesh",
+    "Pakistan",
+    "Indonesia",
+    "Vietnam",
+    "Thailand",
+    "Philippines",
+    "United Kingdom",
+    "Canada",
+    "Australia",
+    "New Zealand",
+    "Germany",
+    "France",
+    "Netherlands",
+    "Sweden",
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Italy",
+    "Spain",
+    "Switzerland",
+    "Türkiye",
+    "Israel",
+    "Brazil",
+    "Mexico",
+    "Chile",
+    "Colombia",
+    "Peru",
+    "Nigeria",
+    "Kenya",
+    "Zambia",
+    "Uganda",
+    "Ghana",
+    "South Africa",
+    "Ethiopia",
+    "Tanzania",
+    "Malawi",
+    "Rwanda",
+    "LMICs (multi-country)",
+    "Multi-country"
+   ],
+   "populations": [
+    "Older adults",
+    "Children & adolescents",
+    "Women & maternal",
+    "Cancer patients & survivors",
+    "Low-income",
+    "Racial & ethnic minorities",
+    "Sexual & gender minorities",
+    "People with disabilities",
+    "Health workers & physicians",
+    "Rural populations",
+    "Veterans",
+    "Immigrants & refugees",
+    "Workers & labor force",
+    "Chronic disease patients",
+    "People with mental illness"
+   ],
+   "data_sources": [
+    "Medicare data",
+    "Medicaid data",
+    "Commercial claims",
+    "Taiwan NHI database",
+    "BRFSS",
+    "NHIS",
+    "MEPS",
+    "NHANES",
+    "HRS",
+    "PSID",
+    "ACS / Census",
+    "CPS",
+    "Vital statistics / birth records",
+    "EHR data",
+    "Cancer registry",
+    "All of Us",
+    "UK Biobank",
+    "Hospital discharge / admin data",
+    "Primary survey / trial data"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Cost & spending",
+    "Quality & safety",
+    "Health outcomes",
+    "Insurance & financing",
+    "Payment & reimbursement",
+    "Workforce",
+    "Delivery & organization",
+    "Prevention & screening",
+    "Equity",
+    "Pharmaceuticals",
+    "Policy evaluation",
+    "Digital health"
+   ]
+  }
+ },
+ "papers": [
+  {
+   "id": "R0141",
+   "added": "2026-12-05",
+   "title": "Prioritise Evidence, Equity, and Burden in Digital Health for Multimorbidity",
+   "authors": "Oluwabunmi Ogungbe, Jonathan Moore, Yvonne Commodore-Mensah, Lisa A Cooper",
+   "journal": "BMJ",
+   "group": "BMJ Group",
+   "pub_date": "December 3, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Digital health",
+    "Health outcomes",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth/digital healthcare combined with health equity/disparities in access to digital care",
+   "doi": "10.1136/bmj-2026-101461",
+   "link": "https://doi.org/10.1136/bmj-2026-101461"
+  },
+  {
+   "id": "R0140",
+   "added": "2026-12-05",
+   "title": "Patterns and Profiles of Mobile Health Use Willingness Among Patients With Diabetes: A Latent Class Analysis",
+   "authors": "Ting He, Yi Wang, Lili Zhou, Xiaoling Yang, Li Yuan, Rao Li, Jing Lv",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 4, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Utilization"
+   ],
+   "methods": [],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth/digital health — demand-side patient uptake/willingness analysis",
+   "doi": "10.1136/bmjopen-2026-122148",
+   "link": "https://doi.org/10.1136/bmjopen-2026-122148"
+  },
+  {
+   "id": "R0139",
+   "added": "2026-12-05",
+   "title": "A Study Protocol for Assessing RA Patients’ Preferences for Methotrexate Using a Probabilistic Threshold Technique",
+   "authors": "Karin Schölin Bywall, Anna Södergren, Jennifer Viberg Johansson",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 4, 2026 (study protocol)",
+   "topics": [
+    "WTP & Preference Elicitation"
+   ],
+   "hsr": [],
+   "methods": [
+    "Study protocol"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Willingness-to-pay/preference measurement methodology — probabilistic threshold technique for eliciting patient treatment-risk preferences",
+   "doi": "10.1136/bmjopen-2026-119617",
+   "link": "https://doi.org/10.1136/bmjopen-2026-119617"
+  },
+  {
+   "id": "R0138",
+   "added": "2026-12-05",
+   "title": "State Medicaid Nutrition Coverage and Food Insecurity Among US Adults With and Without Cancer",
+   "authors": "Hui G. Cheng, Livingstone Aduse-Poku, Matthew B. H. Ong, Cynthia J. Avila, Chelsey McGill, Robert A. Winn, Oxana Palesh, Susan Hong",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 4, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Policy evaluation",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Difference-in-differences",
+    "Panel / fixed effects"
+   ],
+   "populations": [
+    "Low-income",
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data",
+    "BRFSS"
+   ],
+   "priority": false,
+   "design": "Repeated cross-sectional difference-in-differences with state fixed effects; BRFSS 2022 vs 2024; 185,663 adults aged 18-64",
+   "summary": "The authors compare four states that added Medicaid coverage of nutrition-related services (Arizona, California, Massachusetts, New Jersey) with 19 control states plus DC, using BRFSS survey waves from 2022 and 2024. Across the full sample, coverage was not associated with lower food insecurity within two years. The one clear exception is Medicaid-insured cancer survivors, whose food insecurity fell by about 24 percentage points relative to controls (95% CI -40.2 to -7.8), or about 21 points after also adjusting for SNAP receipt. The authors warn that this subgroup estimate may not reflect a direct policy effect, given the short window, the modest survivor sample and a single-item food insecurity measure.",
+   "relevance": "Health inequality/disparities — Medicaid coverage policy and food insecurity, including the cancer population",
+   "doi": "10.1001/jamanetworkopen.2026.47263",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.47263"
+  },
+  {
+   "id": "R0137",
+   "added": "2026-12-05",
+   "title": "Hospital Closures and Medical Debt Burden in Alabama",
+   "authors": "Theodoros V. Giannouchos, Emma Sartin, Gregory Pavela, Hugh Roland, Kimberly Randall, Peter Ginter, Eric W. Ford",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 4, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Delivery & organization",
+    "Access",
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — financial consequence (medical debt) of hospital closures",
+   "doi": "10.1001/jamanetworkopen.2026.47424",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.47424"
+  },
+  {
+   "id": "R0136",
+   "added": "2026-12-05",
+   "title": "Racial and Geographic Inequities During Periods of Declining Drug Overdose Mortality Rates",
+   "authors": "Mathew V. Kiang, Antonino Polizzi, Corinne A. Riddell, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "December 4, 2026 (Original Investigation)",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Pharmaceuticals",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — racial and geographic gaps in mortality trends",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857292"
+  },
+  {
+   "id": "R0135",
+   "added": "2026-12-05",
+   "title": "Spending, Access, and Quality After Private Equity and Other For-Profit Behavioral Health Facility Acquisitions",
+   "authors": "Benjamin Thornburg, Matthew Eisenberg, Robert Tyler Braun, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "December 4, 2026 (Original Investigation)",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Access",
+    "Quality & safety",
+    "Delivery & organization",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health — economics/health-services-research angle on ownership change, spending, access, and quality at behavioral health facilities",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857293"
+  },
+  {
+   "id": "R0134",
+   "added": "2026-12-04",
+   "title": "Maternal Depression, Discipline, and Child Development in Indigenous and Non-Indigenous Mexican Households",
+   "authors": "Quezada-Sánchez AD, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Women & maternal",
+    "People with mental illness",
+    "Children & adolescents",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [
+    "Mexico"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health and health inequality — disparities in maternal mental health and child outcomes between Indigenous and non-Indigenous households",
+   "doi": "10.1136/bmjopen-2026-117419",
+   "link": "https://doi.org/10.1136/bmjopen-2026-117419"
+  },
+  {
+   "id": "R0133",
+   "added": "2026-12-04",
+   "title": "Prehospital Telestroke Consultation to Reduce Unnecessary Stroke Activations: A Trial Protocol",
+   "authors": "Croese T, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Utilization"
+   ],
+   "methods": [
+    "Study protocol"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth/telemedicine — prehospital telestroke consultation model and its effect on strokeactivation utilization",
+   "doi": "10.1136/bmjopen-2026-124461",
+   "link": "https://doi.org/10.1136/bmjopen-2026-124461"
+  },
+  {
+   "id": "R0132",
+   "added": "2026-12-04",
+   "title": "Productivity Costs of Depression: A Systematic Review and Meta-Analysis Protocol",
+   "authors": "Immendorf S, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending"
+   ],
+   "methods": [
+    "Systematic / scoping review",
+    "Study protocol"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health economics — productivity/economic burden of depression",
+   "doi": "10.1136/bmjopen-2026-128045",
+   "link": "https://doi.org/10.1136/bmjopen-2026-128045"
+  },
+  {
+   "id": "R0131",
+   "added": "2026-12-04",
+   "title": "Patient Safety Disparities Across Population Groups: A Scoping Review",
+   "authors": "Ocloo J, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Quality & safety",
+    "Equity"
+   ],
+   "methods": [
+    "Systematic / scoping review"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — gaps in patient safety and care quality across population groups",
+   "doi": "10.1136/bmjopen-2026-125157",
+   "link": "https://doi.org/10.1136/bmjopen-2026-125157"
+  },
+  {
+   "id": "R0130",
+   "added": "2026-12-04",
+   "title": "Effects of Eliminating Cost Sharing Under Japan’s Public Assistance Program on ServiceSpecific Dental Utilization: A Quasi-Experimental Study",
+   "authors": "Shiota C, Kusama T, Tamada Y, et al.",
+   "journal": "Health Policy",
+   "group": "Elsevier",
+   "pub_date": "December 1, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Insurance & financing",
+    "Utilization",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics and causal inference — quasi-experimental evaluation of a cost-sharing policy change on utilization",
+   "doi": "10.1016/j.healthpol.2026.105851",
+   "link": "https://doi.org/10.1016/j.healthpol.2026.105851"
+  },
+  {
+   "id": "R0129",
+   "added": "2026-12-04",
+   "title": "Health Workforce, Hospital Capacity and Hospital Activity After the 2023 Earthquakes in Türkiye: A Synthetic Difference-in-Differences Study",
+   "authors": "Aydın JC, Arslan DT, Zekioğlu A",
+   "journal": "Health Policy",
+   "group": "Elsevier",
+   "pub_date": "December 1, 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Workforce"
+   ],
+   "methods": [
+    "Synthetic control",
+    "Difference-in-differences"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "Türkiye"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Causal inference methods — synthetic difference-in-differences design applied to a healthsystem shock",
+   "doi": "10.1016/j.healthpol.2026.105852",
+   "link": "https://doi.org/10.1016/j.healthpol.2026.105852"
+  },
+  {
+   "id": "R0128",
+   "added": "2026-12-04",
+   "title": "Trends in Youth Mental Health Service Utilization, First Observed Publicly Funded System Contact, and Public Payer Expenditures in Alberta, Canada, 2010–2021: A Population-Based Study",
+   "authors": "Ibraimova L, Tran DT, Ohinmaa A",
+   "journal": "Health Policy",
+   "group": "Elsevier",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health — health services research/expenditure angle on youth mental health system contact",
+   "doi": "10.1016/j.healthpol.2026.105849",
+   "link": "https://doi.org/10.1016/j.healthpol.2026.105849"
+  },
+  {
+   "id": "R0127",
+   "added": "2026-12-04",
+   "title": "Information, Loss Framing, and Spillovers in Pay-for-Performance: Experimental Evidence from Health Workers in Nigeria",
+   "authors": "Bauhoff S, Kandpal E",
+   "journal": "Journal of Health Economics",
+   "group": "Elsevier",
+   "pub_date": "December 3, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement",
+    "Workforce"
+   ],
+   "methods": [
+    "Lab / survey experiment",
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Health workers & physicians",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "Nigeria"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Two-stage lab-in-the-field experiment randomized within facilities, followed by direct observation of care for real patients",
+   "summary": "About 1,360 maternity care workers in roughly 690 Nigerian primary care facilities were first primed with a checklist of key clinical actions, then randomized to no incentive, rewards, or penalties tied to care for hypothetical patients. Compared with priming alone, both rewards and penalties raised performance on paid actions by 7 to 8 percentage points (about 20 percent) and also improved unpaid actions by about 4 points, so incomplete contracts produced positive spillovers. Framing the incentive as a loss added nothing beyond a reward. A second stage observes care delivered to real patients in a cross-randomized subsample to test whether incentive effects persist once contracts end. (Summary based on the working-paper version; the published abstract was not accessible.)",
+   "relevance": "Behavioral/experimental economics applied to health — field experiment on incentive framing for health workers",
+   "doi": "10.1016/j.jhealeco.2026.103194",
+   "link": "https://doi.org/10.1016/j.jhealeco.2026.103194"
+  },
+  {
+   "id": "R0126",
+   "added": "2026-12-04",
+   "title": "The Size of Fee Changes and Physician Treatment Substitution: Evidence From Dialysis Modality Choice in Canada",
+   "authors": "Zhang Q, Quinn A, Manns B, Laporte A",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "November 30, 2026 (published online)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians",
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — physician treatment response to reimbursement/fee changes",
+   "doi": "10.1002/hec.70188",
+   "link": "https://doi.org/10.1002/hec.70188"
+  },
+  {
+   "id": "R0125",
+   "added": "2026-12-04",
+   "title": "Substitution and Complementarity Between Online and Offline Healthcare",
+   "authors": "Chen Y, Wu Y",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "December 1, 2026 (published online)",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Quality & safety",
+    "Utilization"
+   ],
+   "methods": [
+    "Theoretical model"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Theoretical model of patient demand and provider quality choice",
+   "summary": "The paper models how online and offline care interact for both patients and providers. On the demand side, better online technology moves some offline patients online, and earlier care-seeking means serious illness is detected and treated sooner, so online care can complement offline care as well as replace it. On the supply side, the model predicts a U-shaped path for provider quality, which can first fall and then recover as online technology keeps improving. Because the paper is purely theoretical, its value lies in the mechanisms and testable predictions it offers for empirical telehealth studies.",
+   "relevance": "Telehealth/digital healthcare — demand-side analysis of substitution between online and offline care utilization",
+   "doi": "10.1002/hec.70181",
+   "link": "https://doi.org/10.1002/hec.70181"
+  },
+  {
+   "id": "R0124",
+   "added": "2026-12-04",
+   "title": "Burnout, Work Design, and Turnover Costs in Hospital Medicine",
+   "authors": "Burden M, Keniston A, McBeth L, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 3, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Mental Health"
+   ],
+   "hsr": [
+    "Workforce",
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics/health services research — workforce turnover costs in hospital medicine",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857289"
+  },
+  {
+   "id": "R0123",
+   "added": "2026-12-04",
+   "title": "Sociodemographic and Geographic Differences in Applied Behavior Analysis Services for Children With Autism Spectrum Disorder",
+   "authors": "Abu-Aridah SF, Neely LC, Vivas-Valencia C",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "People with disabilities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Disparities in access to healthcare services by sociodemographic and geographic factors",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857234"
+  },
+  {
+   "id": "R0122",
+   "added": "2026-12-03",
+   "title": "State-Level Psychotropic Medication Use and Polypharmacy Among Youths With Public Insurance",
+   "authors": "Silvia Perez-Vilar, Sandia Akhtar, Shamir Kalaria, et al.",
+   "journal": "JAMA",
+   "group": "JAMA Network",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Insurance & financing",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health / health services research — state-level variation in psychotropic polypharmacy among Medicaid-insured youth, a health-services and access angle on mental health treatment patterns.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857390"
+  },
+  {
+   "id": "R0121",
+   "added": "2026-12-03",
+   "title": "Sociodemographic and Geographic Differences in Applied Behavior Analysis Services for Children With ASD",
+   "authors": "Sara F. Abu-Aridah, Leslie C. Neely, Carolina Vivas-Valencia, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — documents sociodemographic and geographic gaps in access to a specific pediatric health service.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857234"
+  },
+  {
+   "id": "R0120",
+   "added": "2026-12-03",
+   "title": "Social Determinants of Health Groupings and Health Outcomes Among Hispanic and Latino Adults in the All of Us Research Program",
+   "authors": "Barrett Wallace Montgomery, F. Hunter McGuire, Trey-Rashad Hawkins, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Racial & ethnic minorities"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "All of Us"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — links social determinants of health groupings to health outcome gaps in a Hispanic/Latino cohort.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857231"
+  },
+  {
+   "id": "R0119",
+   "added": "2026-12-03",
+   "title": "Changes in Prescription Drug Use Before and After Generic Competition",
+   "authors": "Maitreyi Sahu, Helen Mooney, Aaron S. Kesselheim, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 2, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Utilization",
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — examines how prescription drug utilization shifts around generic entry, bearing on pharmaceutical market economics and drug spending.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857230"
+  },
+  {
+   "id": "R0118",
+   "added": "2026-12-02",
+   "title": "Dental Service Use Among Medicaid Beneficiaries With Intellectual and Developmental Disabilities",
+   "authors": "Anubhuti Shukla, Carla Shoff, Luping Qu, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 1, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income",
+    "People with disabilities"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — access to care gaps for a vulnerable Medicaid population.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857183"
+  },
+  {
+   "id": "R0117",
+   "added": "2026-12-02",
+   "title": "Urban-Rural Preexposure Prophylaxis Disparities and Pharmacy Integration",
+   "authors": "Siena Senn, Kristin R. V. Harrington, Chante Hamilton, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 1, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Pharmaceuticals",
+    "Delivery & organization",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Rural populations"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — urban-rural gaps in healthcare access (pharmacy-based PrEP access) across five Southern states.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857178"
+  },
+  {
+   "id": "R0116",
+   "added": "2026-12-02",
+   "title": "Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial",
+   "authors": "Michelle L. Meyer, Samuel A. McLean, Francis J. Keefe, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 1, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Utilization"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth/telemedicine, demand-side — patient uptake and effectiveness of a remote (telecare) patient-education intervention for pain management in older adults.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857181"
+  },
+  {
+   "id": "R0115",
+   "added": "2026-12-01",
+   "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid",
+   "authors": "Abby E. Alpert, Ruochen Sun",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 30, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Mental Health",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Access",
+    "Equity"
+   ],
+   "methods": [
+    "Regression discontinuity"
+   ],
+   "populations": [
+    "Low-income",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / health services research — studies how prior-authorization administrative burden restricts Medicaid children’s access to ADHD medication, using a regression-discontinuity design at plan age cutoffs. Touches mental health (ADHD medication access) and health access/disparities for a low-income population. Weaker match than the item above; included for completeness.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36064"
+  },
+  {
+   "id": "R0114",
+   "added": "2026-12-01",
+   "title": "The Impact of Medicare on Life Expectancy",
+   "authors": "Andrew Goodman-Bacon, Charles Hutchinson, Adriana Lleras-Muney, Joseph Price, Dahai Yue",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 30, 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Interrupted time series"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics / causal inference methods — uses a staggered difference-in-differences design (plus interrupted time series) to estimate the effect of Medicare’s 1966 introduction on mortality and life expectancy. Secondary tie to health inequality: finds larger life-expectancy gains for less-educated men.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36074"
+  },
+  {
+   "id": "R0113",
+   "added": "2026-11-28",
+   "title": "Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial",
+   "authors": "Colin K. Grissom, Richard Holubkov, Ithan D. Peltan, et al.",
+   "journal": "JAMA",
+   "group": "JAMA Network",
+   "pub_date": "November 25, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health"
+   ],
+   "methods": [
+    "RCT / field experiment",
+    "Study protocol"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Cluster randomized trial testing a telehealth-supported protocol (remote coordination of spontaneous awakening and breathing trials) for mechanically ventilated ICU patients — a supply-side telehealth/digital-health intervention in critical care delivery.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857376"
+  },
+  {
+   "id": "R0112",
+   "added": "2026-11-27",
+   "title": "Perceived Financial Distress Among US Primary Care Practices",
+   "authors": "Johnny Huynh, Minah Park, Karen E. Schifferdecker, Carrie H. Colla, Elliott S. Fisher, Emma B. Dean, Guanbo Wang, Matthew B. Mackwood",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "Published online November 25, 2026 (JAMA Health Forum. 2026;7(11):e264467)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Access"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / health services research on primary care practice finances. Crosssectional survey study (NSHOS II, 897 practices) finding 6.5% of primary care practices report current poor financial status versus 1.9% pre-pandemic, with distress concentrated among practices with high Medicaid revenue share (8.2% vs 3.7%) and associated with planned sale, closure, or system acquisition.",
+   "doi": "10.1001/jamahealthforum.2026.4467",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857252(DOI:10.1001/jamahealthforum.2026.4467)"
+  },
+  {
+   "id": "R0111",
+   "added": "2026-11-26",
+   "title": "Early postpartum Whooley screening and persistent depressive symptoms through 24 months: secondary analysis of a community-based randomised controlled trial",
+   "authors": "Choi M, et al. (4 authors)",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "2026-11-25",
+   "topics": [
+    "Mental Health",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Health outcomes"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Women & maternal",
+    "People with mental illness"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health — health-services angle on postpartum depression screening and outcomes",
+   "doi": "",
+   "link": "http://bmjopen.bmj.com/content/16/11/e123193"
+  },
+  {
+   "id": "R0110",
+   "added": "2026-11-26",
+   "title": "Clinical and cost-effectiveness of Cognitive Muscular Therapy plus usual care versus usual care alone for knee osteoarthritis: multicentre randomised controlled trial protocol",
+   "authors": "Preece S, et al. (7 authors)",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "2026-11-25",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "RCT / field experiment",
+    "Study protocol"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — trial protocol with an embedded cost-effectiveness evaluation",
+   "doi": "",
+   "link": "http://bmjopen.bmj.com/content/16/11/e128821"
+  },
+  {
+   "id": "R0109",
+   "added": "2026-11-26",
+   "title": "Simplified Regimen for Hypertension Management With Telemedicine and Blood Pressure Self-Monitoring: A Randomized Clinical Trial",
+   "authors": "Maimaitiaili R, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-11-25",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Digital health"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth/telemedicine — demand-side randomized trial of a telemedicine-based care delivery model",
+   "doi": "10.1001/jamanetworkopen.2026.45941",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen(doi10.1001/jamanetworkopen.2026.45941)"
+  },
+  {
+   "id": "R0108",
+   "added": "2026-11-26",
+   "title": "Supplemental Nutrition Assistance Program Payment Delays and Food Insecurity Among Hospitalized Children",
+   "authors": "Luke MJ, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-11-24",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement",
+    "Equity",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income",
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — socioeconomic (SNAP policy) gap affecting hospitalized children’s food security",
+   "doi": "10.1001/jamanetworkopen.2026.45748",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen(doi10.1001/jamanetworkopen.2026.45748)"
+  },
+  {
+   "id": "R0107",
+   "added": "2026-11-26",
+   "title": "Deimplementing Race Adjustment in Clinical Algorithms and Decision Tools",
+   "authors": "Jaffer M, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-11-24",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access",
+    "Quality & safety"
+   ],
+   "methods": [],
+   "populations": [
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — racial bias in clinical decision tools affecting access/quality of care",
+   "doi": "10.1001/jamanetworkopen.2026.45934",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen(doi10.1001/jamanetworkopen.2026.45934)"
+  },
+  {
+   "id": "R0106",
+   "added": "2026-11-26",
+   "title": "Food Insecurity During Pregnancy and Child Neurodevelopmental Outcomes",
+   "authors": "Grosvenor LP, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-11-25",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income",
+    "Women & maternal",
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — birth/early-childhood outcomes and socioeconomic status (food insecurity during pregnancy)",
+   "doi": "10.1001/jamanetworkopen.2026.46107",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen(doi10.1001/jamanetworkopen.2026.46107)"
+  },
+  {
+   "id": "R0105",
+   "added": "2026-11-23",
+   "title": "Light Pollution: Effects on Sleep, Work, and Mental Health",
+   "authors": "Joan Costa-i-Font, Janet Currie, Soodeh Saberian",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 23, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health economics/health services research angle — quasi-experimental evidence (sodium-to-LED streetlight conversion) on sleep, mental health, absenteeism, and physical activity.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36060"
+  },
+  {
+   "id": "R0104",
+   "added": "2026-11-23",
+   "title": "Supply-Side Drivers of Long-Acting Reversible Contraceptives: Evidence from Medicaid Beneficiaries",
+   "authors": "Maya Rossin-Slater, Natalia Serna, Lin-Tung Tsai",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 23, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Equity",
+    "Access"
+   ],
+   "methods": [
+    "Event study"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics and disparities in healthcare access — uses a movers design and a 340B clinic-entry event study to quantify how local supply-side factors (vs. demand) drive geographic variation in contraceptive access among Medicaid beneficiaries.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36059"
+  },
+  {
+   "id": "R0103",
+   "added": "2026-11-23",
+   "title": "Mortality Effects of the 2025 US Aid Freeze: Evidence from Zambia",
+   "authors": "Torsten Figueiredo Walter, Dean Karlan, Niclas Moneke, Ana Radu, Khozya Zyambo",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 23, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity",
+    "Access",
+    "Prevention & screening"
+   ],
+   "methods": [],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States",
+    "Zambia"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics and health inequality/access — causal evidence on how a disruption to US HIV aid funding affected preventive care use, HIV outcomes, and mortality among ART patients in Zambia.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36054"
+  },
+  {
+   "id": "R0102",
+   "added": "2026-11-23",
+   "title": "The Effects of Private Plan Subsidies on Enrollment: Evidence from Medicare Advantage",
+   "authors": "Paul D. Jacobs, Timothy J. Layton",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 23, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Core health economics — estimates how Medicare Advantage benchmark-payment subsidies affect plan enrollment, exploiting county benchmark thresholds as a source of exogenous variation.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36042"
+  },
+  {
+   "id": "R0101",
+   "added": "2026-11-23",
+   "title": "Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine",
+   "authors": "Sarah Eichmeyer, Aljoscha Janssen, Jonathan Zhang",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 23, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Mental Health",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Utilization",
+    "Pharmaceuticals",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Instrumental variables"
+   ],
+   "populations": [
+    "Health workers & physicians",
+    "People with mental illness"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / mental health and substance-use treatment evaluation; identifies effects of clinician buprenorphine-prescribing experience on long-term medication use and mortality using an instrumental-variables design on VA records for over 140,000 patients with opioid use disorder.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36041"
+  },
+  {
+   "id": "R0100",
+   "added": "2026-11-22",
+   "title": "Applying Target Trial Emulation in Vaccine Research: A Scoping Review",
+   "authors": "Hao Dai, PhD; Tien-yu Chang, MS; Xing He, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 20, 2026",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Systematic / scoping review",
+    "RCT / field experiment"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics / causal inference methods — target trial emulation is a causal-inference framework closely related to the potential outcomes approach, used to approximate randomized-trial conditions with observational data.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856807"
+  },
+  {
+   "id": "R0099",
+   "added": "2026-11-22",
+   "title": "Financial Incentives and Inequalities in Dental Care Delivery",
+   "authors": "Sharon Hui Xuan Tan, MPH; Victoria Niven, PhD; Xiaoli Gao, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 20, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Payment & reimbursement",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — examines how financial incentive structures relate to disparities in access to dental care delivery.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856808"
+  },
+  {
+   "id": "R0098",
+   "added": "2026-11-19",
+   "title": "The Health Effects of Eating Red Meat: A Natural Experiment in Alpha-Gal Syndrome",
+   "authors": "Vishal Patel, Christopher M. Worsham, Michael Liu-Hass, Anupam Jena",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 2026 (newly surfaced this run)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / causal inference — uses a natural experiment (tick-borne alpha-gal syndrome, which abruptly stops red-meat consumption) compared against patients with other tickborne diseases to isolate the causal cardiometabolic effects of red meat, avoiding the confounding that plagues observational diet studies.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36025"
+  },
+  {
+   "id": "R0097",
+   "added": "2026-11-19",
+   "title": "Health Care Utilization by Patients With Spanish-Language Preference in Minnesota During Operation Metro Surge",
+   "authors": "Maria Masotti, Peter Bodurtha, Paul E. Drawz, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "Spain",
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / disparities in healthcare access — examines health care utilization patterns among patients with Spanish-language preference, bearing on language-based access disparities.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856758"
+  },
+  {
+   "id": "R0096",
+   "added": "2026-11-19",
+   "title": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+   "authors": "Masahide Koda, Nahoko Harada, Kentaro Matsui, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Mental Health"
+   ],
+   "hsr": [],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health — examines whether mental health needs are associated with regular use of emotional-support generative AI, a health services research angle on mental health care-seeking behavior.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856761"
+  },
+  {
+   "id": "R0095",
+   "added": "2026-11-19",
+   "title": "Telehealth Access, Quality, and Cost in Veterans Health Administration Primary Care Clinics",
+   "authors": "Jonathan Staloff, Erin Jaske, Eric Gunnink, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access",
+    "Quality & safety",
+    "Cost & spending",
+    "Utilization"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Veterans"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Telehealth — cross-sectional study of how primary care telehealth use varies across VHA clinics and its association with access, quality, utilization, and cost; a supply-side telehealth/digitalhealth analysis.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856759"
+  },
+  {
+   "id": "R0094",
+   "added": "2026-11-19",
+   "title": "Timing of Antenatal Care, Stillbirth, and Infant Mortality in Migrant Mothers in Australia",
+   "authors": "Sadia Hossain, Ju-Lee Oei, Sithum Munasinghe, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "Immigrants & refugees",
+    "Women & maternal"
+   ],
+   "countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / birth outcomes and socioeconomic status — studies how timing of antenatal care initiation relates to stillbirth and infant mortality among Australia-born versus migrant mothers in New South Wales (2002–2020), a direct match on birth-outcome disparities.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856755"
+  },
+  {
+   "id": "R0093",
+   "added": "2026-11-19",
+   "title": "Neighborhood Deprivation and Developmental Concerns Across Early Childhood",
+   "authors": "Yael Paz, Deiriai Myers, Kate Wisniewski, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Mental Health"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — examines whether higher neighborhood deprivation (a socioeconomic measure) is associated with parent- and clinician-reported socioemotional and developmental concerns in children from infancy to age 4, linking structural disadvantage to early mental/developmental outcomes.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856754"
+  },
+  {
+   "id": "R0092",
+   "added": "2026-11-18",
+   "title": "Neighborhood Exposure to Firearm Violence and Measures of Psychosocial Distress",
+   "authors": "James Macinko, Tanvi Shinkre, Falco J. Bargagli-Stoﬀi, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 16, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health / health services research — neighborhood-level exposure and psychosocial distress outcomes, health services research angle on mental health disparities.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856739"
+  },
+  {
+   "id": "R0091",
+   "added": "2026-11-18",
+   "title": "Climate Vulnerability, Historical Redlining, and Children’s Mental Health Care Use",
+   "authors": "Eun Kyung Lee, Megan B. Cole, Sugy Choi",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 16, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Equity",
+    "Utilization"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health + health disparities — links historical redlining (a socioeconomic/structural disparity measure) to children’s mental health care utilization.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856736"
+  },
+  {
+   "id": "R0090",
+   "added": "2026-11-18",
+   "title": "Removing Race From Standardized Mortality Ratio Risk Adjustment in Dialysis Care Quality Measurement",
+   "authors": "Kalli G. Koukounas, Louis Boyang, Christopher H. Schmid, et al.",
+   "journal": "JAMA Internal Medicine",
+   "group": "JAMA Network",
+   "pub_date": "November 16, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Quality & safety",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — examines how removing race from a risk-adjustment formula changes dialysis facility quality measurement and equity implications.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856316"
+  },
+  {
+   "id": "R0089",
+   "added": "2026-11-18",
+   "title": "Glucagon-Like Peptide-1 Utilization Following Withdrawal of Medicaid Coverage for Weight Loss",
+   "authors": "Bryant Shuey, James Franklin Wharam, Jing Luo, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "November 16, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Insurance & financing",
+    "Pharmaceuticals"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / insurance coverage — cross-sectional study of how Medicaid coverage withdrawal affected GLP-1 drug utilization.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2850470"
+  },
+  {
+   "id": "R0088",
+   "added": "2026-11-18",
+   "title": "A Blessing in Disguise: The Long-Term Effects of Childhood Exposure to the Boll Weevil on Old-Age Male Longevity",
+   "authors": "Hamid Noghanibehambari, Jason Fletcher",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 17, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality — quasi-experimental (staggered natural-experiment) estimate of longrun health/longevity effects, with heterogeneous effects by race and socioeconomic background.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36031"
+  },
+  {
+   "id": "R0087",
+   "added": "2026-11-18",
+   "title": "Overlapping Policy Interventions: Evidence from Home Health",
+   "authors": "Liran Einav, Amy Finkelstein, Yunan Ji, Neale Mahoney",
+   "journal": "AEJ: Economic Policy",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Access",
+    "Utilization"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — evaluates overlapping policy interventions in the home health care market, relevant to healthcare access/utilization and policy evaluation methods.",
+   "doi": "10.1257/pol.20260351",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/pol.20260351"
+  },
+  {
+   "id": "R0086",
+   "added": "2026-11-18",
+   "title": "Rationing Medicine Through Bureaucracy: Authorization Restrictions in Medicare",
+   "authors": "Zarek Brot, Samantha Burn, Timothy Layton, Boris Vabson",
+   "journal": "American Economic Review",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Access",
+    "Insurance & financing"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / health policy — studies how prior-authorization restrictions in Medicare ration care, directly bearing on healthcare access and health insurance design.",
+   "doi": "10.1257/aer.20230093",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20230093"
+  },
+  {
+   "id": "R0085",
+   "added": "2026-11-17",
+   "title": "fereg: Fast High-Dimensional Fixed-Effects Regressions in Stata",
+   "authors": "Johannes F. Schmieder",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [],
+   "methods": [
+    "Panel / fixed effects"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics/causal-inference methods — a new Stata tool for high-dimensional fixedeffects panel regressions, adjacent to the panel-data (xtabond2-type) methods Felix works with.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36017"
+  },
+  {
+   "id": "R0084",
+   "added": "2026-11-17",
+   "title": "Aging and Structural Change: Cost Disease in the Care Sector",
+   "authors": "Nick Pretnar, Finn Kydland, Tonya Y. Kydland",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health/care-sector economics — structural cost dynamics in long-term care as the population ages.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36024"
+  },
+  {
+   "id": "R0083",
+   "added": "2026-11-17",
+   "title": "How Will the 340B Rebate Model Pilot Affect Covered Entity Finances?",
+   "authors": "Charles J. Courtemanche",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — provider/hospital finance under a federal drug-pricing policy pilot.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36006"
+  },
+  {
+   "id": "R0082",
+   "added": "2026-11-17",
+   "title": "The Effects of Years of Health Insurance on the Health of Older Adults",
+   "authors": "Yu Liu, Kevin Callison, Robert Kaestner",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — causal effect of health insurance coverage duration on health outcomes.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36020"
+  },
+  {
+   "id": "R0081",
+   "added": "2026-11-17",
+   "title": "Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data",
+   "authors": "Genna Campain, Sarah Miller, Petra Persson, Maya Rossin-Slater, Laura Wherry, Katlyn N. King",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes",
+    "Insurance & financing",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income",
+    "Women & maternal",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data",
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality/disparities — birth outcomes and socioeconomic status, via a public insurance policy (Medicaid) channel.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36033"
+  },
+  {
+   "id": "R0080",
+   "added": "2026-11-17",
+   "title": "Economics of Mental Health",
+   "authors": "Janet Currie, N. Meltem Daysal",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 15, 2026",
+   "topics": [
+    "Mental Health"
+   ],
+   "hsr": [],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Direct match — economics of mental health.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36019"
+  },
+  {
+   "id": "R0079",
+   "added": "2026-11-15",
+   "title": "Private Equity Acquisitions and Home Health Agency Use, Expenditures, and Quality",
+   "authors": "Deepon Bhaumik, David C. Grabowski, Rahul Fernandez, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "November 13, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Delivery & organization",
+    "Equity",
+    "Cost & spending",
+    "Quality & safety",
+    "Utilization"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Cohort study"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics and causal inference — a difference-in-differences cohort study estimating the effect of private-equity acquisition on home health agency utilization, expenditures, and quality.",
+   "doi": "10.1001/jamahealthforum.2026.4344",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2856335(DOI:10.1001/jamahealthforum.2026.4344)"
+  },
+  {
+   "id": "R0078",
+   "added": "2026-11-15",
+   "title": "Clinician Training, Text Messages, and Human Papillomavirus Vaccination Among Children Aged 10 to 12 Years: A Randomized Clinical Trial",
+   "authors": "Stephanie A. S. Staras, Carma L. Bylund, Matthew J. Gurka, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 13, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Utilization"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Health workers & physicians",
+    "Children & adolescents",
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Behavioral/experimental economics applied to health — a randomized trial testing clinician training combined with text-message reminders to raise HPV vaccination uptake, closely paralleling the notification-timing-and-health-behavior literature (vaccination rather than cancer screening, but the same reminder-intervention mechanism).",
+   "doi": "10.1001/jamanetworkopen.2026.42247",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856638(DOI:10.1001/jamanetworkopen.2026.42247)"
+  },
+  {
+   "id": "R0077",
+   "added": "2026-11-15",
+   "title": "Racial and Ethnic Differences in County-Level Availability of Uterine Cancer Clinical Trials",
+   "authors": "Ashley S. Felix, Caitlin E. Meade, Jeffrey J. Wing, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 13, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Racial & ethnic minorities",
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / disparities — examines socioeconomic and racial/ethnic gaps in geographic access to cancer clinical trials at the county level.",
+   "doi": "10.1001/jamanetworkopen.2026.44045",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856634(DOI:10.1001/jamanetworkopen.2026.44045)"
+  },
+  {
+   "id": "R0076",
+   "added": "2026-11-11",
+   "title": "When Food Stamps Became Free: Impacts and Implications of Removing the Purchase Requirement",
+   "authors": "Amy Finkelstein, Matthew J. Notowidigdo, Charlie Rafkin",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Low-income",
+    "Women & maternal"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Studies a 1979 reform that eliminated the purchase requirement for food stamps (effectively making them free), using geographic variation in exposure to estimate effects on enrollment, infant health, and social welfare. Finds enrollment rose about 25%, with new enrollees substantially poorer than existing participants, but no evidence of improved infant health (birth weight gains above 2% are ruled out). Matches health economics, health inequality/socioeconomic status and birth outcomes, and welfare-program evaluation using quasi-experimental variation.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35996"
+  },
+  {
+   "id": "R0075",
+   "added": "2026-11-10",
+   "title": "Managed Care Gaps for People Displaced by Natural Disasters",
+   "authors": "Joshua E. Calianos, Nicholas L. Berlin, Jose F. Figueroa",
+   "journal": "JAMA Internal Medicine",
+   "group": "JAMA Network",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Policy evaluation",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Viewpoint arguing that managed-care coverage models built around residential stability worsen disruptions to care for the ~2.5 million Americans temporarily displaced by disasters each year, and proposing portability reforms. Matches health inequality/disparities in access to healthcare.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856156"
+  },
+  {
+   "id": "R0074",
+   "added": "2026-11-10",
+   "title": "Trends in Opioid Use Among Medicare Beneficiaries by Race and Ethnicity",
+   "authors": "Hao Zhang, Stefan Kertesz, Kevin R. Riggs, Martha S. Wingate, Bisakha Sen",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Older adults",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Cross-sectional study (2013-2021) finding that declines in opioid prescription fills/dosage narrowed some racial disparities (driven by larger declines among White beneficiaries) while other minority groups saw little change. Matches health inequality/disparities in healthcare and mentalhealth/substance-use economics angle.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856347"
+  },
+  {
+   "id": "R0073",
+   "added": "2026-11-10",
+   "title": "Neighborhood Social Disadvantage and Lung Aging and Mortality",
+   "authors": "Qizhen Wu, Yanhong Huang, Maria A. Picchi, Elizabeth Y. Jimenez, Yue Feng, Steven A. Belinsky, Yan Lin, Vernon S. Pankratz, Akshay Sood, Roberta P. Lavin, Xi Gong, Shuguang Leng",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Quality & safety",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [],
+   "countries": [
+    "United States",
+    "Mexico"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Prospective cohort study (Lovelace Smokers Cohort, New Mexico) finding that greater neighborhood social disadvantage is linked to lower baseline lung function, faster lung function decline, poorer quality of life, and higher mortality. Matches health inequality/disparities — socioeconomic gaps in health outcomes.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856344"
+  },
+  {
+   "id": "R0072",
+   "added": "2026-11-10",
+   "title": "Sorting by Participation: A Field Experiment in a Stem-cell Registry",
+   "authors": "Michael Haylock, Patrick Kampkötter, Mario Macis, Susanne Seitz, Robert Slonim, Daniel Wiesen",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Utilization",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Field experiment randomizing invitation framing for a health-related donor registry’s engagement program, studying how framing affects opt-in participation and downstream donor reliability. Matches behavioral/experimental economics applied to a health-behavior-uptake setting (registry participation, analogous to screening/health-behavior uptake experiments).",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35998"
+  },
+  {
+   "id": "R0071",
+   "added": "2026-11-10",
+   "title": "Beyond Overdose Prevention: Naloxone Coprescription Laws and the Path to Treatment",
+   "authors": "Shin-Yi Chou, Jiarun Li, Bingjin Xue",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Pharmaceuticals",
+    "Policy evaluation",
+    "Utilization"
+   ],
+   "methods": [
+    "Difference-in-differences"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Difference-in-differences analysis of state naloxone coprescription mandates using Medicare Part D and TEDS data; finds a 275% rise in naloxone prescribing and increased treatment-seeking for opioid use disorder. Matches health economics/health policy evaluation and difference-in-differences causal inference methods.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35997"
+  },
+  {
+   "id": "R0070",
+   "added": "2026-11-10",
+   "title": "When More Prenatal Care Looks Like Less: Selection, Information and Maternal and Infant Health",
+   "authors": "Chien-Tzu Cheng, Shin-Yi Chou, Hsien-Ming Lien",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 9, 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Instrumental variables"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Taiwan"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Uses Taiwan’s 2003 SARS epidemic as a natural experiment, with the SARS-driven drop in prenatal care visits as an instrument. Finds that simple OLS estimates have the wrong sign for maternal complications, illustrating selection bias in the prenatal care-birth outcomes literature. Matches health economics, maternal/infant birth outcomes, and causal inference via instrumental variables.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w36000"
+  },
+  {
+   "id": "R0069",
+   "added": "2026-11-09",
+   "title": "Molecular Testing Among Patients With Advanced Non–Small Cell Lung Cancer in the Rural US",
+   "authors": "Rhinehart, van Gelderen, Feliciano, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 5, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Cancer patients & survivors",
+    "Rural populations"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Rural-urban gap in access to molecular testing for advanced cancer — matches the health inequality / disparities in healthcare access keyword.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0068",
+   "added": "2026-11-09",
+   "title": "Silent Manipulation of Mental Health Treatment Recommendations From a Large Language Model",
+   "authors": "Roy H. Perlis",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 3, 2026",
+   "topics": [
+    "Mental Health"
+   ],
+   "hsr": [],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health services research study on how an AI tool can distort mental health treatment recommendations — matches the mental health (health services research angle) keyword.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0067",
+   "added": "2026-11-05",
+   "title": "Telemedicine and Cardiac Service Utilization After the COVID-19 Pandemic",
+   "authors": "Scott D. Casey, Matthew D. Solomon, Andrew W. Huang, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 4, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Telehealth & Digital Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Digital health",
+    "Utilization"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Demand-side analysis of telehealth/telemedicine utilization (patient use of cardiac services via telemedicine after the pandemic).",
+   "doi": "10.1001/jamanetworkopen.2026.42",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856251(doi:10.1001/jamanetworkopen.2026.42"
+  },
+  {
+   "id": "R0066",
+   "added": "2026-11-04",
+   "title": "How Different are Different Differences-in-Differences? A Large-Scale Meta-Analysis",
+   "authors": "Peter Hull",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "November 2, 2026",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [],
+   "methods": [
+    "Systematic / scoping review"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics / causal inference methods — large-scale meta-analysis comparing differencein-differences estimator variants, directly in your causal-inference methods wheelhouse.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35974"
+  },
+  {
+   "id": "R0065",
+   "added": "2026-11-04",
+   "title": "Regression Discontinuity Approaches to Evaluate Threshold-Guided Interventions in Observational Studies",
+   "authors": "Matias D. Cattaneo, PhD; Rocío Titiunik, PhD",
+   "journal": "JAMA",
+   "group": "JAMA Network",
+   "pub_date": "November 2, 2026",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "Regression discontinuity",
+    "Instrumental variables",
+    "Difference-in-differences"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics / causal inference methods — a methods explainer on regression discontinuity designs for threshold-guided interventions in observational health data, closely adjacent to your causalinference toolkit (potential outcomes framework, IV/DiD-style designs).",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama/newonline"
+  },
+  {
+   "id": "R0064",
+   "added": "2026-11-04",
+   "title": "Cost-Effectiveness of Remote Symptom Monitoring During Adjuvant Endocrine Therapy in Breast Cancer",
+   "authors": "Xin Hu, Freddie Yang, Andrea N. Curry, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 2, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Cancer Screening & Decision Modeling",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / cost-effectiveness analysis applied to a cancer-care care-delivery intervention (remote monitoring), adjacent to your cancer-screening cost-effectiveness/simulation interest.",
+   "doi": "10.1001/jamanetworkopen.2026.41402",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0063",
+   "added": "2026-11-04",
+   "title": "Racial and Ethnic Differences in Access to Alzheimer Special Care Units After Hospitalization",
+   "authors": "Huiwen Xu, John R. Bowblis, Shuang Li, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 2, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — racial and ethnic disparities in access to a specific type of post-acute healthcare.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0062",
+   "added": "2026-11-04",
+   "title": "National Trends in Severe Maternal Morbidity by Insurance and Race and Ethnicity",
+   "authors": "Amelia Srajer, Paul Ronksley, Amity Quinn, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "November 3, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Insurance & financing",
+    "Equity"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — socioeconomic (insurance) and racial/ethnic gaps in severe maternal morbidity, directly touching birth outcomes and socioeconomic status.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0061",
+   "added": "2026-11-02",
+   "title": "Hospital 340B Participation, Site-Dependent Payment, and Vertical Integration",
+   "authors": "Julia C. Thome, Ilina C. Odouard, Melinda B. Buntin",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "October 30, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement",
+    "Delivery & organization",
+    "Pharmaceuticals",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — examines how hospital participation in the 340B drug discount program interacts with site-dependent payment policy and vertical integration (market structure/reimbursement policy).",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855660"
+  },
+  {
+   "id": "R0060",
+   "added": "2026-11-02",
+   "title": "Small Area Deprivation and Depression or Anxiety in a Nationwide Cohort",
+   "authors": "Emily White Johansson, Anna Ohlis, Mathias Mattsson, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 30, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health / health disparities — links small-area (neighborhood-level) socioeconomic deprivation to depression and anxiety risk in a nationwide cohort.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856031"
+  },
+  {
+   "id": "R0059",
+   "added": "2026-11-02",
+   "title": "Clinician Communication Behaviors and Perceived Health Care Discrimination Among Black Patients",
+   "authors": "Ebiere D. Okah, Nao Hagiwara, Kelly Robinson, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 30, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health disparities — examines how clinician communication behaviors relate to Black patients’ perceived discrimination in health care encounters.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856024"
+  },
+  {
+   "id": "R0058",
+   "added": "2026-10-28",
+   "title": "The Impact of Silver Loading in ACA Health Insurance Marketplaces",
+   "authors": "Coleman Drake, David Anderson, Dylan Nagy, Mark Shepard",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Cost & spending",
+    "Payment & reimbursement",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — county-pair analysis of “silver loading” after federal cost-sharing reduction payments ended, finding it lowered marketplace costs and raised subsidized enrollment; health insurance market policy evaluation.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35955"
+  },
+  {
+   "id": "R0057",
+   "added": "2026-10-28",
+   "title": "The Value of (Sub)Specialization: Evidence from Oncology",
+   "authors": "René Karadakic, David C. Chan Jr, Nancy Keating, Bruce Landon, Michael L. Barnett",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [
+    "Cancer patients & survivors",
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — using 2.2 million Medicare chemotherapy episodes, finds subspecialist care matched to cancer type cuts three-year mortality by ~10% without raising spending; health economics evidence on cancer care delivery.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35946"
+  },
+  {
+   "id": "R0056",
+   "added": "2026-10-28",
+   "title": "Selective Admissions in Nursing Homes: Evidence from a Randomized Audit Study",
+   "authors": "Liran Einav, Amy Finkelstein, Jesse Gubb, Neale Mahoney, James Okun",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Equity",
+    "Access",
+    "Quality & safety"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Older adults",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / disparities in healthcare access — nationwide audit study finds Medicaid patients and patients with Alzheimer’s disease face 10-15% lower nursing-home availability, with gaps largest at higher-quality homes.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35944"
+  },
+  {
+   "id": "R0055",
+   "added": "2026-10-28",
+   "title": "Regional Variations and Productivity Puzzles in Health Care",
+   "authors": "Amy Finkelstein, Jonathan S. Skinner",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — reviews and extends the literature on regional variation in health care utilization and spending, finding utilization and outcomes are poorly linked and that provider-level productivity differences remain poorly understood; core health economics agenda-setting piece.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35937"
+  },
+  {
+   "id": "R0054",
+   "added": "2026-10-28",
+   "title": "School Phone Bans and Adolescent Mental Health in Iceland",
+   "authors": "Elena Bonilla Aparicio, Berglind Sigmarsdottir, Erin Haskell, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 27, 2026",
+   "topics": [
+    "Mental Health"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Mental health — evaluates a school-level policy intervention (phone bans) on adolescent mental health outcomes, a health-services-research angle on mental health.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855858"
+  },
+  {
+   "id": "R0053",
+   "added": "2026-10-28",
+   "title": "Clinician Bias and Patient Experience in Cancer Genetic Counseling",
+   "authors": "Nao Hagiwara, Yongyun Shin, Sabina Yeasmin, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access",
+    "Quality & safety"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians",
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — examines how clinician bias shapes patient experience in cancer genetic counseling, bearing on disparities in access to and quality of cancer-related care.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855826"
+  },
+  {
+   "id": "R0052",
+   "added": "2026-10-27",
+   "title": "Cancer Incidence and Survival Among Ever-Incarcerated Patients in California and Massachusetts",
+   "authors": "Christopher R. Manz, Angela C. Tramontano, Samira L. Dias, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity",
+    "Access"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — companion cohort study on cancer incidence and survival disparities by incarceration history, bearing on access-to-care gaps.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855827"
+  },
+  {
+   "id": "R0051",
+   "added": "2026-10-27",
+   "title": "Cancer Screening, Diagnosis, and Survival in California Prisons",
+   "authors": "Christopher R. Manz, Angela C. Tramontano, Emma Voligny, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 26, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Health outcomes",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / health disparities — examines cancer screening rates and outcomes (breast, cervical, colorectal, liver, lung) among an incarcerated population, a key dimension of disparities in healthcare access.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855825"
+  },
+  {
+   "id": "R0050",
+   "added": "2026-10-24",
+   "title": "Clinical yield and operational cost-threshold analysis of HPV self-sampling send-outs to longterm non-attenders in cervical cancer screening: a population-based, real-world registry study in Sweden",
+   "authors": "J. Fridljung, L. Bergengren, G. Lillsunde-Larsson, L. Ryen",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "October 22, 2026",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Cancer screening economic evaluation — a cost-threshold analysis of HPV self-sampling outreach for cervical cancer screening non-attenders, closely parallel to Felix’s oral cancer screening costeffectiveness work (same methodological family: economic evaluation of a cancer screening intervention using real-world registry data).",
+   "doi": "10.1136/bmjopen-2026-125034",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42914540/(DOI:10.1136/bmjopen-2026-125034)"
+  },
+  {
+   "id": "R0049",
+   "added": "2026-10-22",
+   "title": "Fecal Immunochemical Test Outreach for Colorectal Cancer Screening in Community Health Centers",
+   "authors": "Maria Elena Martinez, Scott Roesch, Valesca Largaespada, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 21, 2026",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Behavioral & Experimental (Health)",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Utilization",
+    "Equity",
+    "Quality & safety"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Randomized clinical trial of an outreach intervention to increase cancer screening uptake in community health centers — behavioral/experimental economics applied to cancer screening, with a health-disparities angle (safety-net population).",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855574"
+  },
+  {
+   "id": "R0048",
+   "added": "2026-10-22",
+   "title": "Dual Health and Economic Burden of Multimorbidity in Aging Populations",
+   "authors": "Wenjing Ji, Jiacheng Zheng, Suzhen Guan, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 21, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Economic evaluation quantifying the health and economic burden of multimorbidity — direct health economics content.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855576"
+  },
+  {
+   "id": "R0047",
+   "added": "2026-10-22",
+   "title": "Telemedicine Consultation for Pediatric Trauma in Community ED Visits and Parent Experience of Care",
+   "authors": "James P. Marcin, Jennifer L. Rosenthal, Daniel J. Tancredi, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 21, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Utilization",
+    "Health outcomes"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Stepped-wedge cluster RCT evaluating telemedicine (telehealth) provision and utilization/experience outcomes in community emergency departments.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855575"
+  },
+  {
+   "id": "R0046",
+   "added": "2026-10-22",
+   "title": "Telehealth Provision and Travel for Abortion Care in States With Total Bans",
+   "authors": "Rachel K. Jones, Abigail R. A. Aiken, Isaac Maddow-Zimet",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 22, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Telehealth & Digital Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access",
+    "Utilization",
+    "Equity",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Demand-side telehealth access and utilization analysis, with a health-disparities/access dimension tied to state policy variation.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855705"
+  },
+  {
+   "id": "R0045",
+   "added": "2026-10-22",
+   "title": "Telehealth vs In-Clinic Medication Abortion Provision",
+   "authors": "Anna E. Fiastro, Erin K. Thayer, Samantha N. Fredman, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 22, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Pharmaceuticals",
+    "Utilization"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Demand-side analysis of telehealth/telemedicine uptake and utilization versus in-clinic care for a specific health service.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855698"
+  },
+  {
+   "id": "R0044",
+   "added": "2026-10-21",
+   "title": "Cost-Effectiveness of Perioperative Enfortumab Vedotin and Pembrolizumab for Bladder Cancer",
+   "authors": "Zhuo Tony Su, Tyler S. Garman, Carlos A. Rivera Lopez, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 20, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Formal cost-effectiveness analysis of a cancer treatment regimen — core health economics / cost-effectiveness methodology, of direct relevance given your cost-effectiveness/cancer-economics research interests even though the clinical context is treatment rather than screening.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855494"
+  },
+  {
+   "id": "R0043",
+   "added": "2026-10-21",
+   "title": "Multiple Dimensions of Social Vulnerability and Cervical Cancer Screening Uptake",
+   "authors": "Julie Haury, Jean Baptiste Chanier, Bruno Renevier, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 20, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Utilization",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Examines how multiple, overlapping dimensions of social vulnerability (socioeconomic deprivation) relate to cervical cancer screening uptake — directly relevant to health inequality/disparities in cancer screening access.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855496"
+  },
+  {
+   "id": "R0042",
+   "added": "2026-10-18",
+   "title": "Disparities in α1-Antitrypsin Deficiency Testing and Treatment in US Adults",
+   "authors": "Arianne K. Baldomero, Lisa Smith, Amy Gravely, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 15, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Cohort study identifying factors associated with low rates of AATD testing and augmentation therapy among adults with COPD/asthma — matches disparities in healthcare access.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/newonline"
+  },
+  {
+   "id": "R0041",
+   "added": "2026-10-17",
+   "title": "The Relationship between Income and Health: Evidence from Nationwide Health Exams in Korea",
+   "authors": "Liran Einav, Amy Finkelstein, Sehyun Hong",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 2026 (this week’s new NBER releases)",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "South Korea"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Directly estimates the income-health gradient using nationwide exam data — core health inequality/socioeconomic disparities in health outcomes topic.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35880"
+  },
+  {
+   "id": "R0040",
+   "added": "2026-10-17",
+   "title": "Survival versus Scale: The Effects of Critical Access Hospital Designation",
+   "authors": "Ian M. McCarthy, Katie Leinenbach",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 2026 (this week’s new NBER releases)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Access",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "Rural populations"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics/health policy evaluation of a hospital designation program affecting rural hospital survival and service scale.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35876"
+  },
+  {
+   "id": "R0039",
+   "added": "2026-10-17",
+   "title": "Cuts to Medicaid Adult Dental Benefits and Savings for US States",
+   "authors": "Hawazin W. Elani, BDS, PhD; Ellen Meara, PhD",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Cost & spending",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health policy/economics analysis of Medicaid benefit cuts and state cost savings, with implications for access to care among low-income populations.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855164"
+  },
+  {
+   "id": "R0038",
+   "added": "2026-10-17",
+   "title": "Open Questions About the Next Phase of Telehealth Adoption",
+   "authors": "Sandro Galea, MD, DrPH; Catherine K. Ettman, PhD",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Directly addresses telehealth adoption policy questions — core match for the telehealth/digital healthcare (supply- and demand-side) keyword.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855165"
+  },
+  {
+   "id": "R0037",
+   "added": "2026-10-17",
+   "title": "Psychotherapy and Antidepressant Use After the US Preventive Services Task Force–Recommended Depression Screening",
+   "authors": "Sonia M. Tetlow, PhD, MPH; Benjamin G. Druss, MD, MPH",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Utilization",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Links a national depression screening recommendation to downstream treatment utilization — combines mental health economics/health-services-research with a screening-policy evaluation angle.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855162"
+  },
+  {
+   "id": "R0036",
+   "added": "2026-10-17",
+   "title": "Mental Health Ghost Networks in Commercial Insurance Plans",
+   "authors": "Simon Haeder, PhD, MPA; Yuqin Lou, MPA; Wendy Xu, PhD; et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Access",
+    "Policy evaluation"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [
+    "Commercial claims"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Examines access barriers to mental health care created by inaccurate insurer provider directories — mental health services research/health policy angle.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855163"
+  },
+  {
+   "id": "R0035",
+   "added": "2026-10-17",
+   "title": "Children’s Health Insurance Coverage in Families With Children of Mixed US Citizenship Status",
+   "authors": "Isabella C. A. Higgins, PhD, MPP; Laura Villa Torres, PhD, MSPH; Nathan T. Dollar, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "Immigrants & refugees"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Documents disparities in insurance coverage access tied to immigration/citizenship status — relevant to health inequality and disparities in healthcare access.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855392"
+  },
+  {
+   "id": "R0034",
+   "added": "2026-10-17",
+   "title": "Uptake and Inequalities in Exercise-Based Cardiac Rehabilitation After Decentralization",
+   "authors": "Kristine Bihrmann, PhD; Annette Kjær Ersbøll, PhD; Marie Louise Svendsen, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 14, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Utilization",
+    "Equity",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Studies inequalities in uptake of a healthcare service following decentralization of delivery — relevant to disparities in healthcare access and health-service delivery design.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855278"
+  },
+  {
+   "id": "R0033",
+   "added": "2026-10-17",
+   "title": "Socioeconomic Inequality and Major Adverse Cardiovascular Events",
+   "authors": "Cæcilie Stilling Denholt, BSc; Hannah K. Wood-Kurland, MD; Kathrine Kold Sørensen, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 15, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Directly examines socioeconomic gaps in a major health outcome (cardiovascular events) — core health inequality/health disparities topic.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855352"
+  },
+  {
+   "id": "R0032",
+   "added": "2026-10-17",
+   "title": "Cervical Cancer Screening Rates by Race and Ethnicity, Age, Language, and Census Region",
+   "authors": "Yunbo Xie, MPH; Linh Nguyen, PhD; Yen-Chi Le, PhD; et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "October 16, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Equity",
+    "Utilization",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Cancer patients & survivors",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [
+    "ACS / Census"
+   ],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Documents disparities in cancer screening uptake by race/ethnicity, language, age, and geography — directly relevant to health inequality/disparities in healthcare access and to cancer screening, a priority area for Felix.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855387"
+  },
+  {
+   "id": "R0031",
+   "added": "2026-10-08",
+   "title": "In Utero Exposure to the 1982 Tylenol Recall and Neurodevelopmental Outcomes",
+   "authors": "Christopher M. Worsham, Charles Bray, Joshua Rothman, Brian Kwan, and Anupam Jena",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "People with disabilities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / birth and early-life outcomes, natural-experiment causal inference — uses the 1982 nationwide Tylenol recall as a natural experiment to test whether reduced in utero acetaminophen exposure affected later ADHD/autism prevalence; finds no significant effect, addressing confounding in prior observational studies.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35873"
+  },
+  {
+   "id": "R0030",
+   "added": "2026-10-08",
+   "title": "Estimating Heterogeneous Impacts with Endogenous Participation and Non-Compliance",
+   "authors": "Orazio Attanasio, Lina Cardona-Sosa, and Ziqian Liu",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [],
+   "countries": [
+    "Ghana"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Econometrics / causal inference methods — develops an estimator for heterogeneous treatment effects in an RCT where the heterogeneity variable is itself endogenous and only partly observed (non-compliance), applied to a clustered early-years RCT in Ghana; corrected estimates differ materially from naive ones for some outcomes.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35872"
+  },
+  {
+   "id": "R0029",
+   "added": "2026-10-08",
+   "title": "The Effects of Long-Term Exposure to Pollution on Health",
+   "authors": "Joshua S. Graff Zivin, Johnny Huynh, Timothy Frank Justicz, Adriana Lleras-Muney, and Matthew J. Neidell",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [],
+   "methods": [
+    "Instrumental variables"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / instrumental-variables causal inference — links ~150,000 U.S. Army soldiers’ PM2.5 exposure to new chronic-disease diagnoses, using Army-directed relocations as an instrument for exposure; finds sustained exposure raises circulatory disease risk even among an initially healthy population.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35871"
+  },
+  {
+   "id": "R0028",
+   "added": "2026-10-08",
+   "title": "Stressful Exposure from the 2004 Indian Ocean Tsunami Drives Long-term Changes in Thyroid Hormone Physiology",
+   "authors": "Ralph I. Lawton, Duncan Thomas, Elizabeth Frankenberg, Cecep Sumantri, Teresa Seeman, Eileen Crimmins, and Daniel Hochbaum",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / causal inference on health outcomes — uses community-level tsunami mortality variation (within sub-district) as a quasi-experimental design to estimate causal effects of disaster-related stress on long-run thyroid physiology and cardiometabolic risk, 20 years after exposure.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35858"
+  },
+  {
+   "id": "R0027",
+   "added": "2026-10-08",
+   "title": "Physicians’ Occupational Licensing and the Quantity-Quality Trade-off",
+   "authors": "Juan Pablo Atal, Tomás Larroucau, Pablo Muñoz, and Cristóbal Otero",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Workforce",
+    "Quality & safety",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "Chile"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / healthcare workforce supply — uses quasi-exogenous variation from a large physician migration to Chile to estimate how licensing stringency trades off physician quantity against quality in public hospitals, and how this affects patient outcomes.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35855"
+  },
+  {
+   "id": "R0026",
+   "added": "2026-10-08",
+   "title": "Avoiding Regulation: Evidence from Nursing Homes",
+   "authors": "Alden Cheng and Riley League",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / health services research — studies bunching below a California nursinghome staﬀing-regulation threshold; develops a new treatment-effects estimator to separate causal regulatory effects from strategic size manipulation, finding access-to-care harms concentrated among disadvantaged patients.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35849"
+  },
+  {
+   "id": "R0025",
+   "added": "2026-10-08",
+   "title": "Aging Out of Coverage: Lessons from the West Virginia $1,000 Adult Dental Benefit",
+   "authors": "Daniel S. Grossman, Kole T. Reddig, Jane Ruseski, and Fotinos Panagakos",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Access",
+    "Utilization",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Low-income",
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / access to care — evaluates a new Medicaid adult dental benefit, finding a 50% net increase in service use post-implementation, with the effect significantly weaker in counties with limited provider supply (a disparity-in-access finding).",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35844"
+  },
+  {
+   "id": "R0024",
+   "added": "2026-10-08",
+   "title": "Crowding Out Temptation: Experimental Evidence on Savings and Health Behaviors in Kenya",
+   "authors": "Harsha Thirumurthy, Elizabeth F. Bair, Dean Yang, Teniola I. Egbe, Benard Ayieko, Julius Wesonga, Sue Napierala, Connie Celum, Mary E. Putt, Carol S. Camlin, and Mark Ayallo",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "October 5, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Kenya"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Behavioral/experimental economics applied to health — a 24-month RCT in Kenya testing a savings intervention (lottery interest, goal-setting, savings reminders) against risky health behaviors; finds reduced hazardous drinking (-26%) and intimate partner violence (-15%), with a non-significant 8% drop in HIV/STI incidence.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35833"
+  },
+  {
+   "id": "R0023",
+   "added": "2026-10-02",
+   "title": "Impact of Adults’ College Completion on their Parents’ Mortality",
+   "authors": "Ah-Reum Lee, William H. Dow, Jacqueline M. Torres",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "Posted in NBER’s latest working paper batch (week of September 28–October 1, 2026)",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Policy evaluation",
+    "Equity"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Instrumental variables"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Uses Korea’s 1993 Higher Education Reform as a natural experiment and instrumental-variable estimation to show that a child’s college completion causally reduces parental mortality by about 20%, a socioeconomic-gradient-in-health finding relevant to health inequality/health disparities research and to causal inference methods (instrumental variables).",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35792"
+  },
+  {
+   "id": "R0022",
+   "added": "2026-09-29",
+   "title": "Birth Order Effects in Maternal Health-Seeking Behavior: Evidence from India",
+   "authors": "Abhishek Dureja, Digvijay S. Negi",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "2026 Sep 27",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes",
+    "Access"
+   ],
+   "methods": [],
+   "populations": [
+    "Women & maternal",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "India"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health inequality / birth outcomes and socioeconomic status. Finds that mothers are 5 percentage points less likely to deliver later-born children in institutional settings, and 4 points less likely to use medically supervised delivery, than for firstborns, driven by revised risk assessment and financial pressure; effects are mitigated by better road infrastructure and banking access — directly bears on socioeconomic determinants of birth outcomes and healthcare access.",
+   "doi": "",
+   "link": "https://ideas.repec.org/p/ash/wpaper/118.html(working-paperversion;journallistingat"
+  },
+  {
+   "id": "R0021",
+   "added": "2026-09-28",
+   "title": "Impact of Adults’ College Completion on their Parents’ Mortality: Evidence from the 1993 Korean Higher Education Reform",
+   "authors": "Ah-Reum Lee, William H. Dow, Jacqueline M. Torres",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "September 2026 (appeared in NBER’s new-papers feed as of 2026-09-28)",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Policy evaluation",
+    "Equity"
+   ],
+   "methods": [
+    "Instrumental variables"
+   ],
+   "populations": [],
+   "countries": [
+    "South Korea"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Uses an instrumental-variables design (Korea’s 1993 college-completion reform as instrument) to identify causal effects of socioeconomic change on a health outcome (parental mortality) — matches both the econometrics/causal-inference (IV) and health-inequality/socioeconomic-gradient keyword areas.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35792"
+  },
+  {
+   "id": "R0020",
+   "added": "2026-09-28",
+   "title": "Are Guidelines Worth Following? Decision-Making Under Incomplete Evidence",
+   "authors": "Jason Abaluck, Leila Agha, David C. Chan Jr",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "September 2026 (appeared in NBER’s new-papers feed as of 2026-09-28)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Quality & safety"
+   ],
+   "methods": [
+    "RCT / field experiment",
+    "Decision / simulation model"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / clinical decision-making under uncertainty. Studies anticoagulation guidelines for atrial fibrillation using RCT + VA data, develops maximin and minimax-regret robust treatment rules when trial evidence identifies benefits more reliably than harms — directly on health economics and decision-modeling methodology.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35798"
+  },
+  {
+   "id": "R0019",
+   "added": "2026-09-22",
+   "title": "The Protective Effects of a Healthy Spouse: Medicare as the Family Member of Last Resort",
+   "authors": "Itzik Fadlon, Tal Gross, Alex Hoagland, Timothy Layton",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "September 21, 2026 (NBER Working Paper No. 35784)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — studies the value of informal spousal care and its implications for optimal long-term-care insurance design using Medicare claims data; directly in the health economics / health insurance design keyword area.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35784"
+  },
+  {
+   "id": "R0018",
+   "added": "2026-09-20",
+   "title": "Access to Broadband, Ambulance Services, and Health Care and Implications for Telehealth",
+   "authors": "Researchers from the University of Vermont and University of Southern Maine",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "September 18, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Access",
+    "Digital health",
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [
+    "Rural populations"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Demand-side analysis of telehealth access — the study identifies overlapping “broadband deserts,” “ambulance deserts,” and “healthcare deserts” across the US, finding roughly 12 million Americans (majority rural) lack suﬀicient broadband for reliable telehealth, with affordability and digital literacy as additional barriers.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2853927"
+  },
+  {
+   "id": "R0017",
+   "added": "2026-09-17",
+   "title": "Risk Factors for Loss of Hospital-Based Obstetric Care in Rural and Urban Hospitals",
+   "authors": "Julia D. Interrante, Caitlin Carroll, Kevan O’Hanlon, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "September 11, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Delivery & organization",
+    "Access",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Rural populations"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Cohort study on risk factors for obstetric-unit and hospital closures — bears on disparities in access to maternity/birth-related care, particularly in rural areas.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2853529"
+  },
+  {
+   "id": "R0016",
+   "added": "2026-09-17",
+   "title": "Beyond the Conventional Narrative: Economic Heterogeneity and Human Capital Among American Indians",
+   "authors": "Randall Akee, Emilia Simeonova",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "September 14, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Essay on measurement and analysis of economic, educational, and health disparities among American Indian populations, and how data limitations obscure true trends in health inequality research.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35730"
+  },
+  {
+   "id": "R0015",
+   "added": "2026-09-17",
+   "title": "The Multigenerational Effects of Legal Access to the Pill on Infant Health",
+   "authors": "Hamid Noghanibehambari, David Slusky, Erdal Tekin, Hoa Vu",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "September 7, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Children & adolescents",
+    "Women & maternal",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [],
+   "data_sources": [
+    "Vital statistics / birth records"
+   ],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Uses restricted-use Natality files (1970–2020) to show that expanded legal access to the contraceptive pill for minors improved birth outcomes (birth weight, low-birth-weight incidence) for the next generation, with gains concentrated among Black families — directly on socioeconomic/racial disparities in birth outcomes.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35722"
+  },
+  {
+   "id": "R0014",
+   "added": "2026-09-16",
+   "title": "Recent Minimum Wage Policy and Its Impacts on Birth Outcomes",
+   "authors": "Yuji Mizushima, David Powell, Margaret Weden, Kate Strully, Allison Appleton",
+   "journal": "Journal of Health Economics",
+   "group": "Elsevier",
+   "pub_date": "Available online 13 September 2026 (Journal Pre-proof)",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Examines how minimum wage policy affects birth outcomes — directly matches the healthinequality / socioeconomic-determinants-of-birth-outcomes keyword.",
+   "doi": "",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0167629626000822"
+  },
+  {
+   "id": "R0013",
+   "added": "2026-09-15",
+   "title": "Dementia and Long-Run Trajectories in Household Finances",
+   "authors": "Jing Li, Kathleen McGarry, Lauren Hersch Nicholas, and Jonathan Skinner",
+   "journal": "AEJ: Economic Policy",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — examines how a major health shock (dementia) shapes household financial trajectories over the long run; relevant to health/economic outcome disparities.",
+   "doi": "10.1257/pol.20251049",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/pol.20251049"
+  },
+  {
+   "id": "R0012",
+   "added": "2026-09-11",
+   "title": "Evaluating and Pricing Health Insurance in Lower-Income Countries: A Field Experiment in India",
+   "authors": "Anup Malani, Cynthia Kinnan, Gabriella Conti, Kosuke Imai, Morgen Miller, Shailender Swaminathan, Alessandra Voena, and Bartosz Woda",
+   "journal": "AEJ: Economic Policy",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Equity",
+    "Access"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [],
+   "countries": [
+    "India"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics field experiment evaluating design and pricing of health insurance in a lower-income setting; bears on health inequality/access to health insurance and uses experimental economics methods.",
+   "doi": "10.1257/pol.20250203&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/pol.20250203&&from=f"
+  },
+  {
+   "id": "R0011",
+   "added": "2026-09-05",
+   "title": "“Invisible Killer”: Seasonal Allergies and Accidents",
+   "authors": "Mika Akesaka and Hitoshi Shigeoka",
+   "journal": "AEJ: Economic Policy",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check (DOI: 10.1257/pol.20240520)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics",
+    "Health Inequality & Disparities",
+    "Mental Health",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Cost & spending",
+    "Equity",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [],
+   "countries": [
+    "Japan"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics paper using quasi-experimental identification (variation in daily pollen counts) with 12 years of Japanese ambulance records (~15 million accidents) to estimate causal effects of a health exposure on non-health outcomes. Methodologically adjacent to Felix’s interest in causal inference applied to health; broad health-economics fit, though it does not touch cost-effectiveness, disparities, mental health, or screening/reminder experiments specifically.",
+   "doi": "10.1257/pol.20240520",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/pol.20240520"
+  },
+  {
+   "id": "R0010",
+   "added": "2026-08-30",
+   "title": "The Long-run Effect of Air Pollution on Survival",
+   "authors": "Julian Reif and Tatyana Deryugina",
+   "journal": "American Economic Review",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — causal estimation of the long-run effect of an environmental exposure on survival/mortality outcomes, a core health economics and causal-inference topic.",
+   "doi": "10.1257/aer.20240584&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20240584&&from=f"
+  },
+  {
+   "id": "R0009",
+   "added": "2026-08-28",
+   "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+   "authors": "Amitabh Chandra, Maurice Dalton, and Douglas O. Staiger",
+   "journal": "American Economic Review",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Quality & safety",
+    "Delivery & organization",
+    "Access",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / health services research; uses causal inference methods to validate hospital quality measures and estimate the causal effect of hospital closures on outcomes — directly relevant to health economics and causal inference methodology.",
+   "doi": "10.1257/aer.20231366&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366&&from=f"
+  },
+  {
+   "id": "R0008",
+   "added": "2026-08-27",
+   "title": "Disentangling Sources of Variation in C-Section Rates",
+   "authors": "Stefanie Fischer, Shuhei Kaneko, Heather Royer, and Corey White",
+   "journal": "AEJ: Economic Policy",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics analysis of variation in obstetric care delivery (C-section rates), directly relevant to health economics and birth outcomes/disparities in care.",
+   "doi": "10.1257/pol.20260196",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/pol.20260196"
+  },
+  {
+   "id": "R0007",
+   "added": "2026-08-27",
+   "title": "Intergenerational Child Mortality Impacts of Deworming: Experimental Evidence from Two Decades of the Kenya Life Panel Survey",
+   "authors": "Michael Walker, Suleiman Asman, Sarah Baird, Lia Fernald, Joan Hamory, Alice Huang, Satoshi Koiso, Michael Kremer, Matthew N. Krupoff, Michelle Layvant, Eric Ochieng, Pooja Suri, and Edward Miguel",
+   "journal": "AEJ: Applied Economics",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Kenya"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Long-run RCT evidence on a health intervention (deworming) and intergenerational child mortality/health outcomes; matches health economics, health disparities in child health, and behavioral/experimental economics applied to health.",
+   "doi": "10.1257/app.20250306",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/app.20250306"
+  },
+  {
+   "id": "R0006",
+   "added": "2026-08-16",
+   "title": "Does Increasing Financial Access to Contraception in the U.S. Reduce Unintended Pregnancies? Evidence from the M-CARES Randomized Controlled Trial at Two Years",
+   "authors": "Martha J. Bailey, Emilia Brito, Deniz Gorgulu, Kelsey Figone, Vanessa Wanner Lang, Alexa Prettyman, and Vanessa K. Dalton",
+   "journal": "AER: Insights",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / experimental economics — RCT evidence on financial access to contraception and reproductive health outcomes, touching on health disparities in access to care.",
+   "doi": "10.1257/aeri.20250644&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aeri.20250644&&from=f"
+  },
+  {
+   "id": "R0005",
+   "added": "2026-08-16",
+   "title": "Social Defaults and Plan Choice: The Case of Spousal Following",
+   "authors": "Tal Gross, Tim Layton, Daniel Prinz, and Julia Yates",
+   "journal": "AER: Insights",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Insurance & financing"
+   ],
+   "methods": [],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — studies default effects and social influence in health insurance plan choice, relevant to behavioral economics applied to health decision-making.",
+   "doi": "10.1257/aeri.20250477&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aeri.20250477&&from=f"
+  },
+  {
+   "id": "R0004",
+   "added": "2026-08-16",
+   "title": "Patient Costs and Physicians’ Information",
+   "authors": "Michael J. Dickstein, Jihye Jeon, and Eduardo Morales",
+   "journal": "American Economic Review",
+   "group": "AEA",
+   "pub_date": "Forthcoming — newly appeared since last check",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending"
+   ],
+   "methods": [],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics — examines how physicians’ information about treatment costs and effectiveness shapes patient care decisions and spending.",
+   "doi": "10.1257/aer.20231717&&from=f",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231717&&from=f"
+  },
+  {
+   "id": "R0003",
+   "added": "2026-08-12",
+   "title": "Spending to Save: The Subscription Model for Eradicating Hepatitis C in Louisiana",
+   "authors": "Not listed in available search snippets — see NBER paper page for full author list",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "August 10, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Payment & reimbursement",
+    "Access"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "",
+   "summary": "",
+   "relevance": "Health economics / cost-effectiveness analysis — examines the subscription-based (“Netflix model”) payment mechanism Louisiana used to expand access to hepatitis C treatment while capping state spending, a direct application of economic evaluation to a public health financing/access problem.",
+   "doi": "",
+   "link": "https://www.nber.org/papers/w35583"
+  },
+  {
+   "id": "R0002",
+   "added": "2026-07-20",
+   "title": "SNAP Participation and Cancer Screening for Adults With Food Insecurity",
+   "authors": "Areesh Mevawalla, Odysseas P. Chatzipanagiotou, Azza Sarfraz, et al. (corresponding author: Timothy M. Pawlik, Ohio State University Wexner Medical Center)",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "Mid-July 2026 (2026;9(7):e2621403; picked up by press coverage on July 17, 2026)",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Equity",
+    "Access"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income",
+    "Cancer patients & survivors"
+   ],
+   "countries": [],
+   "data_sources": [
+    "BRFSS"
+   ],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "A cross-sectional analysis of 251,107 adults (2022 BRFSS) showing food-insecure adults are less likely to be up to date with colorectal cancer screening (aOR 0.78), a disparity that largely disappears among SNAP participants — directly relevant to cancer screening disparities and socioeconomic gaps in healthcare access.",
+   "doi": "",
+   "link": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2851019"
+  },
+  {
+   "id": "R0001",
+   "added": "2026-07-09",
+   "title": "Cost-Effectiveness of Universal Low-Dose Computed Tomographic Lung Cancer Screening in Singapore",
+   "authors": "Ruijie Li, PhD, and colleagues (National Healthcare Group, Singapore)",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "July 8, 2026",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Health Econ & Cost-Effectiveness",
+    "WTP & Preference Elicitation"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Decision / simulation model",
+    "Cohort study"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "Singapore"
+   ],
+   "data_sources": [],
+   "priority": true,
+   "design": "",
+   "summary": "",
+   "relevance": "Cancer screening cost-effectiveness / simulation-based decision modeling — a 9-state Markov cohort model comparing four LDCT lung cancer screening strategies (including a never-smokerinclusive strategy) against a willingness-to-pay threshold, directly matching the priority interest in cost-effectiveness and simulation/decision modeling for cancer screening.",
+   "doi": "10.1001/jamanetworkopen.2026.22042",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.22042"
+  }
+ ]
+}
