@@ -15,3 +15,14 @@ A browsable library of health economics and health services research papers coll
 ## Labels
 
 Each paper can carry many labels in six dimensions: research topic, HSR dimension, method, population, country/region and data source. Filters combine with OR inside a dimension and AND across dimensions.
+
+## How it runs
+
+A scheduled Claude task runs every morning (Asia/Taipei) entirely in the cloud. No personal computer is needed.
+
+- `data/library_master.json` is the source of truth for every paper.
+- `tools/digest_db.py` adds new papers, rebuilds `site/research_library.xlsx`, exports `site/data/library.json` and renders the daily email.
+- `tools/fetch_abstracts.py` adds publisher abstracts only for Creative Commons licensed articles.
+- `state/aea_forthcoming.json` remembers which AEA forthcoming articles were already seen.
+
+The repository is public, so it holds no private notes.
