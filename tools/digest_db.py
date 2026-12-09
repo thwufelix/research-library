@@ -483,25 +483,39 @@ def esc(s):
 
 
 def clean_abstract(a):
-    """Plain-text abstract: strip HTML/JATS tags, keep section breaks as blank lines."""
-    a = str(a or "")
-    a = re.sub(r"(?i)<\s*(h\d|jats:title|title)[^>]*>(.*?)<\s*/\s*\1\s*>", lambda m: "\n\n" + m.group(2).strip().rstrip(":") + ": ", a)
-    a = re.sub(r"(?i)<\s*/?\s*(p|jats:p|br|sec|jats:sec|div)[^>]*>", "\n\n", a)
-    a = re.sub(r"<[^>]+>", "", a)
-    a = html.unescape(a)
-    a = re.sub(r"[ \t]+", " ", a)
-    a = re.sub(r"\s*\n\s*", "\n", a)
+    """Plain-text abstract from JATS/HTML: inline tags (italic, sup, sub) are dropped in place,
+    section titles become "Heading: ", block tags become paragraph breaks, and entities that
+    publishers escaped twice (&amp;lt;) are decoded fully. Whitespace inside the markup never
+    creates a paragraph."""
+    BR = "\x00"
+    a = re.sub(r"\s+", " ", str(a or ""))
+    # pretty-printed XML puts spaces around inline elements: glue super/subscripts and
+    # drop the space between a closing inline tag and following punctuation
+    a = re.sub(r"(?i)\s*(<(?:jats:)?(?:sup|sub)\b[^>]*>)\s*", r"\1", a)
+    a = re.sub(r"(?i)\s*(</(?:jats:)?(?:sup|sub)>)", r"\1", a)
+    a = re.sub(r"(?i)(</(?:jats:)?(?:sup|sub|italic|bold|i|b|em|strong)>)\s+(?=[-,.;:)\]])", r"\1", a)
+    a = re.sub(r"(?i)\s+(</(?:jats:)?(?:italic|bold|i|b|em|strong)>)", r"\1", a)
+    a = re.sub(r"(?i)(<(?:jats:)?(?:italic|bold|i|b|em|strong)\b[^>]*>)\s+", r"\1", a)
+    a = re.sub(r"(?i)<\s*(h\d|jats:title|title)\b[^>]*>(.*?)<\s*/\s*\1\s*>",
+               lambda m: BR + re.sub(r"<[^>]+>", "", m.group(2)).strip().rstrip(":") + ": ", a)
+    a = re.sub(r"(?i)<\s*/?\s*(p|jats:p|br|sec|jats:sec|div|abstract|jats:abstract)\b[^>]*>", BR, a)
+    a = re.sub(r"<[^>]+>", "", a)          # inline markup: italic, bold, sup, sub, ...
+    for _ in range(3):                     # decode after tags are gone, so "&lt;" never looks like a tag
+        b = html.unescape(a)
+        if b == a:
+            break
+        a = b
     paras = []
-    for line in a.split("\n"):
-        line = line.strip()
-        if not line:
+    for chunk in a.split(BR):
+        chunk = re.sub(r"\s+", " ", chunk).strip()
+        if not chunk:
             continue
-        if paras and paras[-1].endswith(": ".strip()) and len(paras[-1]) < 40:
-            paras[-1] = paras[-1] + " " + line
+        if paras and re.fullmatch(r"[A-Z][\w ,&/()-]{1,50}:", paras[-1]):
+            paras[-1] = paras[-1] + " " + chunk
         else:
-            paras.append(line)
+            paras.append(chunk)
     out = "\n\n".join(paras)
-    return re.sub(r"^(Abstract)\s*:?\s*", "", out, flags=re.I).strip()
+    return re.sub(r"^Abstract\s*:?\s*", "", out, flags=re.I).strip()
 
 
 def abstract_html(a, size=14):
