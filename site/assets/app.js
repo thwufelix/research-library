@@ -214,7 +214,7 @@
         ${p.link ? `<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Open full text ↗</a>` : ""}
         <dl class="kv">
           ${p.design ? `<dt>Design</dt><dd>${esc(p.design)}</dd>` : ""}
-          ${p.relevance ? `<dt>Why relevant</dt><dd>${esc(p.relevance)}</dd>` : ""}
+          ${p.relevance ? `<dt>Relevance</dt><dd>${esc(p.relevance)}</dd>` : ""}
           ${row("topics", "Topics")}${row("hsr", "HSR dimension")}${row("methods", "Methods")}
           ${row("populations", "Populations")}${row("countries", "Countries")}${row("data_sources", "Data sources")}
           <dt>Added</dt><dd><a href="#/d/${esc(p.added)}">${esc(p.added)}</a> · ${esc(p.id)}${p.doi ? ` · DOI ${esc(p.doi)}` : ""}</dd>
