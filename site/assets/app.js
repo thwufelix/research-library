@@ -188,7 +188,9 @@
         const m = t.match(/^([A-Z][A-Za-z ,&\/-]{2,40}):\s+([\s\S]*)$/);
         return m ? `<p><b>${esc(m[1])}:</b> ${esc(m[2])}</p>` : `<p>${esc(t)}</p>`;
       }).join("");
-      return `<div class="abs-label">Original abstract · ${esc(p.license || "open access")}</div><div class="summary abstract">${paras}</div>`;
+      let h = `<div class="abs-label">Original abstract · ${esc(p.license || "open access")}</div><div class="summary abstract">${paras}</div>`;
+      if (p.summary && p.abstract.length < 400) h += `<div class="abs-label">Summary by Claude</div><p class="summary">${esc(p.summary)}</p>`;
+      return h;
     }
     if (p.summary) {
       return `<div class="abs-label">Summary by Claude${p.link ? ` · <a href="${esc(p.link)}" target="_blank" rel="noopener">original abstract ↗</a>` : ""}</div><p class="summary">${esc(p.summary)}</p>`;
