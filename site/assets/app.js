@@ -141,6 +141,7 @@
       ? `<p class="summary clamp">${esc(blurb)}</p>`
       : `<p class="summary empty">${esc(p.relevance || "No summary yet.")}</p>`;
     return `<article class="card" style="--tc:${tc}">
+      ${p.group === "Preprints" ? '<div class="pre-badge">Preprint · not peer reviewed</div>' : ""}
       <h2>${p.priority ? '<span class="star" title="Priority: cancer screening">★</span>' : ""}<a href="#/p/${esc(p.id)}">${esc(p.title)}</a></h2>
       <div class="meta"><span class="journal">${esc(p.journal)}</span>${p.pub_date ? " · " + esc(p.pub_date) : ""}${p.authors ? " · " + esc(p.authors) : ""}</div>
       ${summary}
@@ -207,6 +208,7 @@
     const rel = related(p);
     $("#view").innerHTML = `<a class="back" href="#/">← All papers</a>
       <article class="detail" style="--tc:${tcolor(p.topics[0])}">
+        ${p.group === "Preprints" ? '<div class="pre-badge">Preprint · not peer reviewed</div>' : ""}
         <div class="eyebrow">${esc(p.journal)}${p.pub_date ? " · " + esc(p.pub_date) : ""}</div>
         <h1>${p.priority ? '<span class="star">★</span>' : ""}${esc(p.title)}</h1>
         <div class="meta">${esc(p.authors)}</div>

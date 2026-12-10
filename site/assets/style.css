@@ -138,3 +138,5 @@ body:not([data-view="browse"]) .layout { grid-template-columns: minmax(0, 1fr); 
 
 .dl-btn { flex-shrink: 0; font-size: 13px; color: var(--navy); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; white-space: nowrap; }
 .dl-btn:hover { border-color: var(--navy); }
+
+.pre-badge { display: inline-block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: #B45309; border: 1px solid #B45309; border-radius: 3px; padding: 1px 6px; margin-bottom: 6px; }

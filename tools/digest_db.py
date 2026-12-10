@@ -79,6 +79,8 @@ WIDTHS = {"ID": 8, "Date Added": 11, "Title": 50, "Authors": 24, "Journal": 22, 
           "Why Relevant": 45, "DOI": 24, "Link": 30, "Origin": 9, "My Notes": 30}
 
 JOURNAL_ALIASES = [
+    (r"medrxiv|10\.1101/20\d\d\.", "medRxiv"),
+    (r"\bssrn\b|papers\.ssrn\.com|10\.2139/ssrn", "SSRN"),
     (r"american journal of health economics|\bajhe\b|/ajhe", "American Journal of Health Economics"),
     (r"european journal of health economics|\bejhe\b|s10198-", "European Journal of Health Economics"),
     (r"ssm\s*[-–:]?\s*population health|ssmph", "SSM - Population Health"),
@@ -118,6 +120,7 @@ JOURNAL_ALIASES = [
     (r"nber", "NBER Working Paper"),
 ]
 GROUPS = [
+    ("medRxiv", "Preprints"), ("SSRN", "Preprints"),
     ("American Journal of Public Health", "Public health"), ("Lancet Public Health", "Public health"),
     ("Journal of Epidemiology & Community Health", "Public health"), ("SSM - Population Health", "Public health"),
     ("American Journal of Health Economics", "Econ field journals"), ("European Journal of Health Economics", "Econ field journals"),
@@ -529,17 +532,35 @@ def abstract_html(a, size=14):
     return "".join(out)
 
 
-def cmd_email(path, date, out_html, checked):
+def is_preprint(r):
+    return journal_group(str(r.get("Journal", ""))) == "Preprints"
+
+
+def load_methods_note(path):
+    """Methods note JSON: {"method", "title", "body" (paragraphs separated by blank lines),
+    "references": [{"citation", "url"}]}. Returns None when absent or incomplete."""
+    if not path or not os.path.exists(path):
+        return None
+    n = json.load(open(path, encoding="utf-8"))
+    if not (n.get("title") and n.get("body") and n.get("references")):
+        return None
+    return n
+
+
+def cmd_email(path, date, out_html, checked, methods_path=None):
     added = json.load(open(path, encoding="utf-8"))
+    note = load_methods_note(methods_path)
     recs = load_records()
     total = len(recs)
+    journal_items = [r for r in added if not is_preprint(r)]
+    preprints = [r for r in added if is_preprint(r)]
     groups = defaultdict(list)
-    for r in added:
+    for r in journal_items:
         ts = [t for t in str(r.get("Topics", "")).split("; ") if t]
         groups[ts[0] if ts else "Other"].append(r)
     order = [t for t in TOPICS if t in groups] + [t for t in groups if t not in TOPICS]
 
-    NAVY, MUTED, LINE = "#1F3A5F", "#6B7280", "#E5E7EB"
+    NAVY, MUTED, LINE, AMBER = "#1F3A5F", "#6B7280", "#E5E7EB", "#B45309"
     SITE = site_url()
     COLORS = {
         "Cancer Screening & Decision Modeling": "#B45309", "Health Econ & Cost-Effectiveness": "#1D4ED8",
@@ -553,6 +574,49 @@ def cmd_email(path, date, out_html, checked):
         return (f'<span style="display:inline-block;margin:0 4px 4px 0;padding:2px 8px;border-radius:10px;'
                 f'font-size:11px;color:{c};border:1px solid {c};">{esc(label or t)}</span>')
 
+    def tag(text, color):
+        return (f'<span style="display:inline-block;font-size:10.5px;letter-spacing:.5px;padding:1px 6px;'
+                f'border:1px solid {color};color:{color};border-radius:3px;margin-right:6px;">{esc(text)}</span>')
+
+    def card(r, c):
+        out = []
+        star = f'<span style="color:{AMBER};">★ </span>' if r.get("Priority") else ""
+        title = esc(r.get("Title"))
+        link = r.get("Link")
+        ttl = (f'<a href="{esc(link)}" style="color:{NAVY};text-decoration:none;">{title}</a>' if link else title)
+        out.append(f'<div style="margin:0 0 18px;padding:12px 14px;border-left:4px solid {c};background:#F9FAFB;border-radius:4px;">')
+        if is_preprint(r):
+            out.append(f'<div style="margin-bottom:4px;">{tag("PREPRINT · NOT PEER REVIEWED", AMBER)}</div>')
+        out.append(f'<div style="font-size:15px;font-weight:bold;">{star}{ttl}</div>')
+        meta = " · ".join(x for x in [esc(r.get("Journal")), esc(r.get("Pub Date"))] if x)
+        out.append(f'<div style="font-size:12px;color:{MUTED};margin:2px 0 8px;">{meta}'
+                   + (f'<br>{esc(r.get("Authors"))}' if r.get("Authors") else "") + "</div>")
+        if r.get("Abstract"):
+            out.append(f'<div style="font-size:11px;letter-spacing:.5px;color:{MUTED};margin-bottom:4px;">'
+                       f'ORIGINAL ABSTRACT · {esc(r.get("License") or "open access")}</div>')
+            out.append(f'<div style="margin:0 0 8px;">{abstract_html(r.get("Abstract"))}</div>')
+        if r.get("Summary") and (not r.get("Abstract") or len(str(r.get("Abstract"))) < 400):
+            out.append(f'<div style="font-size:11px;letter-spacing:.5px;color:{MUTED};margin-bottom:4px;">SUMMARY BY CLAUDE</div>')
+            out.append(f'<p style="margin:0 0 6px;font-size:14px;">{esc(r.get("Summary"))}</p>')
+            if link and not r.get("Abstract"):
+                out.append(f'<div style="font-size:12px;margin-bottom:8px;"><a href="{esc(link)}" style="color:{NAVY};">Original abstract →</a></div>')
+        if r.get("Design"):
+            out.append(f'<div style="font-size:13px;margin-bottom:4px;"><b>Design:</b> {esc(r.get("Design"))}</div>')
+        if r.get("Why Relevant"):
+            out.append(f'<div style="font-size:13px;margin-bottom:6px;"><b>Relevance:</b> {esc(r.get("Why Relevant"))}</div>')
+        labels = []
+        for col in ("Methods", "Populations", "Countries", "Data Sources", "HSR Dimensions"):
+            labels += as_list(r.get(col))
+        if labels:
+            out.append(f'<div style="font-size:12px;color:{MUTED};margin-bottom:6px;"><b>Labels:</b> {esc(" · ".join(labels))}</div>')
+        others = [x for x in str(r.get("Topics", "")).split("; ") if x]
+        lib = (f' &nbsp;<a href="{esc(SITE)}#/p/{esc(r.get("ID"))}" style="font-size:12px;color:{NAVY};">Open in library →</a>'
+               if SITE else "")
+        out.append('<div>' + "".join(chip(x) for x in others)
+                   + f'<span style="font-size:11px;color:{MUTED};"> &nbsp;ID {esc(r.get("ID"))}</span>{lib}</div>')
+        out.append("</div>")
+        return out
+
     p = []
     p.append('<div style="font-family:Helvetica,Arial,sans-serif;max-width:680px;margin:0 auto;color:#111827;line-height:1.5;">')
     p.append(f'<div style="border-top:6px solid {NAVY};border-left:1px solid {LINE};border-right:1px solid {LINE};padding:16px 22px 8px;border-radius:8px 8px 0 0;">'
@@ -563,10 +627,11 @@ def cmd_email(path, date, out_html, checked):
                 if SITE else "")
              + '</div>')
     p.append(f'<div style="border:1px solid {LINE};border-top:none;padding:16px 22px;border-radius:0 0 8px 8px;">')
-    if added:
-        jcount = Counter(r.get("Journal") for r in added)
-        p.append(f'<p style="margin:0 0 8px;font-size:15px;"><b>{len(added)} new relevant '
-                 f'{"paper" if len(added)==1 else "papers"} today</b> '
+
+    if journal_items:
+        jcount = Counter(r.get("Journal") for r in journal_items)
+        p.append(f'<p style="margin:0 0 8px;font-size:15px;"><b>{len(journal_items)} new relevant '
+                 f'{"paper" if len(journal_items)==1 else "papers"} today</b> '
                  f'<span style="color:{MUTED};">({esc(", ".join(f"{j} {n}" for j, n in jcount.most_common()))})</span></p>')
         p.append('<p style="margin:0 0 4px;">' + "".join(chip(t, f"{t} · {len(groups[t])}") for t in order) + "</p>")
         for t in order:
@@ -574,42 +639,37 @@ def cmd_email(path, date, out_html, checked):
             p.append(f'<h3 style="margin:22px 0 10px;padding-bottom:4px;font-size:16px;color:{c};'
                      f'border-bottom:2px solid {c};">{esc(t)}</h3>')
             for r in groups[t]:
-                star = '<span style="color:#B45309;">★ </span>' if r.get("Priority") else ""
-                title = esc(r.get("Title"))
-                link = r.get("Link")
-                ttl = (f'<a href="{esc(link)}" style="color:{NAVY};text-decoration:none;">{title}</a>' if link else title)
-                p.append(f'<div style="margin:0 0 18px;padding:12px 14px;border-left:4px solid {c};background:#F9FAFB;border-radius:4px;">')
-                p.append(f'<div style="font-size:15px;font-weight:bold;">{star}{ttl}</div>')
-                meta = " · ".join(x for x in [esc(r.get("Journal")), esc(r.get("Pub Date"))] if x)
-                p.append(f'<div style="font-size:12px;color:{MUTED};margin:2px 0 8px;">{meta}'
-                         + (f'<br>{esc(r.get("Authors"))}' if r.get("Authors") else "") + "</div>")
-                if r.get("Abstract"):
-                    p.append(f'<div style="font-size:11px;letter-spacing:.5px;color:{MUTED};margin-bottom:4px;">'
-                             f'ORIGINAL ABSTRACT · {esc(r.get("License") or "open access")}</div>')
-                    p.append(f'<div style="margin:0 0 8px;">{abstract_html(r.get("Abstract"))}</div>')
-                if r.get("Summary") and (not r.get("Abstract") or len(str(r.get("Abstract"))) < 400):
-                    p.append(f'<div style="font-size:11px;letter-spacing:.5px;color:{MUTED};margin-bottom:4px;">'
-                             f'SUMMARY BY CLAUDE</div>')
-                    p.append(f'<p style="margin:0 0 6px;font-size:14px;">{esc(r.get("Summary"))}</p>')
-                    if link and not r.get("Abstract"):
-                        p.append(f'<div style="font-size:12px;margin-bottom:8px;"><a href="{esc(link)}" style="color:{NAVY};">Original abstract →</a></div>')
-                if r.get("Design"):
-                    p.append(f'<div style="font-size:13px;margin-bottom:4px;"><b>Design:</b> {esc(r.get("Design"))}</div>')
-                if r.get("Why Relevant"):
-                    p.append(f'<div style="font-size:13px;margin-bottom:6px;"><b>Relevance:</b> {esc(r.get("Why Relevant"))}</div>')
-                labels = []
-                for col in ("Methods", "Populations", "Countries", "Data Sources", "HSR Dimensions"):
-                    labels += as_list(r.get(col))
-                if labels:
-                    p.append(f'<div style="font-size:12px;color:{MUTED};margin-bottom:6px;"><b>Labels:</b> {esc(" · ".join(labels))}</div>')
-                others = [x for x in str(r.get("Topics", "")).split("; ") if x]
-                lib = (f' &nbsp;<a href="{esc(SITE)}#/p/{esc(r.get("ID"))}" style="font-size:12px;color:{NAVY};">Open in library →</a>'
-                       if SITE else "")
-                p.append('<div>' + "".join(chip(x) for x in others)
-                         + f'<span style="font-size:11px;color:{MUTED};"> &nbsp;ID {esc(r.get("ID"))}</span>{lib}</div>')
-                p.append("</div>")
+                p += card(r, c)
     else:
-        p.append('<p style="font-size:15px;margin:0;"><b>No new relevant papers today.</b></p>')
+        p.append('<p style="font-size:15px;margin:0 0 6px;"><b>No new journal articles today.</b></p>'
+                 + (f'<p style="font-size:13px;color:{MUTED};margin:0;">Below: new working papers and preprints, '
+                    f'and a short methods note.</p>' if (preprints or note) else ""))
+
+    if preprints:
+        p.append(f'<h3 style="margin:24px 0 6px;padding-bottom:4px;font-size:16px;color:{AMBER};'
+                 f'border-bottom:2px solid {AMBER};">Working papers &amp; preprints</h3>')
+        p.append(f'<p style="font-size:12px;color:{MUTED};margin:0 0 12px;">Not yet peer reviewed. '
+                 f'Findings may change before journal publication.</p>')
+        for r in preprints:
+            p += card(r, AMBER)
+
+    if note:
+        p.append(f'<div style="margin:24px 0 8px;padding:14px 16px;border:1px solid {LINE};border-top:4px solid #374151;border-radius:6px;">')
+        p.append(f'<div style="font-size:11px;letter-spacing:1px;color:{MUTED};">METHODS NOTE'
+                 + (f' · {esc(note.get("method"))}' if note.get("method") else "") + '</div>')
+        p.append(f'<div style="font-size:16px;font-weight:bold;margin:4px 0 8px;color:#111827;">{esc(note["title"])}</div>')
+        for para in str(note["body"]).split("\n\n"):
+            if para.strip():
+                p.append(f'<p style="margin:0 0 8px;font-size:14px;">{esc(para.strip())}</p>')
+        p.append(f'<div style="font-size:12px;font-weight:bold;margin:10px 0 4px;">References</div><ol style="margin:0;padding-left:18px;font-size:12px;color:#374151;">')
+        for ref in note["references"]:
+            cit = esc(ref.get("citation"))
+            url = ref.get("url")
+            p.append(f'<li style="margin-bottom:3px;">{cit}' + (f' <a href="{esc(url)}" style="color:{NAVY};">{esc(url)}</a>' if url else "") + '</li>')
+        p.append('</ol>')
+        p.append(f'<div style="font-size:11px;color:{MUTED};margin-top:8px;">Written by Claude from the references above. '
+                 f'Check the original sources before citing.</div></div>')
+
     if checked:
         p.append(f'<p style="font-size:12px;color:{MUTED};margin-top:18px;">Sources checked: {esc(checked)}</p>')
     tc = Counter()
@@ -627,8 +687,18 @@ def cmd_email(path, date, out_html, checked):
     body = "\n".join(p)
     with open(out_html, "w", encoding="utf-8") as f:
         f.write(body)
-    n = len(added)
-    subject = (f"Research Digest {date} — {n} new paper{'s' if n != 1 else ''}" if n else f"Research Digest {date} — no new papers")
+    nj, npp = len(journal_items), len(preprints)
+    if nj:
+        subject = f"Research Digest {date} — {nj} new paper{'s' if nj != 1 else ''}"
+        if npp:
+            subject += f" + {npp} preprint{'s' if npp != 1 else ''}"
+    else:
+        bits = ["no new journal papers"]
+        if npp:
+            bits.append(f"{npp} preprint{'s' if npp != 1 else ''}")
+        if note:
+            bits.append("methods note")
+        subject = f"Research Digest {date} — " + " · ".join(bits)
     print(json.dumps({"subject": subject, "html": out_html, "chars": len(body)}))
 
 
@@ -639,6 +709,7 @@ def main():
     a.add_argument("--date", default=dt.date.today().isoformat()); a.add_argument("--out")
     e = sub.add_parser("email"); e.add_argument("json"); e.add_argument("--date", required=True)
     e.add_argument("--html", required=True); e.add_argument("--checked", default="")
+    e.add_argument("--methods-note", default=None, help="JSON file with a methods note (empty-journal days)")
     sub.add_parser("rebuild"); sub.add_parser("stats")
     rt = sub.add_parser("retag"); rt.add_argument("--force", action="store_true")
     ex = sub.add_parser("export-site"); ex.add_argument("out")
@@ -647,7 +718,7 @@ def main():
     if args.cmd == "add":
         cmd_add(args.json, args.origin, args.date, args.out)
     elif args.cmd == "email":
-        cmd_email(args.json, args.date, args.html, args.checked)
+        cmd_email(args.json, args.date, args.html, args.checked, args.methods_note)
     elif args.cmd == "retag":
         cmd_retag(args.force)
     elif args.cmd == "enrich":
