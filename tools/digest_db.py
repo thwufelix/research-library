@@ -81,6 +81,7 @@ WIDTHS = {"ID": 8, "Date Added": 11, "Title": 50, "Authors": 24, "Journal": 22, 
 JOURNAL_ALIASES = [
     (r"medrxiv|10\.1101/20\d\d\.", "medRxiv"),
     (r"\bssrn\b|papers\.ssrn\.com|10\.2139/ssrn", "SSRN"),
+    (r"\barxiv\b|10\.48550/", "arXiv"),
     (r"american journal of health economics|\bajhe\b|/ajhe", "American Journal of Health Economics"),
     (r"european journal of health economics|\bejhe\b|s10198-", "European Journal of Health Economics"),
     (r"ssm\s*[-–:]?\s*population health|ssmph", "SSM - Population Health"),
@@ -120,7 +121,7 @@ JOURNAL_ALIASES = [
     (r"nber", "NBER Working Paper"),
 ]
 GROUPS = [
-    ("medRxiv", "Preprints"), ("SSRN", "Preprints"),
+    ("medRxiv", "Preprints"), ("SSRN", "Preprints"), ("arXiv", "Preprints"),
     ("American Journal of Public Health", "Public health"), ("Lancet Public Health", "Public health"),
     ("Journal of Epidemiology & Community Health", "Public health"), ("SSM - Population Health", "Public health"),
     ("American Journal of Health Economics", "Econ field journals"), ("European Journal of Health Economics", "Econ field journals"),
