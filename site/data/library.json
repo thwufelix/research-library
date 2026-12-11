@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-10 08:13",
-  "count": 168,
+  "generated": "2026-12-11 08:16",
+  "count": 173,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,195 @@
   }
  },
  "papers": [
+  {
+   "id": "R0175",
+   "added": "2026-12-11",
+   "title": "Is college availability associated with later-life cognition? Findings from the US Health and Retirement Study",
+   "authors": "Hebert J, Irish AM, Khadka A, Pacca L, Thomas MD, Hamad R, Glymour MM, Vable AM",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026 (online 2026-12-10)",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "HRS"
+   ],
+   "priority": false,
+   "design": "Health and Retirement Study; college availability as exposure for later-life cognition",
+   "summary": "This study asks whether the availability of colleges, an exposure tied to educational opportunity, is associated with cognition in later life among US older adults, using data from the Health and Retirement Study. The specific measure of college availability, the analytic design and the estimated associations could not be verified because the abstract was not accessible. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Education as a social determinant of cognitive aging, using a structural exposure (college availability) that is less prone to individual selection than attained schooling.",
+   "doi": "10.1016/j.socscimed.2026.120133",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120133"
+  },
+  {
+   "id": "R0174",
+   "added": "2026-12-11",
+   "title": "Gambling Habit Hacker Mobile App for Adult Gamblers: A Microrandomized Trial and Single-Arm Outcome Evaluation",
+   "authors": "Rodda SN, Merkouris SS, Greenwood CJ, Youssef GJ, Thomas AC, Lubman DI, Dowling NA",
+   "journal": "JMIR mHealth and uHealth",
+   "group": "JMIR",
+   "pub_date": "2026-12-10",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Telehealth & Digital Health",
+    "Mental Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Health outcomes"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [
+    "Australia"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Microrandomized trial (n=174) with EMAs over 28 days and 6-month single-arm follow-up, Australia",
+   "summary": "A microrandomized trial of a just-in-time adaptive smartphone app found that in-the-moment action and coping planning did not significantly improve adherence to gambling expenditure limits versus a minimal prompt, although day-level analyses showed lower unplanned expenditure. Within-group follow-up showed large reductions in expenditure and gambling severity at 6 months.",
+   "abstract": "Background: People experiencing gambling problems often struggle to adhere to their intention to reduce time and money spent gambling. While many techniques reduce gambling harm, consistently applying them across settings and at the right time is challenging. Tailored, real-time support could enhance behavior change efforts.\n\nObjective: This optimization trial aimed to select and refine components and decision rules to construct a Just-in-Time Adaptive Intervention to help people adhere to gambling limits. Drawing on the Health Action Process Approach and Self-Determination Theory, the primary aim was to assess the effect of action and coping planning versus a minimal intervention on adherence to expenditure limits. The primary proximal outcome was goal adherence, defined as unplanned expenditure (≥10% over planned expenditure per day). Secondary outcomes included intention strength, goal self-efficacy, and urge self-efficacy.\n\nMethods: We conducted a fully automated and blinded microrandomized trial (MRT) with 50:50 randomization and a 6-month exploratory within-group follow-up. Participants were recruited online; eligibility included residing in Australia, enabling notifications, and seeking gambling support. The Gambling Habit Hacker smartphone app delivered tailored behavior change techniques, including goal setting, action and coping planning, and self-monitoring. The MRT randomized 174 participants to test whether the app provided in-the-moment support for adhering to limits. Participants set personal expenditure goals and completed 3 Ecological Momentary Assessments (EMAs) daily for 28 days, tracking adherence, intention strength, self-efficacy, and high-risk situations. At each EMA, participants needing support were microrandomized to receive action/coping planning with support or a minimal intervention condition involving selection of a self-enactable strategy without support.\n\nResults: In total, 174 participants (mostly male: n=119, 68%) completed at least 1 EMA during the 28-day MRT. Most reported moderate or mild gambling severity (91/174, 52%). An intervention was delivered at least once to most participants (140/174, 80%). Preliminary findings suggest that the intervention did not increase the probability of adherence compared to no intervention. Supplementary analyses where findings from the EMAs were collapsed across each day revealed that the intervention was associated with lower rates of unplanned gambling expenditure when compared with the minimal intervention condition. Exploratory within-group follow-up showed a large reduction in monthly expenditure (from Aus $2700 [US $1890] to just over Aus $260 [US $182]; Aus $1=US $0.70 as of November 2, 2026) and gambling frequency (from 8-9 to 1-2 sessions) at 6 months. Significant improvements with small-to-large effect sizes were also observed at posttreatment and maintained at follow-up for gambling severity (dz=–0.91), self-efficacy (dz=–0.42), psychological distress (dz=–0.52), and well-being (dz=0.70).\n\nConclusions: Gambling Habit Hacker showed no significant difference in adherence to limits between tailored intervention and minimal intervention conditions. Exploratory within-groups analysis indicated strong overall effects over time. Future studies should explore an optimized version of the app that is subject to a randomized controlled study design.\n\nTrial Registration: Australian New Zealand Clinical Trials Registry ACTRN12622000497707; https://tinyurl.com/2p7ehhwh",
+   "license": "CC license (open-access journal)",
+   "relevance": "Behavioral intervention timing in health: tests just-in-time, notification-triggered support with a microrandomized design, relevant to reminder timing and digital behavior-change research.",
+   "doi": "10.2196/76939",
+   "link": "https://doi.org/10.2196/76939"
+  },
+  {
+   "id": "R0173",
+   "added": "2026-12-11",
+   "title": "Contact Days Across Institutions Among Adults With Advanced Non–Small Cell Lung Cancer",
+   "authors": "Gupta A, Nguyen P, Goldie CL, Wilson BE, Booth CM, Hanna TP",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-10",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Quality & safety",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Population-based retrospective cohort, 15 Ontario institutions, advanced NSCLC diagnosed 2014-2017",
+   "summary": "Population-based cohort study of 884 patients with advanced NSCLC treated at 15 Ontario institutions, measuring institutional variation in the share of days with health care contact. Contact days averaged about 21% of the disease course, and the highest-contact institution had about 6% more contact days than the lowest, driven mainly by inpatient care and aggressive end-of-life care.",
+   "abstract": "Importance: Patients with advanced-stage non–small cell lung cancer (NSCLC) spend on average 1 in 5 days with health care contact, but patterns of institutional-level variation in contact days are unknown.\n\nObjective: To evaluate differences in contact day patterns for patients receiving treatment across different institutions in the same provincial health system.\n\nDesign, Setting, and Participants: This retrospective population-based cohort study was performed at 15 institutions in Ontario, Canada. Participants included adults diagnosed with advanced-stage NSCLC from January 1, 2014, to December 31, 2017, who were receiving systemic therapy, had a minimum survival of 8 months, and underwent follow-up through December 31, 2019. Analyses were conducted from February 14 to September 12, 2025.\n\nExposure: Institutions treating at least 11 eligible patients.\n\nMain Outcomes and Measures: Model-based adjusted patient-level percentage of contact days (total, inpatient, and ambulatory) in the month after diagnosis, during systemic therapy, and during the course of the disease. The mean and range of institutional-level percentage of contact day outcomes were summarized. To evaluate sources of institutional variation, institution-level quality-of-care indicators such as aggressive and supportive end-of-life care were also summarized.\n\nResults: A total of 884 individuals (median age, 66 [IQR, 59-73] years; 458 [51.8%] female) with a mean (SD) overall survival of 14.1 (4.5) months were treated at 15 institutions, with none lost to follow-up. Overall, the adjusted mean (SD) percentage of contact days was 20.7% (2.4%; range, 18.2%-24.0%) during the whole disease period, 18.2% (2.6%; range, 15.7%-21.0%) during systemic therapy, and 32.5% (5.1%; range, 28.2%-39.4%) in the month after diagnosis. The institutional-level range (absolute difference between highest and lowest institutional rates) was larger for inpatient (5.5 percentage points) than ambulatory (3.9 percentage points) days. Institutions with higher contact day percentages tended to have higher levels of aggressive end-of-life care.\n\nConclusions and Relevance: In this cohort study, patients receiving care at the institution with the highest (vs lowest) frequency of contact days experienced approximately 6% more contact days (about 1 additional day every 2 weeks, or 25 days over the mean survival of 14.1 months). This variation largely reflected differences in inpatient care and aggressive end-of-life care rather than ambulatory care. These data can assist patients, care partners, health systems, payers, and policymakers in ultimately addressing actionable excess in contact day frequencies.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Health services research on practice variation in care intensity and patient time burden across institutions within a single-payer system, with implications for payers and quality measurement.",
+   "doi": "10.1001/jamanetworkopen.2026.48241",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.48241"
+  },
+  {
+   "id": "R0172",
+   "added": "2026-12-11",
+   "title": "Medicaid Access and Mental Health Emergency Department Visits Among Pediatric Patients",
+   "authors": "Surya Narayana R, Flores MG",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-10",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Utilization",
+    "Access",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Interrupted time series",
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data",
+    "ACS / Census"
+   ],
+   "priority": false,
+   "design": "Two-break segmented regression ITS, Texas all-payer hospital discharge data (THCIC) 2018-2024",
+   "summary": "The research letter examines how pediatric mental health emergency department (ED) visits in Texas changed after Medicaid continuous-enrollment protections ended and disenrollments began in 2023. Using the statewide all-payer THCIC discharge database for 2018-2024 (280,939 visits by children aged 0-17), the authors estimate a 2-break segmented interrupted time series with breaks at 2020 Q1 and 2023 Q3, stratified by payer, sex, age and diagnosis, with Newey-West standard errors. After 2023 Q3, Medicaid-paid visits fell by 72 per 100,000 children (95% CI, -98 to -47), commercially insured visits did not change significantly, and uninsured visits rose by 17 per 100,000 (95% CI, 1 to 33); declines were concentrated among girls, ages 10-17, and suicide-related and mood/anxiety visits. The authors interpret the pattern as consistent with coverage displacement, with uninsured visits offsetting about a quarter of the Medicaid decline, and caution that the denominator is all Texas children, the series are unadjusted, and results may not generalize beyond Texas.",
+   "abstract": "This cross-sectional study of children in Texas examines rates of mental health emergency department visits by payer and changes following Medicaid disenrollment.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Policy evaluation of Medicaid unwinding using an interrupted time series, linking insurance coverage loss to pediatric mental health care use and payer shifts among low-income children.",
+   "doi": "10.1001/jamanetworkopen.2026.48220",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.48220"
+  },
+  {
+   "id": "R0171",
+   "added": "2026-12-11",
+   "title": "Retail Prescription Drug Spending Concentration Among US Patients",
+   "authors": "Sahu M, Lescinsky HK, Feldman WB, Anderson KE, Dieleman JL, Kesselheim AS",
+   "journal": "JAMA",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-10",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Pharmaceuticals"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Research letter; descriptive trends in concentration of US retail prescription drug spending",
+   "summary": "This research letter estimates trends in the share of gross, net and out-of-pocket retail prescription drug spending borne by the highest-spending US patients. The authors motivate the question by noting that drug spending has historically been less concentrated than inpatient and emergency spending, but that low-cost generics for common chronic conditions and high-cost specialty and novel therapies may be concentrating spending among fewer patients. Data source, years and the estimated spending shares were not available in the accessible metadata. (Abstract not accessible; summary based on the publisher's article summary and introduction.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Health economics of pharmaceutical spending: documents whether US retail drug spending is becoming concentrated among a small group of high-cost patients, relevant to benefit design and out-of-pocket burden policy.",
+   "doi": "10.1001/jama.2026.24103",
+   "link": "https://doi.org/10.1001/jama.2026.24103"
+  },
   {
    "id": "R0170",
    "added": "2026-12-10",
