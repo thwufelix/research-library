@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-11 08:16",
-  "count": 173,
+  "generated": "2026-12-12 08:12",
+  "count": 186,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,492 @@
   }
  },
  "papers": [
+  {
+   "id": "R0188",
+   "added": "2026-12-12",
+   "title": "Public Awareness and Uptake of Lung Cancer Screening After the 2021 US Preventive Services Task Force and 2022 Medicare Eligibility Expansions: Quasi-Experimental Infodemiology and Electronic Health Record Study (Preprint)",
+   "authors": "Towe CW, Herman Z, Carter-Bawa L",
+   "journal": "JMIR Public Health and Surveillance",
+   "group": "JMIR",
+   "pub_date": "2026-12-10 (accepted manuscript)",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Policy evaluation",
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data",
+    "EHR data"
+   ],
+   "priority": true,
+   "design": "Quasi-experimental evaluation of the 2021 USPSTF and 2022 Medicare lung cancer screening eligibility expansions",
+   "summary": "This accepted manuscript uses a quasi-experimental design to assess how public awareness and uptake of lung cancer screening changed after the 2021 USPSTF guideline and the 2022 Medicare eligibility expansions. Data sources, effect sizes and conclusions could not be verified because the abstract was not accessible. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Policy evaluation of cancer screening eligibility changes on screening awareness and uptake.",
+   "doi": "10.2196/107534",
+   "link": "https://doi.org/10.2196/107534"
+  },
+  {
+   "id": "R0187",
+   "added": "2026-12-12",
+   "title": "Unconditional Cash Assistance During the COVID-19 Pandemic and Infant Health",
+   "authors": "Ruffini K",
+   "journal": "Journal of Human Resources",
+   "group": "Econ field journals",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Children & adolescents",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Quasi-experiment using household-composition variation in pandemic stimulus and child tax credit payments",
+   "summary": "The paper asks whether unconditional cash transfers improve infant health, exploiting differences in pandemic-era stimulus and expanded child tax credit payments that depended on household composition. In the working-paper version, an additional $100 in transfers lowers the rate of low birthweight by about 2 to 3 percent, with larger effects for payments received later in pregnancy and similar effects across groups. The author points to more prenatal care and better maternal health as mechanisms. (Abstract of the journal version not accessible; summary based on the 2023 Federal Reserve Bank of Minneapolis working-paper version.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Causal evidence on income support and birth outcomes, central to the SES and birth-outcomes literature.",
+   "doi": "10.3368/jhr.0424-13536r1",
+   "link": "https://doi.org/10.3368/jhr.0424-13536r1"
+  },
+  {
+   "id": "R0186",
+   "added": "2026-12-12",
+   "title": "School Calendars and Student Obesity",
+   "authors": "Graves J, von Hippel PT",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "2026-12-10",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Prevention & screening",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Difference-in-differences"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Staggered DiD, 675 California public schools switching from year-round to traditional calendars over 20 years",
+   "summary": "A staggered difference-in-differences study of 675 California schools finds that switching from multi-track year-round to traditional calendars reduced student weight by about one pound and overweight and obesity prevalence by 1-2 percentage points, while other calendar switches had no significant effect.",
+   "abstract": "US elementary students' obesity prevalence rises during summer and falls during the school year. One explanation is that school provides structure that supports healthy behaviors, including regular schedules around sleep, eating, and physical activity. This seasonal pattern raises the question of whether “year‐round” school calendars, which shorten summer vacation without increasing total days in school, could affect obesity. Such calendars could reduce obesity by shortening summer or increase it by disrupting the structure offered by traditional schedules. Disruption may be greatest in “multi‐track” year‐round schools, where students attend on rotating schedules, complicating school planning and family routines. We estimate the effects of school calendars in California public schools by studying 675 schools that switched from year‐round to traditional schedules over 20 years. In a staggered difference‐in‐differences design, we find that switching from multi‐track year‐round to traditional calendars reduced student weight by about one pound and lowered overweight and obesity prevalence by 1–2 percentage points. Other calendar switches had no significant effect. These results suggest that the influence of year‐round calendars operates not through the length of summer vacation, but through the extent to which calendars preserve or disrupt school, family, and care routines.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Staggered DiD evaluation of an education policy with child health effects.",
+   "doi": "10.1002/hec.70189",
+   "link": "https://doi.org/10.1002/hec.70189"
+  },
+  {
+   "id": "R0185",
+   "added": "2026-12-12",
+   "title": "GP–specialist referral network and psychiatric specialist consultation waiting times and fees",
+   "authors": "Yang O, Zhang Y",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026 (online 2026-12-11)",
+   "topics": [
+    "Mental Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Access",
+    "Cost & spending",
+    "Delivery & organization"
+   ],
+   "methods": [],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Analysis of GP-specialist referral networks and psychiatric consultation waiting times and fees",
+   "summary": "The article examines how the referral network linking general practitioners and specialists relates to waiting times and fees for psychiatric specialist consultations. The data, design and findings could not be verified because the abstract was not accessible. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Health economics of access to specialist mental health care, focusing on referral networks, waiting times and out-of-pocket fees.",
+   "doi": "10.1016/j.socscimed.2026.120068",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120068"
+  },
+  {
+   "id": "R0184",
+   "added": "2026-12-12",
+   "title": "Social care resource utilisation and costs associated with community-acquired COVID-19 infections among antiviral-eligible adults at high risk of progressing to severe COVID-19: a secondary analysis of the DISCOVER dataset",
+   "authors": "Mugwagwa T, Castanon A, Chaudhary MA, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026 (online 2026-12-10)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Older adults",
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "EHR data"
+   ],
+   "priority": false,
+   "design": "Propensity-matched cohort, linked social care, primary care and hospital records (Discover), 2022-2025",
+   "summary": "Using the same matched North-West London cohort, the study finds that adults at high risk of severe COVID-19 who had a recorded diagnosis used more social care afterwards, with higher care home admissions and social care costs of about £1,173 versus £758 per person per year.",
+   "abstract": "Objectives: To estimate differences in social care resource utilisation (SCRU) and associated costs in adults at high risk of progressing to severe disease with and without a COVID-19 diagnosis who met the study’s antiviral eligibility criteria.\n\nDesign: Population-based matched cohort study using routinely collected electronic social care, primary care linked with hospital and social care records (the Discover dataset). Adults with a COVID-19 diagnosis between January 2022 and January 2024 were propensity-score matched 1:1 to comparators without COVID-19 on clinical and demographic characteristics. Follow-up ended at death, deregistration from Discover, or 31 January 2025.\n\nSetting: Approximately 4.7 million people with a general practitioner record in North-West London.\n\nParticipants: 847 135 adults aged ≥18 years, classified as antiviral treatment eligible according to National Institute for Health and Care Excellence (NICE) COVID-19 therapeutics eligibility criteria. Sensitivity analyses classified antiviral eligibility populations according to Centers for Disease Control and Prevention (CDC) and Haute Autorité de Santé (HAS) eligibility criteria.\n\nPrimary and secondary outcome measures: SCRU (including domiciliary care and care home placements) and associated costs reported overall and by subcategory. Length of stay for care home admissions was also measured. A sub-analysis of individuals with COVID-19 compared individuals hospitalised within 28 days of diagnosis to those not hospitalised. SCRU and associated costs were compared between propensity-score-matched adults with COVID-19 and comparators without a COVID-19 diagnosis. Adjusted event rate ratios (RRs) and ratios of mean costs account for the high proportion of zero costs using two-part models. Differences in mean costs are also reported.\n\nResults: A total of 84 001 individuals were included in each cohort. Cohorts were well balanced in terms of demographic and clinical variables. The median duration of follow-up was 2.84 years (IQR: 2.54–2.99 years). Individuals with COVID-19 had 28% higher SCRU after diagnosis (RR 1.28, 95% CI 1.16 to 1.41) than comparators and a 63% higher rate of care home admissions (RR 1.63, 95% CI 1.48 to 1.80).\n\nIndividuals with COVID-19 had higher social care costs than comparators (£1173 per person per year (pppy) versus £758 pppy; ratio of means 1.55, 95% CI 1.41 to 1.70), mostly attributed to care home admissions. A subgroup analysis restricted to individuals with COVID-19, hospitalisation within 28 days of diagnosis was associated with a higher subsequent SCRU rate than no hospitalisation (RR 9.80, 95% CI 8.21 to 11.69) resulting in higher costs (ratio 3.02, 95% CI 2.57 to 3.53; difference of £1793 pppy, 95% CI £1406 to £2180).\n\nUnder CDC antiviral eligibility criteria, individuals with COVID-19 had 80% more SCRU (RR 1.80, 95% CI 1.55 to 2.10) and 67% higher costs (ratio 1.67, 95% CI 1.53 to 1.83) than comparators. Similar results were observed under HAS antiviral eligibility criteria: RR 1.83, 95% CI 1.58 to 2.12 and ratio of mean costs 1.64, 95% CI 1.49 to 1.80.\n\nConclusions: Among adults meeting the study’s NICE antiviral eligibility criteria, recorded COVID-19 diagnosis during the Omicron period was associated with higher subsequent SCRU and associated costs than matched comparators. SCRU and costs were highest in older adults and under the broader (CDC and HAS) antiviral treatment eligibility guidelines. These findings identify a potential longer-term social care burden associated with COVID-19 in this population.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Extends economic burden estimates of COVID-19 to social care, an often-omitted cost component.",
+   "doi": "10.1136/bmjopen-2026-122343",
+   "link": "https://doi.org/10.1136/bmjopen-2026-122343"
+  },
+  {
+   "id": "R0183",
+   "added": "2026-12-12",
+   "title": "Healthcare resource utilisation and costs associated with community-acquired COVID-19 infections among adults at high risk of progressing to severe COVID-19: a matched cohort study in North-West London",
+   "authors": "Mugwagwa T, Castanon A, Chaudhary MA, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026 (online 2026-12-10)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "EHR data"
+   ],
+   "priority": false,
+   "design": "Propensity-matched cohort, linked primary care and hospital records (Discover, North-West London), 2022-2025",
+   "summary": "In a propensity-matched cohort of 84,001 high-risk adults with COVID-19 and matched controls in North-West London, COVID-19 was associated with higher primary care, hospital and emergency department use and costs from the acute phase into the late postacute phase.",
+   "abstract": "Objectives: To investigate the relationship between COVID-19 and healthcare utilisation and associated costs among adults at high risk of progressing to severe disease and eligible for outpatient antiviral treatment.\n\nDesign: Population-based matched cohort study using linked routinely collected electronic primary care and hospital records in the Discover dataset. Adults with a COVID-19 diagnosis between January 2022 and January 2024 were propensity-score matched 1:1 on clinical and demographic characteristics to individuals without a recorded COVID-19 diagnosis. at the corresponding pseudo-index date. Follow-up ended at death, deregistration from Discover or 31 January 2025.\n\nSetting: Approximately 4.7 million people with a general practitioner registration in North-West London.\n\nParticipants: 847 135 adults (≥18 years) classified as at high risk of progressing to severe COVID-19 according to the National Institute for Health and Care Excellence (NICE) therapeutic eligibility criteria. Sensitivity analyses classified antiviral eligibility populations according to the eligibility criteria of the Centers for Disease Control and Prevention (CDC) and Haute Autorité de Santé (HAS).\n\nMain outcome measures: Primary outcomes were all-cause healthcare resource utilisation (HCRU) (overall HCRU, primary care, prescriptions in primary care, hospitalisations, outpatient consultations and emergency department (ED) visits) and associated costs. Outcomes were stratified by time since index (diagnosis) date: acute phase (0–28 days), early postacute phase (29 days to <6 months) and late postacute phase (≥6 months). HCRU and associated costs were compared between the COVID-19 cohort and the matched non-COVID-19 cohort. Adjusted event rate ratios (ARRs) account for the high proportion of zero costs using two-part models; where two-part models were not used, comparative analyses report event rate ratios (RRs). Ratio of means and difference in mean costs are also reported.\n\nResults: 84 001 individuals were included in each cohort. In both cohorts, over 96% of individuals had at least one healthcare event during the follow-up. Across care settings, the COVID-19 cohort had higher HCRU and associated costs from the acute to the late postacute phase than the matched non-COVID-19 cohort. Primary care consultations were higher in the acute (adjusted ARR 1.76, 95% CI 1.73 to 1.79), early postacute (RR 1.21, 95% CI 1.21 to 1.22) and late postacute phases (RR 1.12, 95% CI 1.12 to 1.12). Hospital admissions in the acute phase were 2.76-fold higher (ARR 2.76, 95% CI 2.59 to 2.95) and remained elevated in the early (ARR 1.43, 95% CI 1.37 to 1.49) and late postacute phases (ARR 1.28, 95% CI 1.24 to 1.33). ED visits showed a similar pattern: acute ARR 3.03 (95% CI 2.85 to 3.22), early postacute ARR 1.31 (95% CI 1.26 to 1.35) and late postacute ARR 1.18 (95% CI 1.16 to 1.21).\n\nPrimary care cost differences were £237 per person per year (95% CI £229 to £244) in the acute phase, £62 (95% CI £62 to £63) in the early postacute and £34 (95% CI £34 to £35) in the late postacute phase higher in the COVID-19 cohort than in the matched non-COVID-19 cohort, while secondary care costs were £903 (95% CI £832 to £974), £328 (95% CI £296 to £360) and £243 (95% CI £216 to £270) higher, respectively.\n\nUnder CDC and HAS antiviral eligibility criteria, HCRU events RR were similar to those observed in the NICE population across all healthcare settings; however, the difference in mean costs was always higher in HAS and lowest in the CDC population.\n\nConclusions: Across every care setting individuals with COVID-19 at high risk of progressing to severe disease consistently use more care resources and incur higher costs than those without a recorded COVID-19 diagnosis; this pattern is observed into the late postacute phase. Early intervention strategies could yield substantial system-level benefits.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Cost-of-illness evidence on healthcare resource use after COVID-19 among antiviral-eligible adults; companion to a social care analysis.",
+   "doi": "10.1136/bmjopen-2026-124202",
+   "link": "https://doi.org/10.1136/bmjopen-2026-124202"
+  },
+  {
+   "id": "R0182",
+   "added": "2026-12-12",
+   "title": "Healthcare service costs and caregiver outcomes after stroke in Norway. Secondary results from LAST-long, a randomised controlled trial",
+   "authors": "Langlo SR, Anthun KS, Ihle-Hansen H, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026 (online 2026-12-11)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Utilization",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "RCT / field experiment",
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "Older adults",
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Norway"
+   ],
+   "data_sources": [
+    "Primary survey / trial data",
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Cost-minimisation analysis of the LAST-long RCT (n=301), Norwegian health registries",
+   "summary": "A cost-minimisation analysis of the LAST-long randomised trial in Norway finds that 18 months of follow-up by a community-based stroke coordinator did not change total healthcare service costs, their split between primary and hospital care, or caregivers' time and stress compared with standard care.",
+   "abstract": "Objectives: The aim of the study was to assess whether long-term follow-up by a community-based stroke coordinator affected the use of healthcare services, the associated costs and their distribution, as well as the burden on informal caregivers, the next-of-kin.\n\nDesign: A cost-minimisation analysis of the Life After Stroke-long (LAST-long) trial, a multicentre single-blinded randomised controlled trial comparing an 18-month intervention to standard care. In addition, an effect analysis on informal caregiver outcomes.\n\nSetting: Four hospitals and six collaborating municipalities in Norway. Data on healthcare costs were obtained from Norwegian health registries, while Relatives Stress Scale (RSS) and the Client Service Receipt Inventory (CSRI) were used to evaluate burden on next-of-kin.\n\nParticipants: 301 participants from four hospitals in Norway (48% female, mean age 71.3 (SD 12.3) years) were randomised to the intervention group (n=152) or the control group (n=149). A total of 134 caregivers in the intervention group and 127 caregivers in the control group responded to one or more of the questionnaires.\n\nIntervention: The intervention was initiated 3 months after the stroke and comprised monthly meetings with a stroke coordinator, including structured multimodal assessments and individualised goal setting.\n\nOutcome measures: Outcomes included mean total healthcare service costs in the trial period and the distribution of costs between primary care and hospital services. The informal caregiver outcomes were total caregiving time and RSS scores.\n\nResults: There were no statistically significant differences in costs between groups for the trial period. Mean total costs were 28 663 EUR (SD 44 770) in the intervention group (of this mean intervention costs of 838 EUR) and 25 191 EUR (SD 38 839) in the control group (p=0.47). There were no certain between-group differences in the distribution of costs between primary care and hospital services.\n\nFor next-of-kin, the mean estimated total caregiving time per week did not differ significantly during follow-up, with a mean of 5.7 (95% CI 4.5 to 6.8) hours in the intervention group and 4.1 (95% CI 2.9 to 5.4) hours in the control group (p=0.082). Stress levels as reported by RSS scores were similar, with an estimated between-group difference of 0.75 (p=0.52).\n\nConclusions: Long-term follow-up after stroke provided through the LAST-long intervention did not reduce healthcare service costs or alter their distribution between primary care and hospital costs, nor did it give significant differences in the next-of-kin’s caregiving time or stress levels compared to standard care.\n\nTrial registration number: Clinical Trials.gov ID: NCT03859063",
+   "license": "CC BY 4.0",
+   "relevance": "Trial-based economic evaluation of a care-coordination model, including informal caregiver burden.",
+   "doi": "10.1136/bmjopen-2026-127151",
+   "link": "https://doi.org/10.1136/bmjopen-2026-127151"
+  },
+  {
+   "id": "R0181",
+   "added": "2026-12-12",
+   "title": "Health Care Utilization and Cost of Care in a Medicaid Housing Pilot Program",
+   "authors": "Holtorf M, Gill M, Gronowski B, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending",
+    "Policy evaluation",
+    "Equity"
+   ],
+   "methods": [
+    "Interrupted time series"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "Comparative interrupted time series with propensity-weighted comparison group, Oregon Medicaid claims 2022-2024",
+   "summary": "Using Medicaid claims and a comparative interrupted time series with a propensity-weighted comparison group, the study finds that 418 Portland-area members enrolled in a Medicaid housing benefit pilot had immediate and sustained reductions in health care use and spending, with combined health care and program costs projected to fall below baseline by about 13 months.",
+   "abstract": "Importance: Housing instability is associated with increased health care utilization and costs. There is growing interest in understanding the impact of health care–funded housing interventions.\n\nObjective: To evaluate the health care utilization and expenditure outcomes of a Medicaid housing benefit pilot program.\n\nDesign, Setting, and Participants: This case-control study included adult Medicaid members in the Portland, Oregon, metropolitan area enrolled in the pilot between October 1, 2022, and November 1, 2023, with at least 3 months of preindex and postindex plan coverage and a comparison group of nonparticipating members who met the same enrollment criteria. Data included Medicaid claims up to 12 months before and after pilot enrollment (May 2022 to October 2024). Data analysis occurred in November 2025.\n\nExposure: Participation in a housing benefit pilot program providing 6 to 12 months of rental assistance, housing navigation, and related supports.\n\nMain Outcomes and Measures: Health care utilization per 1000 member-months and expenditures per member per month across multiple inpatient and outpatient service domains including emergency department (ED), inpatient medical, outpatient primary care, outpatient specialty, outpatient mental health, and outpatient substance use disorder services, and a measure of potentially preventable ED utilization. A comparative interrupted time series design with a propensity-weighted comparison group was used to estimate outcomes in the overlap population.\n\nResults: The study included 418 program participants (median [IQR] age, 36 [30-44] years; 226 male [54%]) and 278 064 nonparticipants (median [IQR] age, 39 [29-54] years; 127 943 male [46%]). Across all service domains, participants had either no change or used less care and had lower health care expenditures in the 12 months after pilot enrollment than would have been expected in the absence of their participation. There was a relative decrease in total health care expenditures in the month following enrollment (−$1051 [95% CI, −$1345 to −$756] per member per month), and a negative trend in combined health care and program expenditures (−$282 [95% CI, −$321 to −$242] per member per month) suggests that the total combined costs would drop below participants’ baseline costs by 13 months from the index date.\n\nConclusions and Relevance: In this case-control study of a Medicaid housing benefit pilot, participation was associated with immediate and sustained reductions in health care utilization and expenditures. These findings suggest that Medicaid-funded housing support, while requiring significant administrative and operational costs, offers a promising strategy for reducing health care utilization and costs over time.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Policy evaluation of a health care-funded social determinants intervention for low-income Medicaid members.",
+   "doi": "10.1001/jamanetworkopen.2026.48487",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.48487"
+  },
+  {
+   "id": "R0180",
+   "added": "2026-12-12",
+   "title": "Cost-Effectiveness of Treatment Regimens for First Episodes of Clostridioides difficile Infection",
+   "authors": "Prosty C, Ong SWX, Ogundipe O, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Decision / simulation model"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Cohort Markov model, US payer perspective, 1.07-year horizon, with deterministic and probabilistic sensitivity analysis",
+   "summary": "A cohort Markov model from the US payer perspective finds that vancomycin pulse-and-taper dominates standard-course vancomycin for a first episode of nonfulminant C difficile infection, while fidaxomicin has an ICER of about $539,000 per QALY relative to pulse-and-taper.",
+   "abstract": "Importance: Vancomycin pulse and taper (P-T), fidaxomicin, and standard-course vancomycin are all recommended treatment strategies for Clostridioides difficile infection (CDI), but recent randomized clinical trials suggest that vancomycin P-T may reduce recurrent CDI compared with a 10- to 14-day course of vancomycin.\n\nObjective: To evaluate the cost-effectiveness of vancomycin P-T, standard-course vancomycin, and fidaxomicin.\n\nDesign, Setting, and Participants: This economic evaluation used a cohort-based Markov model of patients with a first episode of nonfulminant CDI using a US health care payers’ perspective in 2026 US dollars.\n\nExposures: Vancomycin P-T, fidaxomicin, and standard-course vancomycin.\n\nMain Outcomes and Measures: Total cost and quality-adjusted life-years (QALYs) as well as the incremental cost-effectiveness ratio (ICER) were the primary outcomes. In this model, patients could experience up to 3 recurrences, death, fulminant recurrent CDI, colectomy, or no further recurrences during a 1.07-year time horizon (ie, 7 56-day cycles). Deterministic sensitivity, probabilistic sensitivity, and scenario analyses were conducted to evaluate the impact of varying different model parameters on model results.\n\nResults: In the base-case analysis, per-patient costs during the 1.07-year time horizon were $9320 for standard-course vancomycin, $8140 for vancomycin P-T, and $10 622 for fidaxomicin. Patients accrued 0.755, 0.762, and 0.767 QALYs in these strategies, respectively. Compared with standard-course vancomycin, vancomycin P-T was the dominant strategy, meaning it was both less costly and more effective (ie, higher QALYs). Compared with vancomycin P-T, fidaxomicin had an ICER of $539 051 per QALY. Using a willingness-to-pay threshold of $100 000 per QALY, the incremental net monetary benefits of vancomycin and fidaxomicin vs vancomycin P-T were −$1907 and −$2021, respectively.\n\nConclusions and Relevance: In this economic evaluation of regimens for first episodes of nonfulminant CDI, vancomycin P-T dominated standard-course vancomycin and was more cost-effective than fidaxomicin at a willingness-to-pay threshold of $100 000. These findings support consideration of vancomycin P-T as first-line CDI treatment, especially in jurisdictions where costs restrict fidaxomicin access.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Cost-effectiveness analysis with probabilistic sensitivity analysis comparing guideline-recommended treatment regimens.",
+   "doi": "10.1001/jamanetworkopen.2026.48789",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.48789"
+  },
+  {
+   "id": "R0179",
+   "added": "2026-12-12",
+   "title": "Cost-Effectiveness of Semaglutide and Tirzepatide for Weight Loss",
+   "authors": "Neuman T, Mellers M, Corrado R, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Cost & spending",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Decision / simulation model"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Lifetime Markov model (ICER framework), TRICARE Prime beneficiaries FY2024, government-negotiated prices",
+   "summary": "A lifetime Markov cost-effectiveness model applied to 372,666 US Military Health System adults with overweight or obesity estimates that tirzepatide, injectable semaglutide and oral semaglutide are all cost-effective versus lifestyle modification at government-negotiated prices, with tirzepatide having the lowest ICER and preventing the most strokes and myocardial infarctions.",
+   "abstract": "Importance: To address the rising prevalence of overweight and obesity in the military health system (MHS), the use of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) has expanded significantly. In the setting of recent price reductions, a cost-effectiveness study of GLP-1 RAs using government-negotiated pricing is critical for policymakers.\n\nObjective: To evaluate the cost-effectiveness of semaglutide and tirzepatide for the treatment of overweight and obesity in the MHS.\n\nDesign, Setting, and Participants: In this economic evaluation, a Markov simulation model, designed by the Institute for Clinical and Economic Review, was used to compare the cost-effectiveness of semaglutide and tirzepatide for the treatment of overweight and obesity vs lifestyle modifications alone over a lifetime horizon. Participants included adult beneficiaries receiving care in the MHS through the TRICARE Prime-Plus benefit from October 1, 2023, to September 30, 2024 (fiscal year 2024). Beneficiaries were included if they had a body mass index (BMI; calculated as weight in kilograms divided by height in meters squared) of 27.0 or greater with at least 1 obesity-related condition (prediabetes, metabolic syndrome, coronary artery disease, or obstructive sleep apnea) or a BMI of 30.0 or greater and without type 1 or type 2 diabetes. Data were analyzed from January 15 to September 15, 2026.\n\nMain Outcomes and Measures: Lifetime costs, number of strokes and myocardial infarctions prevented per person-years, and incremental cost-effectiveness ratios (ICERs) using a willingness-to-pay threshold of $100 000 per quality-adjusted life-year.\n\nResults: A total of 372 666 adult beneficiaries were included in the analysis (59.0% [95% CI, 58.9%-59.2%] female; mean [SD] age, 46.1 [13.8] years). Of these, 354 978 individuals were aged 18 to 64 years with a mean (SD) age of 44.9 (13.0) years (59.4% [95% CI, 59.2%-59.6%] female; baseline mean [SD] BMI, 35.2 [4.5]) and 17 688 individuals were aged 65 to 75 years with a mean (SD) age of 70.3 (3.1) years (51.4% [95% CI, 50.7%-52.2%] female, baseline mean [SD] BMI, 35.4 [4.6]). All medications were cost-effective. In the cohort younger than 65 years, the ICER was $698 for tirzepatide, $10 838 for injectable semaglutide, and $14 118 for oral semaglutide. Tirzepatide prevented the most strokes and myocardial infarctions and yielded the lowest lifetime cost differences.\n\nConclusions and Relevance: In this economic evaluation of semaglutide and tirzepatide, both were estimated to be cost-effective for the treatment of overweight and obesity in the MHS. These findings suggest that expanding access to targeted pharmacotherapy as part of a comprehensive approach is a fiscally sound investment for the MHS to prevent disease, improve quality of life for its beneficiaries, and optimize readiness of military personnel.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Economic evaluation of GLP-1 receptor agonists under negotiated pricing, a prominent drug coverage question for payers.",
+   "doi": "10.1001/jamanetworkopen.2026.48659",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.48659"
+  },
+  {
+   "id": "R0178",
+   "added": "2026-12-12",
+   "title": "State-Directed Payments Based on Average Commercial Rates in Medicaid",
+   "authors": "Volkov E, Mulligan CB, Bai G, Malani A",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Payment & reimbursement",
+    "Insurance & financing",
+    "Cost & spending",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional research letter on Medicaid state-directed payments, 2021-2025",
+   "summary": "This cross-sectional research letter by HHS and CMS authors describes the growth and characteristics of Medicaid state-directed payments, including those based on average commercial rates, from 2021 to 2025, and quantifies how much current state-directed payment spending falls within the Working Families Tax Cut Act.",
+   "abstract": "This cross-sectional study examines the growth and characteristics of state-directed payments from 2021 to 2025 and quantify how much current state-directed payment spending falls within the Working Families Tax Cut Act.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Health financing and provider payment policy in Medicaid, relevant to upcoming federal limits on state-directed payments.",
+   "doi": "10.1001/jamanetworkopen.2026.47187",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.47187"
+  },
+  {
+   "id": "R0177",
+   "added": "2026-12-12",
+   "title": "Private Equity Acquisition and Bed Availability at Perinatal- and Pediatric-Serving Hospitals",
+   "authors": "Goldstein Novick NP, Salazar EG, Baral S, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Access",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Event study"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Matched event-study DiD, AHA hospital data 2000-2021 linked to PitchBook and CMS ownership files",
+   "summary": "An event-study difference-in-differences analysis of 197 private equity-acquired US hospitals and 985 matched controls finds that acquisition was followed by fewer well newborn and pediatric floor beds and a higher chance of pediatric floor closure, with no meaningful change in neonatal or pediatric ICU beds.",
+   "abstract": "Importance: Private equity (PE) acquisition of acute care hospitals is rising, but its association with pediatric inpatient capacity is unclear.\n\nObjective: To assess, in a national cohort, changes in bed counts and closures for well newborn, neonatal intensive care unit, pediatric floor, and pediatric intensive care unit services after PE acquisition.\n\nDesign, Setting, and Participants: This retrospective matched cohort study used event study difference-in-differences models with year fixed effects, hospital random effects, and grouping by matched set. US acute care hospitals with perinatal or pediatric services in American Hospital Association data from 2000 to 2021 were linked to PE ownership data from PitchBook, Centers for Medicare & Medicaid Services change-of-ownership files, and public records. Each PE-acquired hospital was matched with 5 controls on year, region, critical access status, total beds, and preacquisition service-line bed counts and trends. Analyses were performed from September 2025 to May 2026.\n\nExposure: PE acquisition.\n\nMain Outcomes and Measures: Annual bed counts by service line and service-line closures, defined as 2 consecutive years of zero beds after previously having beds.\n\nResults: Of 4947 hospitals, 197 PE-acquired hospitals were matched to 985 controls. PE acquisition was associated with 6% fewer (95% CI, −8% to –3%) well newborn beds and 13% fewer (95% CI, −17% to –9%) pediatric floor beds, with no meaningful changes in neonatal (2%; 95% CI, −2% to 6%) or pediatric (−9%; 95% CI, −23% to 7%) intensive care unit beds. Pediatric floor closure was more likely (risk ratio, 1.46; 95% CI, 1.01-2.11), while closure did not meaningfully differ for well newborn, neonatal intensive care unit, or pediatric intensive care unit services.\n\nConclusions and Relevance: In this cohort study, PE acquisition was associated with reductions in well newborn and pediatric floor capacity and higher probability of pediatric floor closure, without changes in neonatal or pediatric intensive care unit availability.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Applies event-study DiD to hospital market structure and ownership, with implications for access to pediatric and perinatal inpatient care.",
+   "doi": "10.1001/jamahealthforum.2026.4608",
+   "link": "https://doi.org/10.1001/jamahealthforum.2026.4608"
+  },
+  {
+   "id": "R0176",
+   "added": "2026-12-12",
+   "title": "Drug Manufacturer Payments to Oncologists and Aggressive End-of-Life Cancer Care",
+   "authors": "Mitchell AP, Dusetzina SB, Mishra Meza A, et al.",
+   "journal": "JAMA Health Forum",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Quality & safety",
+    "Pharmaceuticals",
+    "Utilization"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Cancer patients & survivors",
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "Cohort study, fee-for-service Medicare claims linked to Open Payments, decedents 2015-2020",
+   "summary": "Using Medicare claims linked to Open Payments for 52,399 decedents with five common cancers, the study finds that patients whose end-of-life oncologist received industry payments for drugs relevant to their cancer were modestly more likely to receive aggressive end-of-life care, including late or no hospice and anticancer treatment in the last 30 days.",
+   "abstract": "Importance: There is a concern that pharmaceutical industry payments may influence physicians’ prescribing decisions, and such payments have been associated with some low-value cancer care practices. Whether industry payments are associated with end-of-life cancer care quality is unknown.\n\nObjective: To determine whether oncologists’ receipt of pharmaceutical industry payments is associated with patients’ receipt of aggressive end-of-life cancer care.\n\nDesign, Setting, and Participants: This cohort study using fee-for-service Medicare claims included Medicare beneficiaries with lung, breast, colorectal, pancreatic, or prostate cancer who were diagnosed and died between 2015 and 2020. The oncologist with the plurality of evaluation and management claims during a patient’s last year of life and who ordered the final pharmacologic cancer treatment before the patient’s death was considered the primary end-of-life oncologist. Data were analyzed between December 3, 2025, and August 21, 2026.\n\nExposures: The primary exposure was oncologist receipt of any industry payments (determined from linked Open Payments data) related to any drug used to treat their patient’s cancer type during the last 18 months before death.\n\nMain Outcomes and Measures: The coprimary outcomes included several measures of aggressive end-of-life cancer care: no hospice or hospice less than 3 days before death, any systemic anticancer treatment, emergency department utilization, and inpatient hospital utilization in the last 30 days of life. Systemic anticancer treatment was also examined by class and included any chemotherapy, any targeted therapy, and any immunotherapy in the last 30 days of life. Binomial family generalized estimating equations were fitted, with physician-level clustering and adjustment for patient clinical and socioeconomic characteristics.\n\nResults: Among 52 399 decedents (median [IQR] age, 74 [70-79] years; 54.9% female), 38 338 (73.2%) had a medical oncologist who received industry payments relevant to their cancer type. Industry payment receipt was associated with no hospice or hospice less than 3 days before death (risk ratio [RR], 1.03; 95% CI, 1.00-1.05), any anticancer treatment (RR, 1.08; 95% CI, 1.04-1.12), chemotherapy (RR, 1.09; 95% CI, 1.04-1.14), targeted therapy (RR, 1.10; 95% CI, 1.02-1.18), emergency department utilization (RR, 1.03; 95% CI, 1.01-1.05), and hospitalization in the last 30 days of life (RR, 1.04; 95% CI, 1.02-1.06). Industry payment receipt was not associated with immunotherapy in the last 30 days of life (RR, 1.06; 95% CI, 0.98-1.14).\n\nConclusions and Relevance: These findings suggest that patients whose oncologist received pharmaceutical industry payments were more likely to receive several forms of aggressive end-of-life cancer care. These findings support concerns that industry payments may be associated with poorer care quality.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Health services research on physician financial incentives and end-of-life cancer care quality, using large-scale Medicare claims.",
+   "doi": "10.1001/jamahealthforum.2026.4615",
+   "link": "https://doi.org/10.1001/jamahealthforum.2026.4615"
+  },
   {
    "id": "R0175",
    "added": "2026-12-11",
