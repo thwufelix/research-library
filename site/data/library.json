@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-12 08:12",
-  "count": 186,
+  "generated": "2026-12-13 08:11",
+  "count": 190,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,157 @@
   }
  },
  "papers": [
+  {
+   "id": "R0192",
+   "added": "2026-12-13",
+   "title": "Predicting Treatment Outcomes in Digital Mental Health Care Using Machine Learning and Real-World Data: Retrospective Cohort Study",
+   "authors": "Lind L, Carlbring P, Åslund L, Andersson G, van den Berg R",
+   "journal": "JMIR Formative Research",
+   "group": "JMIR",
+   "pub_date": "2026-12-11",
+   "topics": [
+    "Mental Health",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Quality & safety",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Machine learning",
+    "Cohort study"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "data_sources": [
+    "EHR data"
+   ],
+   "priority": false,
+   "design": "Retrospective cohort, 9,885 episodes in a Swedish digital primary mental health service; logistic regression vs RF/XGBoost",
+   "summary": "In 9,885 treatment episodes from a Swedish digital primary mental health care service, logistic regression, random forest and XGBoost predicted reliable improvement with moderate accuracy (AUC 0.665 to 0.784 by symptom group). Early symptom change was the strongest predictor, and simple models performed about as well as the untuned machine learning models.",
+   "abstract": "Background: Accurate prediction of treatment outcomes in digital mental health care could support early identification of patients at risk of poor outcomes but remains challenging in routine care settings. Although machine learning approaches are increasingly applied in digital mental health research, their added value over simpler and more interpretable models remains unclear.\n\nObjective: This study aimed to evaluate the ability of machine learning models to predict treatment outcomes in routine digital mental health care and to identify the most important predictors of outcome.\n\nMethods: We identified 10,112 eligible treatment episodes from a Swedish digital primary mental health care service, of which 9885 were included in the final analytic sample. Patients were classified into depression-symptom, anxiety-symptom, and comorbid symptom groups based on baseline symptom severity. The primary outcome was reliable improvement on the Patient Health Questionnaire 9-item scale and/or Generalized Anxiety Disorder 7-item scale. Logistic regression models were compared with random forest and extreme gradient boosting (XGBoost) classifiers using held-out test data. Predictor importance was assessed using permutation importance and model coefficients.\n\nResults: Predictive performance was moderate across symptom groups, with area under the receiver operating characteristic curve values of 0.665 (95% CI 0.593-0.733) for the depression-symptom group, 0.733 (95% CI 0.692-0.772) for the anxiety-symptom group, and 0.784 (95% CI 0.757-0.811) for the comorbid symptom group. Early symptom change emerged as the strongest predictor of treatment outcome across models and symptom groups. After excluding episodes with reliable improvement at the second assessment, the gain in discrimination from early-treatment information was small and uncertain in the depression-symptom and anxiety-symptom groups but remained in the comorbid symptom group. Baseline symptom measures and demographic variables contributed less consistently, and early engagement variables contributed little. Random forest and XGBoost models, which were not tuned, performed similarly to logistic regression. Inclusion of a psychologist identifier did not improve model performance.\n\nConclusions: Routinely collected data from digital mental health care contained meaningful but moderate predictive information about treatment outcomes, and early symptom change was the strongest predictor. Early symptom monitoring may be useful for risk stratification and for identifying patients at increased risk of poor outcomes during treatment in digital mental health care. Simple and interpretable models performed comparably to untuned random forest and XGBoost models in this setting, suggesting limited added value of increased model complexity.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Routine-data outcome prediction in digital mental health care delivery; relevant to telehealth service quality and risk stratification.",
+   "doi": "10.2196/102964",
+   "link": "https://doi.org/10.2196/102964"
+  },
+  {
+   "id": "R0191",
+   "added": "2026-12-13",
+   "title": "Healthy City Pilot Policy and Health Inequality among Older Adults: A Concentration Index Decomposition Using CHARLS",
+   "authors": "Huang R, Wang B, Hu S",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "2026-12",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Policy evaluation",
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "China"
+   ],
+   "data_sources": [
+    "CHARLS"
+   ],
+   "priority": false,
+   "design": "Concentration index decomposition of China's Healthy City pilot policy, CHARLS",
+   "summary": "The study analyzes how China's Healthy City pilot policy relates to health inequality among older adults, using the China Health and Retirement Longitudinal Study (CHARLS) and a concentration index decomposition to attribute socioeconomic inequality in health to its contributing factors, including the policy. Specific estimates could not be verified for this summary. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Applies concentration index decomposition to a place-based health policy; relevant to measurement of socioeconomic health inequality and policy evaluation in aging populations.",
+   "doi": "10.1016/j.socscimed.2026.120151",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120151"
+  },
+  {
+   "id": "R0190",
+   "added": "2026-12-13",
+   "title": "Utilization Gaps Under Equalized Access to Care: Specialist Visits Among Medicaid and Non-Medicaid Enrollees in Arkansas",
+   "authors": "Choi, Lee",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "2026-12-12",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Insurance & financing",
+    "Equity"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Panel / fixed effects"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicaid data",
+    "Commercial claims"
+   ],
+   "priority": false,
+   "design": "Claims comparison of Arkansas Private Option Medicaid vs non-Medicaid exchange enrollees in the same plans",
+   "summary": "Using claims data on Arkansas Private Option Medicaid enrollees, who share the same exchange plans and provider networks as non-Medicaid enrollees, the study holds supply-side access fixed to isolate demand-side drivers of specialist use. Cardiology visit rates were similar across groups, while Medicaid enrollees made more orthopedic visits, a pattern the authors attribute to differences in cost-sharing sensitivity.",
+   "abstract": "While Medicaid populations in the United States are widely reported to face greater supply‐driven access barriers to specialty care than privately insured individuals, evidence on corresponding utilization gaps is mixed. We examine the role of demand‐side mechanisms—factors that shape utilization conditional on access to care—in explaining this apparent discrepancy. Our analysis focuses on Private Option Medicaid beneficiaries in Arkansas, who are enrolled in the same health exchange plans as non‐Medicaid beneficiaries under the state's unique Medicaid expansion, thereby holding supply‐side access conditions fixed. Using claims data, we find that cardiology visit rates are comparable between Medicaid and non‐Medicaid enrollees, while Medicaid enrollees make more orthopedic visits. We provide evidence that this heterogeneity reflects differences in sensitivity to cost‐sharing, which is lower for care with higher clinical severity. These findings yield two insights. First, the absence of lower specialty use among Medicaid enrollees indicates that demand‐side frictions they face, such as transportation barriers, are unlikely to be a dominant factor in these utilization gaps. Second, Medicaid's demand‐side incentives, most notably the exemption from cost‐sharing, can partially offset supply‐side access barriers, helping to reconcile the mixed evidence on Medicaid–private utilization gaps.",
+   "license": "CC BY 4.0",
+   "relevance": "Separates supply-side access barriers from demand-side cost-sharing effects in Medicaid–private utilization gaps; relevant to disparities in access and insurance design.",
+   "doi": "10.1002/hec.70190",
+   "link": "https://doi.org/10.1002/hec.70190"
+  },
+  {
+   "id": "R0189",
+   "added": "2026-12-13",
+   "title": "Capping the First Script: Initial Opioid Prescription Limits and Intimate Partner Violence",
+   "authors": "Fu W, Bradford A",
+   "journal": "Journal of Health Economics",
+   "group": "Elsevier",
+   "pub_date": "2026-12",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Policy evaluation",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Policy evaluation of state initial opioid prescription limits (details not accessible)",
+   "summary": "The paper examines whether state laws capping the length or quantity of initial opioid prescriptions affect intimate partner violence, adding to evidence on spillovers of supply-side opioid policies. The full abstract, data and estimates could not be verified for this summary. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Policy evaluation of an opioid supply-side restriction with a non-health spillover outcome; relevant to causal evaluation of state health policies.",
+   "doi": "10.1016/j.jhealeco.2026.103211",
+   "link": "https://doi.org/10.1016/j.jhealeco.2026.103211"
+  },
   {
    "id": "R0188",
    "added": "2026-12-12",
