@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-13 08:11",
-  "count": 190,
+  "generated": "2026-12-14 08:09",
+  "count": 192,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,75 @@
   }
  },
  "papers": [
+  {
+   "id": "R0194",
+   "added": "2026-12-14",
+   "title": "Governing algorithmic care: A comparative case study of AI-enabled digital health services for persons with disabilities in six global cities",
+   "authors": "Luo Y, Wu J",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026 (online 2026-12-13)",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access",
+    "Equity"
+   ],
+   "methods": [
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "People with disabilities"
+   ],
+   "countries": [
+    "Multi-country"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Comparative case study of AI-enabled digital health services in six cities",
+   "summary": "The article is a comparative case study of how AI-enabled digital health services for persons with disabilities are governed in six global cities. The cities, data sources and findings could not be verified because the abstract was not accessible. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Supply-side governance of AI-enabled digital health services and equity of access for persons with disabilities across urban health systems.",
+   "doi": "10.1016/j.socscimed.2026.120153",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120153"
+  },
+  {
+   "id": "R0193",
+   "added": "2026-12-14",
+   "title": "“The Industry Died… the towns went right down. Even now, from then.”: The Half-Life of Deindustrialisation and Health Inequalities",
+   "authors": "Price TJ, Bambra C",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026 (online 2026-12-13)",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Workers & labor force",
+    "Low-income"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Study of the lasting health-inequality legacy of deindustrialisation in former industrial towns",
+   "summary": "The article examines how deindustrialisation continues to shape health inequalities in former industrial towns long after industrial closures, as signalled by the participant quotation in its title. The data, setting, design and findings could not be verified because the abstract was not accessible. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Health inequality research on how the long-run decline of industrial employment produces place-based socioeconomic gaps in health.",
+   "doi": "10.1016/j.socscimed.2026.120157",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120157"
+  },
   {
    "id": "R0192",
    "added": "2026-12-13",
