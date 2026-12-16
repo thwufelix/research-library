@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-15 08:20",
-  "count": 202,
+  "generated": "2026-12-16 08:23",
+  "count": 208,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,234 @@
   }
  },
  "papers": [
+  {
+   "id": "R0210",
+   "added": "2026-12-16",
+   "title": "Distinguishing Capability from Willingness in Video-Based Care: A Cross-Sectional Task-Based Digital Proficiency Study Among Older Adults",
+   "authors": "Lindsey Philpot, Priya Ramar, Christina M. Smith, Rachel E. Canning, Meredith A. DeZutter, Jon O. Ebbert",
+   "journal": "JMIR Formative Research",
+   "group": "JMIR",
+   "pub_date": "2026-12-15",
+   "topics": [
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access",
+    "Utilization"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional mixed-methods survey with a 15-item task-based digital proficiency index, Rochester Older Adult Registry (age 65+)",
+   "summary": "The study examines whether older adults' ability to complete video visits and their willingness to use video care are distinct. Adults aged 65 and older from the Rochester Older Adult Registry completed one of three survey modes, and digital proficiency was measured with a 15-item task-based index; regression models adjusted for sociodemographics, internet access, function and access to trusted help. Greater task proficiency was strongly associated with perceived capability, but its association with willingness weakened once capability was accounted for, while capability still predicted willingness. The authors identify four capability-willingness phenotypes with different barriers and conclude that willingness depends more on perceived clinical fit, preferences and care experience than on skills. (Abstract not accessible; summary based on the JMIR preprint version.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Separates capability from willingness on the demand side of telehealth among older adults, informing targeted strategies to raise video-visit uptake.",
+   "doi": "10.2196/103773",
+   "link": "https://doi.org/10.2196/103773"
+  },
+  {
+   "id": "R0209",
+   "added": "2026-12-16",
+   "title": "Migrants’ and refugees’ access to sexual and reproductive health services in Africa and the Middle East: a scoping review",
+   "authors": "Saad Zbiri, Baholy Ramangason, Georges Georgi, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026 (online 2026-12-15)",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Equity"
+   ],
+   "methods": [
+    "Systematic / scoping review"
+   ],
+   "populations": [
+    "Immigrants & refugees",
+    "Women & maternal"
+   ],
+   "countries": [
+    "Multi-country"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Scoping review (Arksey and O'Malley) of 29 studies on migrants' SRH service access in Africa and the Middle East, 2000-2026",
+   "summary": "This scoping review of 29 studies maps individual-level and health-system barriers, including discrimination, poor resource quality and financial constraints, that limit migrants' and refugees' access to sexual and reproductive health services in Africa and the Middle East.",
+   "abstract": "Background: Migration has become an increasingly significant global phenomenon, affecting countries across Africa and the Middle East. Migrants and refugees often experience poor sexual and reproductive health (SRH) outcomes, which may be exacerbated during migration and on arrival in host countries where they face challenges in accessing health services.\n\nObjectives: This review aims to synthesise evidence on barriers and facilitators affecting migrants’ and refugees’ access to SRH services in Africa and the Middle East.\n\nDesign: A scoping review of the literature was conducted following Arksey and O’Malley’s guidance.\n\nData sources: PubMed/MEDLINE, ScienceDirect, Google Scholar and relevant institutional websites were searched for publications from 1 January 2000 to 30 September 2026.\n\nEligibility criteria: Studies were included if they addressed barriers and/or facilitators affecting migrants’ and refugees’ access to SRH services in Africa and the Middle East.\n\nData extraction and synthesis: Results were synthesised thematically using Levesque et al ’s framework.\n\nResults: After duplicate removal, 1555 records were screened, of which 29 studies were included. Determinants of SRH access were categorised at the individual and health system levels. At the individual level, barriers and facilitators were related to knowledge, awareness of need, sociocultural characteristics and the ability to navigate the healthcare system. At the health system level, barriers included discrimination by health professionals, inadequate quality of health resources, financial constraints and unmet needs.\n\nConclusions: Improving access to SRH services for migrants and refugees requires multifaceted interventions targeting both individual and health system levels. Such interventions may include migrant and refugee empowerment and health education to enhance navigation of healthcare pathways, alongside development of intercultural communication skills among health professionals to provide culturally sensitive care and foster trust in healthcare institutions.",
+   "license": "CC BY 4.0",
+   "relevance": "Synthesizes evidence on disparities in access to care for migrant and refugee populations using the Levesque access framework.",
+   "doi": "10.1136/bmjopen-2026-124064",
+   "link": "https://doi.org/10.1136/bmjopen-2026-124064"
+  },
+  {
+   "id": "R0208",
+   "added": "2026-12-16",
+   "title": "Senior call-handling in urgent care: a systems simulation study comparing the system-level benefits of remote expert and non-expert decisions about admissions avoidance in internal medical populations",
+   "authors": "Nicola Irvine, Itamar Megiddo, Robert B Van Der Meer",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026 (online 2026-12-14)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Delivery & organization",
+    "Workforce",
+    "Access",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Decision / simulation model",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Ethnography-informed systems simulation (100 runs of 126 days) of seven call-handling staffing models, acute medical unit in Scotland",
+   "summary": "A systems simulation of referral call-handling in a Scottish acute medical unit finds that 24-hour consultant call-handling meaningfully reduces bed-access delays (roughly 11-15% fewer) and weekly crowding only when bed occupancy is pushed above 100%, with no meaningful differences in admissions or patient experience.",
+   "abstract": "Objectives: To compare the efficiency outcomes of expert and non-expert acute internal medicine referral call-handling.\n\nDesign: Systems simulation informed by ethnography with 100 model runs of a 126-day activity period.\n\nSetting: Consultant-led Acute Medical Unit (AMU) in a large UK hospital (Scotland) with established, co-located ambulatory emergency care facilities.\n\nParticipants: 8 Consultants (experts), 3 residents and 4 charge nurses (both non-experts) and 78 patients informed the model.\n\nInterventions: Seven call-handling staffing models—experts and non-experts in combination or alone—to determine suitable care pathway at patient referral: inpatient, ambulatory or non-attendance. Varying levels of enforced departmental crowding mimicked realistic system constraints in scenario analysis.\n\nPrimary and secondary outcomes: Percentage of patients delayed in accessing an AMU bed and of admissions per day compared across strategies for statistical and (real world) meaningful differences. Median departmental bed-occupancies across 24 hours compared with recommendations. Percentage of patients experiencing timely care, percentages allocated to ambulatory facilities and minutes of AMU bed-occupancies >100% per week (crowding) also compared.\n\nResults: The model created >500 000 call-handling decisions per staffing strategy. Meaningfully fewer delays (10% change) only emerged when comparing a 24-hour consultant strategy to all three non-expert strategies, and when high occupancies were enforced—up to 115% enforcement saw 10.9%–15.2% fewer delays with 24 hours expertise (99% CIs ranging 10.4% to 15.7%) and up to 130% saw 11.3%–15.2% fewer (99% CIs 10.8% to 15.7%). Meaningfully fewer minutes of crowding per week emerged (up to 1123 mins) when comparing 24-hour expert with non-expert strategies at >100% enforcement. No meaningful differences in admissions or patient experience were observed. All meaningful differences were statistically significant. No strategy consistently achieved median bed-occupancies <85%. Outputs showed high sensitivity to populations’ prevalences of admissions avoidance suitability and parameters representing the systems’ capacity for efficient patient flow.\n\nConclusions: Acute medical services that experience persistent inpatient occupancies >100% despite established admission avoidance services are likely to see improved departmental efficiencies with experts performing some or all call-handling of referrals. However, local system capacities to support admission avoidance and local population prevalences of ambulatory care suitability will limit the impact on hospital admissions. Our findings suggest that measures to improve timely patient exit are as important in acute medical services performance. Further research into the patient outcomes of admissions avoidance and delayed inpatient care outside of emergency department setting is necessary to understand the cost-effectiveness of expert call-handling in acute medical services.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Applies simulation modeling to a staffing and capacity question in hospital care delivery, showing how efficiency gains from expert triage depend on system crowding.",
+   "doi": "10.1136/bmjopen-2026-122868",
+   "link": "https://doi.org/10.1136/bmjopen-2026-122868"
+  },
+  {
+   "id": "R0207",
+   "added": "2026-12-16",
+   "title": "Self-selection into health professions: Evidence from Italy and Austria using a machine learning approach",
+   "authors": "Alessandro Fedele, Mirco Tonin, Daniel Wiesen",
+   "journal": "Health Policy",
+   "group": "Elsevier",
+   "pub_date": "December 2026 (online 2026-12-15)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Workforce"
+   ],
+   "methods": [
+    "Machine learning",
+    "Lab / survey experiment",
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "Italy",
+    "Austria"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Survey plus incentivized dictator games comparing medical/nursing school applicants with non-applicants, machine-learning variable selection, Italy and Austria",
+   "summary": "The study asks which personal traits predict choosing to enter the health professions. The authors compare applicants to medical and healthcare (including nursing) programmes in Italy and Austria with non-applicants, combining survey measures with incentivized dictator games and a machine-learning approach to identify predictors. In the working-paper version, higher cognitive ability, greater altruism and conscientiousness are associated with applying to medical or nursing school, while neuroticism is associated with not applying. Strong identification with societal goals and having a parent who is a doctor are also linked to pursuing medical education. (Abstract not accessible; summary based on the IZA Discussion Paper No. 17941 working-paper version.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Brings behavioral-economics measures of altruism and machine-learning prediction to health workforce supply, relevant to recruitment policy for physicians and nurses.",
+   "doi": "10.1016/j.healthpol.2026.105859",
+   "link": "https://doi.org/10.1016/j.healthpol.2026.105859"
+  },
+  {
+   "id": "R0206",
+   "added": "2026-12-16",
+   "title": "Big Sisters and Child Marriage in Sub-Saharan Africa",
+   "authors": "Erdal Asker, Daniel I. Rees, Jorge Agüero",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "2026-12-14",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Women & maternal"
+   ],
+   "countries": [
+    "LMICs (multi-country)"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Natural experiment using the sex of the firstborn sibling, Demographic and Health Surveys across sub-Saharan Africa",
+   "summary": "Exploiting the as-good-as-random sex of the firstborn sibling in Demographic and Health Surveys data, the authors find that having an older sister rather than an older brother modestly lowers the probability that girls in sub-Saharan Africa marry before ages 18 and 16, with larger effects in more gender-conservative societies.",
+   "abstract": "Approximately one‐third of girls in sub‐Saharan Africa marry or cohabitate before reaching the age of 18 (Koski et al. 2017 ; United Nations Children’s Fund (UNICEF) 2022). In this study, we use data from Demographic and Health Surveys to examine the effect of having an older sister on the likelihood that girls in sub‐Saharan Africa marry before adulthood. Relying on the randomness of the firstborn sibling's sex, we show that having an older sister (as opposed to an older brother) reduces the likelihood of marrying before age 18 by 1.2 percent and reduces the likelihood of marrying before age 16 by 1.8 percent. Estimated effects on childhood marriage are larger in more conservative societies (as measured by the Social Institutions and Gender Index), suggesting that the protective role played by firstborn sisters can be especially important when access to accurate information about sex and reproductive rights is limited. We conclude that having a big sister can protect girls against early marriage, but even the largest protective effects are likely small relative to the prevalence of child marriage in sub‐Saharan Africa.",
+   "license": "CC BY 4.0",
+   "relevance": "Uses sibling-sex variation as a natural experiment to study a key determinant of gender and health inequality in low-income settings, published in a core health economics journal.",
+   "doi": "10.1002/hec.70192",
+   "link": "https://doi.org/10.1002/hec.70192"
+  },
+  {
+   "id": "R0205",
+   "added": "2026-12-16",
+   "title": "Primary and Secondary Syphilis Incidence and Social Vulnerability Index",
+   "authors": "Aashri I. Aggarwal, Khushie Matharoo, Kaitlin Hufstetler, Tetsuya Kawakita",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-15",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Vital statistics / birth records"
+   ],
+   "priority": false,
+   "design": "Serial cross-sectional county-level DiD by 2016 SVI quartile, US natality files 2016-2023 (28.9M births)",
+   "summary": "Using all US live births from 2016 to 2023, the study finds that maternal primary and secondary syphilis at delivery rose in every county group, with the increase in the most socially vulnerable quartile exceeding that in the least vulnerable quartile by about 380 cases per 100,000 live births (DiD estimated by g-computation from a negative binomial mixed model).",
+   "abstract": "Importance: Congenital syphilis in the US has risen more than 10-fold since 2012, with nearly 4000 cases reported in 2024, driven by rising primary and secondary syphilis among women of reproductive age. Whether the absolute county-level disparity in maternal primary and secondary syphilis has widened with underlying social vulnerability is unclear.\n\nObjective: To quantify the change in maternal primary and secondary syphilis incidence from 2016 to 2023 across US counties stratified by 2016 Social Vulnerability Index (SVI) quartile.\n\nDesign, Setting, and Participants: Serial cross-sectional analysis of all live births recorded in the public-use natality files from 2016 through 2023. The analytic cohort included live births distributed across 3138 US counties from 2016 to 2023. Data were analyzed from January through May 2026.\n\nExposures: County of maternal residence ranked into quartiles (Q) of the 2016 SVI (Q1 = least vulnerable quartile; Q4 = most vulnerable quartile).\n\nMain Outcomes and Measures: Incidence of primary and secondary syphilis at delivery per 100 000 live births. The prespecified estimand was the pairwise difference-in-differences (DID) in incidence between 2016 and 2023 across SVI quartiles, obtained by g-computation from a negative binomial generalized linear mixed model with state and county random intercepts, adjusted for confounders.\n\nResults: Among 28 947 412 live births (mean [SD] maternal age, 29.1 [5.8] years; 6 957 770 [24.0%] Hispanic, 4 097 144 [14.2%] non-Hispanic Black, and 14 956 799 [51.7%] non-Hispanic White), 52 141 primary and secondary syphilis cases were recorded, and the crude rate rose from 33.3 to 234.7 cases per 100 000 live births. The within-quartile mean increase from 2016 to 2023 rose monotonically across quartiles, from 101.3 (95% CI, 81.0 to 121.6) cases per 100 000 live births in Q1 to 481.5 (95% CI, 401.9 to 561.0) in Q4. The Q4-vs-Q1 DID was 380.2 additional cases (95% CI, 309.2-451.1; P < .001) per 100 000.\n\nConclusions and Relevance: In this study of primary and secondary syphilis incidence between 2016 and 2023, primary and secondary syphilis among pregnant women rose substantially in every US county group, and the absolute disparity between the most and least socially vulnerable counties widened by approximately 380.2 cases per 100 000 live births. This highlighted counties in the most vulnerable quartiles of the 2016 SVI as defensible targets for investment in syphilis screening, treatment access, and partner notification.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Quantifies a widening place-based socioeconomic gap in a maternal and birth outcome using an explicit difference-in-differences estimand on national vital statistics.",
+   "doi": "10.1001/jamanetworkopen.2026.49275",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.49275"
+  },
   {
    "id": "R0204",
    "added": "2026-12-15",
