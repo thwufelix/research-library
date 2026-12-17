@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-16 08:23",
-  "count": 208,
+  "generated": "2026-12-17 08:25",
+  "count": 224,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,575 @@
   }
  },
  "papers": [
+  {
+   "id": "R0226",
+   "added": "2026-12-17",
+   "title": "Unconditional Transfers, Food Security, and Newborn Health",
+   "authors": "Blanchard P, Katzkowicz N, Lavy V",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Regression discontinuity"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Low-income",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Uruguay"
+   ],
+   "data_sources": [
+    "Vital statistics / birth records"
+   ],
+   "priority": false,
+   "design": "Regression discontinuity on poverty score, Uruguay administrative data",
+   "summary": "Studies an unconditional, restricted-use transfer program in Uruguay, using a discontinuous eligibility rule based on a poverty score to estimate effects on newborn health. Enrollment at conception or birth raised birth weight by about 110 grams and cut low birth weight by about 5 percentage points. Household food insecurity fell substantially and persistently, which the authors read as a nutrition channel. Effects on prenatal care are weaker and there is no detectable effect on fertility.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Causal evidence on cash transfers, food security and birth outcomes among low-income households.",
+   "doi": "10.3386/w36138",
+   "link": "https://www.nber.org/papers/w36138"
+  },
+  {
+   "id": "R0225",
+   "added": "2026-12-17",
+   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+   "authors": "Cuddy E, Helénsdotter R, Jácome E, Mantovani A",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Mental Health",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Event study",
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "People with mental illness",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Event-study timing design, Swedish register data",
+   "summary": "Uses Swedish administrative health, social insurance and employment records to estimate the labor market effects of hospitalization for severe depression, anxiety or self-harm, comparing people hospitalized at different times and relying on the unpredictable timing of acute deterioration. Over four years, mental health crises reduce employment by 13% and earnings by 22%, with little recovery. Sickness insurance replaces about two-thirds of lost earnings in the first year, but this support fades. Three quasi-experiments find little evidence that benefit disincentives drive the results, and the authors attribute persistent non-employment to continued illness.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Causal estimates of the economic cost of mental health crises and the role of social insurance.",
+   "doi": "10.3386/w36137",
+   "link": "https://www.nber.org/papers/w36137"
+  },
+  {
+   "id": "R0224",
+   "added": "2026-12-17",
+   "title": "Couples’ employment and wellbeing trajectories after a health shock: Can flexible working arrangements promote longer and healthier working lives?",
+   "authors": "Beaufils C, Chung H, Geiger B, Glaser K",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [],
+   "populations": [
+    "Workers & labor force"
+   ],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Couples' trajectories after a health shock (details not verified)",
+   "summary": "Studies how the employment and wellbeing trajectories of both partners in a couple evolve after one partner experiences a health shock, and whether flexible working arrangements help sustain longer and healthier working lives. (Abstract not accessible; summary based on the title and Crossref metadata; data, design and findings not verified.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Labor market consequences of health shocks within households and the role of workplace flexibility.",
+   "doi": "10.1016/j.socscimed.2026.120160",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120160"
+  },
+  {
+   "id": "R0223",
+   "added": "2026-12-17",
+   "title": "The development of a capability wellbeing measure for children and young people (CYP) aged 6 to 11 years: the ICECAP-CYP:6–11",
+   "authors": "Husbands S, Mitchell PM, Kinghorn P, et al.",
+   "journal": "European Journal of Health Economics",
+   "group": "Econ field journals",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes"
+   ],
+   "methods": [
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Two-phase qualitative interviews, children and parents, UK",
+   "summary": "Reports the qualitative development of ICECAP-CYP:6-11, a capability wellbeing measure for children aged 6-11, through interviews with children and parents that yielded seven attributes. A value set is planned so the measure can be used in cost-effectiveness analysis.",
+   "abstract": "Objectives:\n\nHealth economic measures capturing capability wellbeing outcomes offer additional information about broader aspects of wellbeing than standard health status measures. This paper details the development of a capability wellbeing measure for children aged 6-11- an age group for whom such measures are currently unavailable.\n\nMethods: Two phases of qualitative work with children and their parents developed conceptual attributes and wording. In-depth interviews identified important capabilities to generate attributes (phase 1). Semi-structured interviews captured meaningful wording to aid measure completion by children and/or proxies (phase 2). Analysis used constant comparison.\n\nResults: In phase 1 (May 2019 to December 2021), 41 interviews were undertaken with children aged 6–11 ( n = 26) and their parents ( n = 15). Nine conceptual attributes were generated. In phase 2 (February-June 2022), 28 interviews were undertaken with children aged 8–10 ( n = 16) and parents ( n = 12). After phase 2, seven attributes remained: Fun and play (‘have fun’); Learning (‘find out and learn new things’); Physical protection (‘stay safe from harm’); Achievement (‘do well at the things that are important’); Attachment and emotional security (‘feel loved and have people who are there’); Choice and identity (‘pick the things that I want to do in my free time’); Aspiration (‘I can think positively about my child’s future’). The Aspiration attribute is a proxy completion attribute.\n\nConclusions: The work identifies important capabilities for children aged 6–11 and produced a wellbeing measure. Future research will create a value set for the ICECAP-CYP:6–11, enabling its use in cost-effectiveness analyses of interventions targeting broader health and wellbeing determinants.",
+   "license": "CC BY 4.0",
+   "relevance": "Outcome measurement for economic evaluation of interventions targeting children's wellbeing.",
+   "doi": "10.1007/s10198-026-02037-9",
+   "link": "https://doi.org/10.1007/s10198-026-02037-9"
+  },
+  {
+   "id": "R0222",
+   "added": "2026-12-17",
+   "title": "Dementia severity, informal caregiving and labor market outcomes in Europe",
+   "authors": "Licker LV, Guthmuller S, Wübker A",
+   "journal": "European Journal of Health Economics",
+   "group": "Econ field journals",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Cost & spending"
+   ],
+   "methods": [
+    "Instrumental variables"
+   ],
+   "populations": [
+    "Older adults",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "Multi-country"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "IV regression, RightTimePlaceCare data, 8 European countries",
+   "summary": "Uses the RightTimePlaceCare study, which links people with dementia to their primary informal caregivers across eight European countries, to study how dementia severity affects care intensity and caregivers' labor supply. Instrumenting care intensity, greater dementia severity is associated with more intensive informal care, lower labor force participation and fewer working hours.",
+   "abstract": "Dementia is associated with an increased need for care, which is often provided by informal caregivers (ICs). This may have an impact on their behavior in the labor market. This study analyzes the impact of dementia severity on informal care, labor market participation and the working hours of ICs. We use data from the multinational RightTimePlaceCare (RTPC) study, which covers eight European countries and uniquely links detailed information on people with dementia (PwD) and their primary ICs. Using descriptive statistics and multivariate regression models, we analyze the relationships between dementia severity, care intensity, and labor market outcomes. We take into account the endogeneity of care intensity using an instrumental variable approach. Our results show that higher dementia severity is significantly associated with more intensive informal care, lower labor market participation, and fewer working hours among ICs. These findings highlight the economic consequences of dementia care and underscore the importance of considering labor market impacts when assessing informal dementia care.",
+   "license": "CC BY 4.0",
+   "relevance": "Labor market costs of informal dementia care, relevant to economic evaluations that include caregiver impacts.",
+   "doi": "10.1007/s10198-026-02033-z",
+   "link": "https://doi.org/10.1007/s10198-026-02033-z"
+  },
+  {
+   "id": "R0221",
+   "added": "2026-12-17",
+   "title": "Evaluating Patient Interest and Barriers to Video-Module Self-Management Education: Cross-Sectional Study",
+   "authors": "Kenj Halabi D, Terman E, Vidyasagar N, et al.",
+   "journal": "Journal of Medical Internet Research",
+   "group": "JMIR",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional survey, 1166 inpatients, US academic medical center",
+   "summary": "Survey of 1166 hospitalized adults at an urban US academic medical center on interest in post-discharge video-module self-management education. Most were interested, but older adults and those with low eHealth literacy were less interested and more often reported navigation concerns.",
+   "abstract": "In this cross-sectional study of 1166 hospitalized adults at an urban academic medical center, most were interested in video-module education after discharge, but those with low eHealth literacy and older adults were less likely to express interest and more likely to report navigation concerns.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Demand-side uptake of digital health education and a digital-literacy gradient in access.",
+   "doi": "10.2196/102793",
+   "link": "https://doi.org/10.2196/102793"
+  },
+  {
+   "id": "R0220",
+   "added": "2026-12-17",
+   "title": "PRE-CISE: A PRE-calibration Coverage, Identifiability, and SEnsitivity Analysis Workflow to Streamline Model Calibration",
+   "authors": "Gracia V, Goldhaber-Fiebert JD, Alarid-Escudero F",
+   "journal": "Medical Decision Making",
+   "group": "HSR & medicine",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Decision / simulation model"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": true,
+   "design": "Methods paper, Markov, SIR and COVID-19 model test beds",
+   "summary": "Introduces PRE-CISE, a pre-calibration workflow that combines coverage analysis, local sensitivity analysis and collinearity diagnostics to refine prior bounds and calibration targets before Bayesian calibration of health decision models. It is demonstrated on a Sick-Sicker Markov model, an SIR transmission model and an 11-parameter COVID-19 model. Collinearity analysis showed that more calibration target points, and daily rather than weekly targets, improved parameter identifiability. The authors report efficiency gains that were larger for denser posterior sampling and more complex models.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Calibration and identifiability tools for decision-analytic and simulation models used in economic evaluation.",
+   "doi": "10.1177/0272989x261505910",
+   "link": "https://doi.org/10.1177/0272989x261505910"
+  },
+  {
+   "id": "R0219",
+   "added": "2026-12-17",
+   "title": "Social patterning of tobacco control impact: a repeated cross-sectional study from 2002 to 2024",
+   "authors": "Jegasothy E, Markham F, Khalatbari-Soltani S",
+   "journal": "Journal of Epidemiology & Community Health",
+   "group": "Public health",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Low-income",
+    "Racial & ethnic minorities",
+    "Rural populations"
+   ],
+   "countries": [
+    "Australia"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Repeated cross-sectional analysis, HILDA survey 2002-2024",
+   "summary": "Uses the HILDA survey (2002-2024) to track daily smoking prevalence in nine priority groups in Australia, defined by socioeconomic status, education, psychological distress, Aboriginal and Torres Strait Islander status and remoteness. Prevalence fell in all groups, but prevalence ratios rose in all nine, and by 2022-2024 smoking was more than twice as prevalent in most priority groups as in their reference populations. The share of smokers belonging to three or more priority groups rose from 21.9% to 29.4%. The authors conclude that tobacco control reduced smoking inequitably and call for broader policies addressing structural inequity.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Documents widening relative socioeconomic inequalities in smoking under intensive tobacco control.",
+   "doi": "10.1136/jech-2025-225682",
+   "link": "https://doi.org/10.1136/jech-2025-225682"
+  },
+  {
+   "id": "R0218",
+   "added": "2026-12-17",
+   "title": "Protocol for an economic evaluation of a multicomponent rehabilitation intervention for burn injuries in Pakistan",
+   "authors": "Ashraf T, Waheed F, Sattar A, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Mental Health"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Decision / simulation model",
+    "Study protocol"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "Pakistan"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Economic evaluation protocol alongside a trial, Pakistan",
+   "summary": "Protocol for a within-trial and model-based economic evaluation of a multicomponent burn rehabilitation intervention in Pakistan, combining cost-utility, cost-effectiveness and cost-benefit analysis with sensitivity analyses.",
+   "abstract": "Introduction: Burn injuries (BIs) are a leading cause of trauma and mortality, yet in low-income and middle-income countries (LMICs), burn care is limited and concentrated in urban areas. BIs cause physical, psychological and financial hardships due to intensive resource allocation. Despite growing evidence on clinical effectiveness, there is a lack of evidence on the cost-effectiveness of interventions in LMICs. This protocol describes the planned economic evaluation of a multicomponent burn rehabilitation intervention.\n\nMethods and analysis: A within-trial economic evaluation of the rehabilitation intervention versus usual care will be conducted from multiple perspectives (patient and societal). It will include cost–utility analysis, cost-effectiveness analysis and cost–benefit analysis. Additionally, a long-term decision analytical modelling of the intervention will be undertaken to assess the intervention’s cost-effectiveness over a long-time horizon. Adult survivors of unintentional burn injuries, meeting the admission criteria, will be recruited from burn centres in major cities of Pakistan. The multicomponent rehabilitation intervention includes six cognitive–behavioural sessions and transitional support to improve mental health and quality of life versus usual care. Outcome will focus on quality of life (QoL) improvements, reduction in all-cause mortality and economic benefits impacting mortality risk among burn survivors. Data on QoL will be gathered before and after the intervention. Costs will include direct medical and non-medical costs (intervention, medication and hospitalisation) and indirect costs (productivity losses). To assess net benefits, the value of statistical life will be obtained from existing evidence. The economic evaluation will evaluate the costs of the intervention alongside potential cost savings to determine the incremental cost-effectiveness ratio. Sensitivity and uncertainty analyses will be performed to assess variability in model parameters. This economic evaluation will provide evidence on the cost-effectiveness of the burn rehabilitation intervention in an LMIC setting to inform resource allocation.\n\nEthics & dissemination: Ethics approval was obtained from National Bioethics Committee Pakistan (4–87/NBCR-1092/23/111) and the University of Manchester (2024–19128-32905). The findings will be disseminated through peer-reviewed journals, academic seminars and local community workshops.\n\nTrial registration number: NIHR (NIHR203082) Trial Identifier: NCT06559501 .",
+   "license": "CC BY 4.0",
+   "relevance": "Cost-effectiveness methods applied to a mental health and rehabilitation intervention in an LMIC.",
+   "doi": "10.1136/bmjopen-2026-122815",
+   "link": "https://doi.org/10.1136/bmjopen-2026-122815"
+  },
+  {
+   "id": "R0217",
+   "added": "2026-12-17",
+   "title": "How cigarette affordability influences smoking consumption in Montenegro: a combined household survey and market data study",
+   "authors": "Cizmovic M, Mugosa A, Drope J, Vlahovic A",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Panel / fixed effects",
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income"
+   ],
+   "countries": [
+    "Montenegro"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Two-part model and ARDL error-correction model, household survey and market panel data",
+   "summary": "Combines Montenegrin household budget surveys (16,323 households) with national cigarette price and sales data for 2010-2023 to estimate affordability elasticities of smoking. Participation elasticity is about -0.26, conditional consumption elasticity about -0.41, and the long-run affordability elasticity -1.03.",
+   "abstract": "Objectives: To examine long-term trends in cigarette affordability in Montenegro and assess how affordability influences smoking participation and cigarette consumption. The study additionally estimates short-run and long-run affordability effects and demand elasticities overall and across income groups, with the aim of providing evidence-based policy recommendations to reduce tobacco use.\n\nDesign: Secondary data analysis integrating repeated cross-sectional Household Budget Survey (HBS) microdata with unbalanced macro-level panel data on cigarette prices and sales (2010–2023). Affordability trends were assessed using fixed-effects regression with clustered SEs and time effects. Participation and conditional consumption elasticities were estimated using a two-part model (logit and generalised linear model). Short-run and long-run affordability elasticities were derived from an autoregressive distributed lag error-correction model using aggregate sales data.\n\nSetting: Nationally representative households across all municipalities in Montenegro, using HBS microdata and comprehensive market-level administrative records on cigarette prices and sales.\n\nParticipants: A total of 16 323 households across all HBS waves (2005–2015, 2017, 2021). Market data include all cigarette brands sold nationally.\n\nInterventions: None.\n\nPrimary and secondary outcome measures: Primary outcomes were the participation, intensity and total affordability elasticities, including differences across income groups. Secondary outcomes were sociodemographic factors associated with cigarette affordability and estimated yearly changes in affordability over time.\n\nResults: Affordability showed pronounced fluctuations from 2010 to 2023 due to income growth, industry pricing strategies and changes in excise taxation. Although cigarettes were nearly 10% less affordable in 2023 compared with 2010, affordability increased sharply during 2021–2023, with annual growth of 13%, 14% and 7%. The two-part model indicates meaningful responsiveness of cigarette use to affordability changes, with participation elasticity around –0.26 and conditional consumption elasticity around –0.41. Time-series analysis further shows a long-run elasticity of –1.03 (95% CI –1.15 to –0.90), confirming strong sensitivity of cigarette demand to affordability.\n\nConclusions: Cigarette demand in Montenegro is highly sensitive to affordability, particularly in periods of rapid income growth. Rising wages, while beneficial for living standards, increase purchasing power and can undermine the impact of tobacco excise policy if not accompanied by adequate price increases. Policies designed to reduce smoking must therefore account for both price and income dynamics. Aligning excise tax increases with WHO Framework Convention on Tobacco Control Article 6 and ensuring that cigarette prices rise faster than the combination of inflation and real income growth are essential to reducing affordability and consumption across all income groups.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Tobacco demand elasticities by income group, relevant to excise tax policy and inequality.",
+   "doi": "10.1136/bmjopen-2025-115928",
+   "link": "https://doi.org/10.1136/bmjopen-2025-115928"
+  },
+  {
+   "id": "R0216",
+   "added": "2026-12-17",
+   "title": "Beyond average acuity: a discrete-event simulation of nurse staffing requirements in UK intensive care units",
+   "authors": "Dahanayake Yapa T, Griffiths P, Monks T, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Cancer Screening & Decision Modeling"
+   ],
+   "hsr": [
+    "Workforce",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Decision / simulation model"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": true,
+   "design": "Discrete-event simulation, 12 UK ICUs, roster and case-mix data",
+   "summary": "Discrete-event simulation using one year of case-mix data from 12 ICUs in six NHS trusts compares nurse staffing plans based on average, low and high patient acuity. Average-acuity planning left 14.8% of patient shifts understaffed at zero tolerance, low-acuity planning 44.2%, and high-acuity planning almost none.",
+   "abstract": "Objective: To investigate the effect of different registered nurse (RN) staffing approaches on the ability of UK intensive care units (ICUs) to meet the recommended nurse staffing demand using computer simulation and recommend effective staffing strategies for UK ICUs.\n\nDesign: Discrete-event simulation comparing staffing establishments based on average patient acuity, all patients requiring lower-intensity care and all patients requiring one-to-one RN care. The model used the UK ICU-recommended guideline to deliver direct nurse care—the sickest patients, referred to as level 3 patients must receive a minimum 1:1 RN-to-patient ratio, while other patients (level 2, 1 and 0 patients) must receive a minimum 1:2 RN-to-patient ratio. The study compared three RN planning approaches assuming full ICU bed occupancy: (i) planning for the average acuity mix (average-acuity planning), (ii) planning for all level 2 patients (low-acuity planning) and (iii) planning for all level 3 patients (high-acuity planning).\n\nSetting: The study was part of the SEISMIC-R study. Patient flow was modelled using 1 year of patient case-mix data of 12 ICUs in six NHS trusts. Variation in nurse availability was modelled using roster data, NHS absence rates and expert input. The participating ICUs varied in bed capacity and empirically observed demand profiles but they were not selected as a statistically representative sample of UK ICUs.\n\nPrimary and secondary outcome measures: The percentage of shifts and patient shifts understaffed under each planning approach, using RN hour shortfall tolerance thresholds of 0%, 5%, 10% and 15% of the required RN hours. A tolerance of 0% requires available RN hours to fully meet or exceed the required RN hours, whereas tolerances of 5%, 10% and 15% permit shortfalls of up to the specified percentage; any greater shortfall is considered understaffing.\n\nResults: Average-acuity planning left 14.8% of patient shifts understaffed (SD=10.7%) low-acuity planning raised this to 44.2% (SD=14.4%) and high-acuity planning made understaffing negligible at a 0% tolerance threshold. When 10% tolerance of required RN hours is allowed, the corresponding proportions were 0.8% (SD=0.6), 8.6% (SD=3.7) and 0.0% (SD=0.0), respectively. Further, allowing tolerance for minor shortfalls made understaffing negligible for average and high-acuity planning; even at 15% tolerance, low-acuity still had 2.6% (SD=1.4%) understaffing. Sensitivity analyses varying the assumed RN absence rate from 2.5% to 10% changed the frequency of staffing shortfalls but did not alter the relative performance of the three planning approaches.\n\nConclusion: Staffing establishments based on average acuity can conceal variation in nursing demand and result in staffing shortfalls. Low-acuity planning produced the most frequent shortfalls, whereas high-acuity planning largely avoided them but required substantially more baseline capacity.",
+   "license": "CC BY 4.0",
+   "relevance": "Simulation modeling applied to workforce capacity planning in hospitals.",
+   "doi": "10.1136/bmjopen-2026-120785",
+   "link": "https://doi.org/10.1136/bmjopen-2026-120785"
+  },
+  {
+   "id": "R0215",
+   "added": "2026-12-17",
+   "title": "Readiness and perceived benefits of telemedicine for hypertension and diabetes management among patients attending public hospitals in Bahir Dar, Ethiopia: a qualitative study",
+   "authors": "Bogale EK, Misganaw M, Endeshaw D, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Access"
+   ],
+   "methods": [
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Ethiopia"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Qualitative interviews and focus groups, 46 patients, Ethiopia 2025",
+   "summary": "Qualitative study of 46 patients with hypertension or diabetes at three public hospitals in Bahir Dar, Ethiopia, on readiness to use telemedicine. Willingness was high but conditional, with digital literacy, smartphone access, network and power reliability cited as barriers.",
+   "abstract": "Objective: To explore readiness and perceived benefits of telemedicine for hypertension and diabetes management among patients attending chronic follow-up care in public hospitals in Bahir Dar city, North-West Ethiopia, including willingness to adopt services and perceived sociocultural, technological and resource-related facilitators and barriers.\n\nDesign: A qualitative descriptive study using in-depth interviews (IDIs) and focus group discussions (FGDs).\n\nSetting: Three public hospitals providing chronic disease care services in Bahir Dar city, North-West Ethiopia: Felege Hiwot Comprehensive Specialized Hospital, Tibebe Ghion Specialized Hospital and Bahir Dar Primary Hospital. Data collection took place over a total operational project timeline of 1 month (1 May to 30 May 2025 G.C).\n\nParticipants: Adult patients (aged ≥18 years) with hypertension, type 1 diabetes mellitus (DM) and/or type 2 DM having received chronic follow-up care for at least two visits were recruited using maximum variation purposive sampling. Data saturation was achieved with 46 participants (8 IDIs and 5 FGDs including 38 participants).\n\nResults: Four major themes emerged: (1) Readiness and willingness to use telemedicine, (2) Comfort and confidence, (3) Perceived benefits and (4) Suggestions for improvement. Participants demonstrated strong general acceptance potential, driven by convenience, travel cost reduction and continuous educational support. However, conditional readiness predominated, requiring initial provider orientation and assurances of diagnostic quality. Key barriers included digital literacy gaps, smartphone access limitations, network instability, electricity outages and mistrust in remote physical examination. Distinct disease-specific patterns emerged: patients with diabetes (especially type 1 DM) prioritised remote blood glucose tracking and urgent triage, whereas patients with hypertension favoured simple voice-based consultations and refill renewals.\n\nConclusions: Patients in urban Ethiopian chronic care settings demonstrated high willingness to adopt telemedicine as a complementary care model. Successful implementation requires targeted investments in basic technological infrastructure, digital health literacy, provider-patient rapport building and equity-focused low-tech delivery options such as voice calls.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Demand-side telehealth acceptance and access barriers for chronic disease care in a low-income setting.",
+   "doi": "10.1136/bmjopen-2026-121887",
+   "link": "https://doi.org/10.1136/bmjopen-2026-121887"
+  },
+  {
+   "id": "R0214",
+   "added": "2026-12-17",
+   "title": "Bring our nurses back: a discrete choice experiment to elicit preferences for returning to NHS nursing",
+   "authors": "Ejebu O, Jaffry S, Turnbull J, Huxley C, Pollard E",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "WTP & Preference Elicitation"
+   ],
+   "hsr": [
+    "Workforce"
+   ],
+   "methods": [
+    "Discrete choice / conjoint"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "DCE with conditional logit, 480 experienced NHS nurse leavers, England",
+   "summary": "A discrete choice experiment elicits job preferences, relative importance and willingness-to-pay of experienced nurses aged 45-54 who had left NHS England nursing, to see what would bring them back. Salary was the most influential attribute, followed by supportive working relationships, workload and resources, recognition and compassionate leadership.",
+   "abstract": "Background: Retaining experienced nurses in the later stages of their careers is crucial to maintaining workforce sustainability and expertise, as well as avoiding investment losses associated with departures. Organisational factors associated with later-career nurse turnover are widely explored. In contrast, fewer studies have explored preferences to return to nursing in the National Health Service (NHS) among experienced leavers.\n\nObjectives: Use a discrete choice experiment (DCE) to elicit job preferences and relative importance (RI) of factors influencing return to NHS nursing, estimate potential trade-offs and assess job choice probability among experienced leavers. Specifically, these nurses were aged 45–54 and had left NHS England or the Nursing and Midwifery (NMC) register within 1 year at the time of the study.\n\nDesign: DCEs sequentially present a series of hypothetical job packages. For each choice, respondents choose their preferred option.\n\nMethods: We used a Conditional Logit model to obtain nurses’ job preferences, their relative importance, willingness-to-pay estimates and the probability of job choice. The DCE formed part of a broader online questionnaire. It was distributed by the NMC to 1132 experienced leavers.\n\nSetting: England.\n\nParticipants: Attributes were informed by 13 later-career nurses—including 2 experienced leavers—who participated in qualitative focus groups, and the analysis of cross-sectional survey responses from 429 experienced leavers. 480 experienced leavers were included in the final DCE analysis.\n\nPrimary and secondary outcome measures: Eight job attributes were identified through qualitative approaches, including a rapid review, focus groups, survey response analysis and discussions with stakeholders. They included workload and resources, working relationships, personalised working patterns, career development and opportunities, patient contact, recognition, leadership culture and salary. The financial attribute was included to estimate trade-offs via willingness-to-pay estimates.\n\nResults: 480 responses from experienced leavers were included in the final analysis sample (42% response rate). Except for career development, all job attributes were significant in the decision to return to NHS nursing. Salary was the most influential attribute, with the highest RI (38.3%) and job choice probability (78.7%). This was followed by supportive working relationships ( β = 0.997 , p §amp;lt; 0.01 ; R I = 17.3 % ) , workload and resources ( β = 0.989 , p §amp;lt; 0.01 ; R I = 17.2 % ) , recognition ( β = 0.525 , p §amp;lt; 0.01 ; R I = 9.1 % ) and compassionate leadership ( β = 0.418 , p §amp;lt; 0.01 ; R I = 7.3 % ) , which also demonstrated high job choice probabilities.\n\nConclusion: Both financial incentives and positive working environments shape respondents’ job preferences. By addressing the organisational job factors that experienced leavers value the most, NHS employers may be better positioned to attract them back and strengthen workforce sustainability.",
+   "license": "CC BY 4.0",
+   "relevance": "Preference elicitation and WTP applied to health workforce retention policy.",
+   "doi": "10.1136/bmjopen-2026-128368",
+   "link": "https://doi.org/10.1136/bmjopen-2026-128368"
+  },
+  {
+   "id": "R0213",
+   "added": "2026-12-17",
+   "title": "Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025",
+   "authors": "Martin AB, Hartman M, Washington B, Catlin A",
+   "journal": "Health Affairs",
+   "group": "Health Affairs",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "National Health Expenditure Accounts, descriptive trends 2025",
+   "summary": "The annual CMS Office of the Actuary report on US national health expenditures for 2025. As stated in the title, national health spending continued to grow at high rates in 2025 and its share of GDP rose. (Abstract not accessible; summary based on the title and Crossref metadata; growth rates and spending totals not verified.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Benchmark figures on US aggregate health spending and its share of GDP.",
+   "doi": "10.1377/hlthaff.2026.01637",
+   "link": "https://doi.org/10.1377/hlthaff.2026.01637"
+  },
+  {
+   "id": "R0212",
+   "added": "2026-12-17",
+   "title": "Food Insecurity and Psychological Distress Among Cancer Survivors",
+   "authors": "Linares-Perdomo O, Klebe D, Odei BC",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Mental Health"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Cancer patients & survivors",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Cross-sectional association study, US adult cancer survivors",
+   "summary": "Cross-sectional study of the association between food insecurity and serious psychological distress among adult cancer survivors in the US. (Abstract not accessible; summary based on the journal's one-sentence summary and Crossref metadata; data source and effect sizes not verified.)",
+   "abstract": "This cross-sectional study examines the association between food insecurity and serious psychological distress among adult cancer survivors in the US.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Links a socioeconomic hardship measure to mental health among cancer survivors (disparities and mental health).",
+   "doi": "10.1001/jamanetworkopen.2026.49778",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.49778"
+  },
+  {
+   "id": "R0211",
+   "added": "2026-12-17",
+   "title": "Out-of-Pocket Costs of Hospice in Employer-Sponsored Health Insurance Plans",
+   "authors": "Cross SH, Khakharia A, Anderson DM",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-16",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Commercial claims"
+   ],
+   "priority": false,
+   "design": "Cross-sectional, US employer-sponsored insurance claims of decedents",
+   "summary": "Cross-sectional study of out-of-pocket hospice costs among US decedents who were enrolled in employer-sponsored health insurance plans. The study describes cost sharing for hospice care in the commercially insured population rather than in Medicare, where hospice carries minimal cost sharing. (Abstract not accessible; summary based on the journal's one-sentence summary and Crossref metadata; detailed estimates not verified.)",
+   "abstract": "This cross-sectional study examines out-of-pocket hospice costs among decedents enrolled in employer-sponsored health insurance plans in the US.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Health economics of end-of-life care: patient cost sharing for hospice outside Medicare.",
+   "doi": "10.1001/jamanetworkopen.2026.49477",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.49477"
+  },
   {
    "id": "R0210",
    "added": "2026-12-16",
