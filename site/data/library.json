@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-19 08:16",
-  "count": 242,
+  "generated": "2026-12-20 08:15",
+  "count": 247,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,206 @@
   }
  },
  "papers": [
+  {
+   "id": "R0249",
+   "added": "2026-12-20",
+   "title": "Health Care Professionals’ Experiences of Using AI Scribes: Systematic Review of Qualitative Research",
+   "authors": "Xu Hu, et al.",
+   "journal": "Journal of Medical Internet Research",
+   "group": "JMIR",
+   "pub_date": "December 18, 2026",
+   "topics": [
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Workforce",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Systematic / scoping review",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "Multi-country"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Qualitative systematic review (JBI meta-aggregation) of 14 studies, 2024-2026",
+   "summary": "A qualitative systematic review of 14 studies finds that clinicians report AI scribes reduce documentation workload and support patient-centred interaction, but shift effort toward reviewing and correcting notes and raise concerns about accuracy, privacy, accountability and workflow integration.",
+   "abstract": "Background: AI scribes may reduce clinical documentation burden but also reshape clinical interactions, professional responsibilities, and workflows. Qualitative evidence on health care professionals’ experiences remains fragmented.\n\nObjective: We aimed to synthesize qualitative evidence on health care professionals’ experiences with AI scribes, including perceived benefits, concerns, and implementation needs, to inform their safe and sustainable integration into clinical practice.\n\nMethods: A qualitative systematic review was conducted using the JBI (Joanna Briggs Institute) meta-aggregation approach. PubMed, Embase, CINAHL, Web of Science, and Scopus were searched from inception to July 13, 2026, supplemented by additional sources. English-language qualitative studies and mixed methods studies with extractable qualitative findings concerning health care professionals’ actual, simulated, or anticipated use of AI scribes were included. Two reviewers independently conducted study selection, data extraction, and methodological quality appraisal using the JBI Critical Appraisal Checklist for Qualitative Research. Findings were aggregated into categories and synthesized, with confidence assessed using Confidence in the Evidence from Reviews of Qualitative Research (ConQual). Implementation context was examined descriptively.\n\nResults: Fourteen studies published between 2024 and 2026 were included, covering primary care, outpatient specialties, intensive care, psychiatry, and allied health settings. Participants were predominantly physicians, with representation from nurses and other health care professionals. Fourteen studies contributed 52 qualitative findings, aggregated into 8 categories and 4 synthesized findings: (1) AI scribes reduce documentation burden while redistributing documentation work toward review and correction; (2) AI scribes reshape clinical interactions by enhancing patient-centered care while introducing new communication challenges; (3) trust in technology, accountability boundaries, and governance mechanisms determine the safe use of AI scribes; and (4) AI scribes drive a sociotechnical transformation of clinical practice. Health care professionals reported reduced documentation-related workload and greater clinical presence, alongside continued requirements for human verification, concerns about documentation accuracy and privacy, and challenges involving workflow integration and professional expression. Of the 52 findings, 45 originated from real-world use or implementation, 4 from simulated use, and 3 from preimplementation settings. ConQual confidence was high for 3 synthesized findings and moderate for the finding concerning technology trust, accountability, and governance.\n\nConclusions: AI scribes may reduce documentation burden and support patient-centered clinical interactions, but they also redistribute documentation responsibilities toward clinician review and quality control. Safe implementation requires reliable documentation, clear accountability, appropriate governance, and alignment with clinical workflows. The evidence is limited by incomplete reporting of researcher reflexivity, uneven professional representation, and limited evidence from sustained long-term implementation. Further rigorous, profession-specific, and longitudinal qualitative research is warranted.\n\nTrial Registration: PROSPERO International Prospective Register of Systematic Reviews CRD420261450390; https://www.crd.york.ac.uk/PROSPERO/view/CRD420261450390",
+   "license": "CC license (open-access journal)",
+   "relevance": "Synthesizes provider-side experience with adopting AI documentation tools, relevant to the supply side of digital health and to clinician workload.",
+   "doi": "10.2196/110929",
+   "link": "https://doi.org/10.2196/110929"
+  },
+  {
+   "id": "R0248",
+   "added": "2026-12-20",
+   "title": "Impact of Ambient Voice Technology in National Health Service Outpatient Care: Replicable Protocol for a Mixed Methods Service Evaluation",
+   "authors": "Nicholas Aveyard, et al.",
+   "journal": "JMIR Research Protocols",
+   "group": "JMIR",
+   "pub_date": "December 18, 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Digital health",
+    "Workforce",
+    "Delivery & organization",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Study protocol",
+    "Difference-in-differences",
+    "Panel / fixed effects",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "EHR data",
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Protocol: mixed methods service evaluation with staggered DiD on Epic EHR activity data, NHS outpatient specialties",
+   "summary": "Protocol for evaluating the phased rollout of an ambient AI documentation scribe across outpatient specialties at a large NHS trust, using Epic EHR activity time per encounter as the primary outcome, within-clinician fixed effects and a staggered difference-in-differences design, plus clinician and patient surveys; baseline covers 383,159 encounters from 1,259 clinicians.",
+   "abstract": "Background: The National Health Service (NHS) faces unprecedented outpatient backlogs owing to the legacy of COVID-19 and systemic pressures, including workforce shortages and rising health care use. Documentation demands within electronic health records (EHRs) contribute to reduced clinical capacity, clinician burnout, and diminished patient-clinician communication. Ambient AI documentation tools, which passively capture consultations and generate structured clinical notes, have shown promise in improving efficiency and satisfaction, but real-world evidence remains limited.\n\nObjective: This service evaluation aims to assess the implementation and impact of an ambient voice technology (AVT) scribe across outpatient specialties at a large NHS university health care trust. Assessment covers 4 domains: productivity, clinician experience, patient experience, and documentation quality, with a supplementary evaluation of the primary-secondary care communication interface.\n\nMethods: This mixed methods service evaluation uses a phased rollout of AVT integrated with the Epic EHR across NHS outpatient specialties. The primary outcome is total EHR activity time per encounter, derived from Epic Caboodle analytics and compared between AVT-assisted and standard encounters using mixed-effects linear regression. The first 30 days of AVT use per clinician are excluded as a familiarization period; a within-clinician fixed-effects model is the principal sensitivity analysis. Documentation activity time (Notes and Communication Management) is the key secondary outcome. Other productivity outcomes include same-day encounter closure, same-day documentation completion, out-of-hours EHR activity, patients seen per clinician-day, and time to finalized clinic letter. A staggered difference-in-differences analysis estimates the effect of AVT availability. Clinician experience is assessed through anonymized surveys using the National Aeronautics and Space Administration Task Load Index and Mini-Z 2.0, while sustained AVT use is monitored as an indicator of usability. Patient experience is assessed through patient-reported experience measures. Documentation quality is assessed by blinded reviewers using the Sheffield Assessment Instrument for Letters, and the primary-secondary care interface is evaluated using a Delphi-derived questionnaire. Qualitative data are analyzed thematically and mapped to an implementation framework.\n\nResults: Research capacity funding was awarded by the trust in May 2026, and funding for the primary-secondary care interface component by NHS England South West in March 2026. Pre-AVT baseline data collection commenced in September 2025 and is complete. The baseline comprised survey responses from 121 consultants and 1054 patients or carers, and 383,159 outpatient encounters from 1259 clinicians recorded between July 2024 and July 2025. Descriptive analysis of baseline data is complete. AVT rollout and postimplementation data collection are ongoing. Interim and final results are expected in spring 2027 and spring 2028, respectively.\n\nConclusions: This evaluation will provide real-world evidence on the impact, acceptability, and scalability of AVT in outpatient care. It will also develop a reproducible evaluation framework using routinely available EHR analytics and standardized instruments that other health care organizations, particularly those using Epic, can adopt to assess AVT implementation.\n\nInternational Registered Report Identifier (IRRID): DERR1-10.2196/101273",
+   "license": "CC license (open-access journal)",
+   "relevance": "Supply-side digital health evaluation of provider adoption of AI documentation tools, notable for pre-specifying a staggered difference-in-differences design on routinely collected EHR analytics.",
+   "doi": "10.2196/101273",
+   "link": "https://doi.org/10.2196/101273"
+  },
+  {
+   "id": "R0247",
+   "added": "2026-12-20",
+   "title": "Out-of-State Travel and Changes in Abortion Incidence in States Without Total Bans",
+   "authors": "Isaac Maddow-Zimet, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 18, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Policy evaluation",
+    "Digital health"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Repeated cross-sectional monthly facility survey with Bayesian estimation, US states without total bans, 2023-2024",
+   "summary": "Using monthly surveys of abortion-providing facilities and online-only clinics combined with historical data in a Bayesian model, the study estimates that abortions in US states without total bans rose 26% from 2020 to 2023, with about two-thirds of the increase coming from residents of those states and one-third from travel out of states with total bans.",
+   "abstract": "Importance: In the period after the Dobbs v Jackson Women’s Health Organization (hereafter, Dobbs) decision, substantial changes occurred in abortion policies in many US states. By the end of 2024, abortion provision was banned with limited exceptions in 13 states and restricted in many others; in other states, shifts in the policy landscape may have increased access to care.\n\nObjective: To examine changes in abortion incidence in states without total abortion bans and quantify the extent to which these changes were accounted for by increased travel from patients residing in states with total abortion bans post- Dobbs.\n\nDesign, Setting, and Participants: This repeated cross-sectional study used a stratified sampling design to survey abortion-providing facilities and online-only clinics monthly in US states without total abortion bans in 2023 and 2024. The first sampling arm included Planned Parenthood affiliates, other facilities playing key roles in abortion provision in their state, and online-only clinics with caseloads of 50 or more abortions per month. The second sampling arm consisted of facilities drawn randomly each month from all remaining known US abortion providers. These data were combined with historical facility-level data in a bayesian model to produce annual estimates of abortion provision by state of occurrence and state of residence.\n\nExposure: Changes in abortion policy in the period after Dobbs.\n\nMain Outcomes and Measures: Number of abortions provided in 2023 and 2024 by state of occurrence and by patient state of residence for all states without total abortion bans and by the number of residents traveling out of state for care for all states.\n\nResults: The mean (SD) monthly survey response rates from facilities were 97% (5%) in the first sampling arm and 61% (5%) in the second sampling arm. In 2023, 1 027 970 (90% uncertainty interval [UI], 1 016 130-1 042 660) clinician-provided abortions took place in the District of Columbia and 36 states without total bans. The estimated number of abortions in 2024 was slightly higher (1 049 250 [90% UI, 1 038 350-1,062,860]). The 2023 number represents a 26% (90% UI, 25%-28%) increase from the 815 620 abortions provided in these same states and the District of Columbia in 2020. Overall, 67% (90% UI, 65%-69%) of this increase was accounted for by changes in the number of abortions for residents of these states, with the remaining 33% (90% UI, 31%-35%) accounted for by increased travel from states with total bans.\n\nConclusions and Relevance: This repeated cross-sectional study found that increased abortion incidence in states without bans between 2020 and 2023 was accounted for by higher rates among residents of those states. Associated factors may have included increased use of telehealth for abortion care and protective state policies enacted in the wake of Dobbs.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Quantifies post-Dobbs shifts in where reproductive care is obtained and how much reflects cross-state travel, relevant to access disparities and policy evaluation; the authors point to telehealth abortion care as a possible contributing factor.",
+   "doi": "10.1001/jamanetworkopen.2026.49888",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.49888"
+  },
+  {
+   "id": "R0246",
+   "added": "2026-12-20",
+   "title": "Selection into parental leave and long-run maternal mental health: evidence from the French CONSTANCES cohort",
+   "authors": "Léa Cimelli, Constance Beaufils, Emilie Courtin, Emmanuelle Cambois, Emmanuel Wiernik",
+   "journal": "SSM - Population Health",
+   "group": "Public health",
+   "pub_date": "December 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Policy evaluation",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Older adults",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "France"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Cohort study, French CONSTANCES cohort linked to administrative records, multivariable regression",
+   "summary": "The study asks whether taking parental leave is associated with mothers' depressive symptoms decades later, after age 55, and how selection into leave shapes that association. It uses the French CONSTANCES epidemiological cohort linked to administrative data, comparing eligible mothers who took leave with eligible mothers who did not (extensive margin) and comparing leave durations of one to three years (intensive margin), with multivariable regression adjusting for socioeconomic and demographic factors. After adjustment, leave-takers had depressive symptom scores about 10% higher after age 55 than non-takers, and leave duration showed no clear association with long-run symptoms. Leave-taking was strongly selected on social characteristics but showed no sign of selection on pre-exposure health. (Abstract not accessible from the publisher; summary based on the first author's research page describing the accepted paper.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Examines long-run mental health correlates of a family policy and explicitly assesses selection into treatment, relevant to mental health, gender inequality and causal-inference concerns in policy evaluation.",
+   "doi": "10.1016/j.ssmph.2026.102000",
+   "link": "https://doi.org/10.1016/j.ssmph.2026.102000"
+  },
+  {
+   "id": "R0245",
+   "added": "2026-12-20",
+   "title": "Socioeconomic inequalities and variation in symptom severity among adults accessing NHS community musculoskeletal services in England: a national cross-sectional study",
+   "authors": "Roanna Burgess, Crispin Jenkinson, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 17, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Access",
+    "Health outcomes",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income",
+    "Racial & ethnic minorities",
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional analysis of a national research database of community MSK services, England, Jan-Jun 2025",
+   "summary": "A national cross-sectional study of 54,030 adults starting care in 20 community musculoskeletal services in England finds that patients from the most deprived neighbourhoods and of Asian ethnicity arrive with markedly worse symptom severity, while very little of the variation lies between services.",
+   "abstract": "Objectives: To describe the adult population accessing community musculoskeletal (MSK) services in England, including demographic characteristics, clinical profiles and symptom severity, and to examine variation and inequalities at point of access.\n\nDesign: Cross-sectional study using routinely collected data.\n\nSetting: Community MSK services in England contributing to a national research database.\n\nParticipants: Adults (=18 years) starting a new episode of care JanuaryJune 2025. Services contributing <150 participants were excluded.\n\nPrimary and secondary outcome measures: Musculoskeletal Health Questionnaire (MSK-HQ; primary) and Numerical Pain Rating Scale (secondary). Descriptive analyses, multivariable modelling and funnel plots explored variation and inequalities.\n\nResults: 54 030 participants from 20 services were included (28% of new patients seen). Mean age was 54.0 years (SD 16.2), and 63% were women. Overall, 20% lived in the most deprived neighbourhoods (service range 2%57%), and 82% were of White ethnicity (49%98%). Mean MSK-HQ was 24.8 (SD 10.3; service means 21.828.3), and 64% were classified as severe (51%74%). After adjusting for other sociodemographic factors, participants in the least deprived neighbourhoods scored 4.88 points higher (better) than the most deprived, and participants of Asian ethnicity 2.92 points lower than White participants; after also accounting for clinical characteristics, these differences were 2.20 and 2.94 points. Lower physical activity, greater comorbidity, being out of work and more pain sites were associated with worse MSK-HQ. Only 1.3% of the variation in MSK-HQ was between services, and the range in service means narrowed from about 6 to 5 points after case-mix adjustment.\n\nConclusions: This first national analysis of community MSK services in England shows substantial variation in MSK health at access. Clinical case-mix accounted for over a quarter of the variation between participants, and between-service differences narrowed after adjustment. Socioeconomic inequalities were evident across all services and highlight the need for equitable service planning and continued investment in high-quality community MSK data. (Trial registration number: NCT05842915 ).",
+   "license": "CC BY 4.0",
+   "relevance": "Documents socioeconomic and ethnic gaps in health status at the point of access to a publicly funded service, relevant to health inequality and to case-mix adjustment when comparing provider performance.",
+   "doi": "10.1136/bmjopen-2026-124928",
+   "link": "https://doi.org/10.1136/bmjopen-2026-124928"
+  },
   {
    "id": "R0244",
    "added": "2026-12-19",
