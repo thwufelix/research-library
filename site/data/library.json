@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-20 08:15",
-  "count": 247,
+  "generated": "2026-12-21 08:10",
+  "count": 249,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,80 @@
   }
  },
  "papers": [
+  {
+   "id": "R0251",
+   "added": "2026-12-21",
+   "title": "The costs of caring: the health penalty of carework occupations",
+   "authors": "Duffy M, Dill J, Trotter L, Himmelstern J",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 19, 2026 (online)",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Workforce",
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Health workers & physicians",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "NHIS"
+   ],
+   "priority": false,
+   "design": "Comparison of health outcomes between carework and other occupations",
+   "summary": "The article examines whether people employed in carework occupations, such as nursing and home health work, experience worse health than workers in other occupations, which the authors term a health penalty of carework. A November 2026 University of Massachusetts Lowell news release describes first author Mignon Duffy's preliminary analysis of the National Health Interview Survey as finding such a penalty, without reporting estimates. (Abstract not accessible; summary based on the title, Crossref metadata and the university news release; data, design and effect sizes of the published article not verified.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Touches occupational health inequality within the health and care workforce, a group that makes up a large share of US jobs.",
+   "doi": "10.1016/j.socscimed.2026.120166",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120166"
+  },
+  {
+   "id": "R0250",
+   "added": "2026-12-21",
+   "title": "Does Fine Tuning Matter? Adverse Drug Events in a Cost-Effectiveness Analysis Comparing Dexamethasone Implants and Triamcinolone Injections in the Treatment of Diabetic Macular Edema",
+   "authors": "Pesonen M, Rissanen E, Vottonen P, Kankaanpää E",
+   "journal": "Value in Health",
+   "group": "HSR & medicine",
+   "pub_date": "December 20, 2026 (online)",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Pharmaceuticals",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Decision / simulation model"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Finland"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Cost-effectiveness analysis testing how adverse-drug-event modeling choices affect results",
+   "summary": "This cost-effectiveness analysis compares dexamethasone intravitreal implants with triamcinolone injections for diabetic macular edema. As the title states, its focus is methodological: whether refining (\"fine tuning\") the way adverse drug events are represented in the cost-effectiveness model changes the results. The authors are a health economics and ophthalmology team at the University of Eastern Finland and Kuopio University Hospital, who previously published a Markov-model analysis of the same two treatments and a scoping review of how adverse drug events are handled in diabetes-related cost-effectiveness models. (Abstract not accessible; summary based on the title and Crossref metadata; data, model structure and numerical results not verified.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Addresses a practical modeling question in economic evaluation, namely how the specification of adverse events in decision models influences cost-effectiveness conclusions.",
+   "doi": "10.1016/j.jval.2026.11.016",
+   "link": "https://doi.org/10.1016/j.jval.2026.11.016"
+  },
   {
    "id": "R0249",
    "added": "2026-12-20",
