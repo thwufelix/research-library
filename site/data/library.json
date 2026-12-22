@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-21 08:10",
-  "count": 249,
+  "generated": "2026-12-22 08:39",
+  "count": 258,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,344 @@
   }
  },
  "papers": [
+  {
+   "id": "R0260",
+   "added": "2026-12-22",
+   "title": "Decision Assistance and Steering in Health Insurance",
+   "authors": "Not listed on accessible sources (replication package by Ian McCarthy)",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Structural model",
+    "Discrete choice / conjoint"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "ACS / Census"
+   ],
+   "priority": false,
+   "design": "Covered California enrollment and plan data; dominated-choice analysis and nested logit choice model",
+   "summary": "This NBER working paper studies how decision assistance shapes health insurance plan choice and whether insurers steer enrollees. The paper's public replication package describes the data as Covered California enrollment and plan records, combined with ACS, SIPP, SAHIE and county data, plus CMS rate filings, medical loss ratio reports and reinsurance data for the steering analysis. The design described there combines a dominated-choice analysis and a nested logit plan-choice model with a structural analysis of insurer steering. Findings could not be verified. (Abstract not accessible; summary based on the NBER listing title and the paper's replication repository README.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Examines how assisted enrollment affects choice quality in ACA marketplaces, relevant to behavioral health economics and insurance demand.",
+   "doi": "10.3386/w36149",
+   "link": "https://www.nber.org/papers/w36149"
+  },
+  {
+   "id": "R0259",
+   "added": "2026-12-22",
+   "title": "Effectiveness and Cost-Effectiveness of a Stepped-Care Digital Mindfulness Intervention for Recovery From Emotional Disorders: Protocol for a Multicenter Pragmatic Randomized Controlled Trial",
+   "authors": "Chen D, Gomzyakova E, Wang X, Zheng Q, et al.",
+   "journal": "JMIR Research Protocols",
+   "group": "JMIR",
+   "pub_date": "December 21, 2026",
+   "topics": [
+    "Mental Health",
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Digital health",
+    "Cost & spending",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Study protocol",
+    "RCT / field experiment",
+    "Cost-effectiveness analysis"
+   ],
+   "populations": [
+    "People with mental illness"
+   ],
+   "countries": [
+    "China"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Protocol for a multicenter pragmatic RCT in 10 Chinese tertiary hospitals with cost-effectiveness and cost-utility analyses",
+   "summary": "Protocol for a pragmatic RCT in 10 Chinese tertiary hospitals that adds a stepped-care, blended online mindfulness program delivered via a WeChat mini-program to usual care for adults with emotional disorders. The primary outcome is time to reliable recovery, and the trial includes cost-effectiveness and cost-utility analyses; 538 patients had been randomized by October 2026.",
+   "abstract": "Background:\n\nEmotional disorders impose substantial clinical and socioeconomic burdens and are frequently characterized by comorbidity, recurrence, and persistent functional impairment. Although mindfulness-based interventions reduce emotional distress, evidence regarding their ability to promote sustained clinical recovery, prevent relapse, and provide long-term economic value in routine psychiatric care remains limited. Transdiagnostic interventions delivered through stepped-care and digital approaches may offer scalable strategies for addressing these challenges.\n\nObjective: This study aims to evaluate whether adding a stepped-care, blended mindfulness intervention for emotional distress (MIED) to treatment as usual (TAU) improves the likelihood and timing of reliable recovery compared with TAU alone. Secondary objectives include evaluating sustained symptom improvement, relapse, and cost-effectiveness. Exploratory objectives include investigating the mechanisms of change and heterogeneity in treatment benefit.\n\nMethods: This multicenter, pragmatic, 2-arm randomized controlled trial is being conducted across 10 tertiary hospitals in China. Eligible adults with emotional disorders are randomly assigned (1:1) to MIED plus TAU or TAU alone. The intervention includes an 8-week online group mindfulness course supported by self-guided practice through a WeChat mini-program, followed by maintenance sessions and additional individual counseling for nonresponders. The primary outcome is time from randomization to reliable recovery, defined by both reliable symptom improvement (a reduction of at least 6 points on the Patient Health Questionnaire-9 or 4 points on the Generalized Anxiety Disorder-7) and symptom scores below clinical thresholds on both scales. Participants will be followed for 24 months after the intervention phase. The primary outcome will be analyzed using the Kaplan-Meier method and Cox proportional hazards regression under the intention-to-treat principle. Secondary outcomes include depressive symptoms, anxiety symptoms, insomnia, somatic symptoms, reliable improvement, deterioration, relapse, and health-related quality of life. Cost-effectiveness and cost-utility analyses will assess the intervention’s economic value. Exploratory analyses will investigate mechanisms and treatment-effect heterogeneity using structural equation modeling, longitudinal network analysis, and machine learning approaches.\n\nResults: The trial was prospectively registered on March 6, 2026, and enrollment began on April 15, 2026. As of October 19, 2026, 1456 clinician-referred patients had completed screening questionnaires, and of these, 962 met the eligibility criteria. Among eligible patients, 538 had been enrolled and randomized, 52 were awaiting allocation, and 372 had not proceeded to enrollment. Of those enrolled, 93 (17.3%) had withdrawn from the study and ceased follow-up. Recruitment is expected to conclude in November 2026, with final follow-up anticipated in February 2029. Primary outcome analyses have not yet been conducted.\n\nConclusions: This trial will evaluate whether a stepped-care, blended mindfulness intervention can accelerate reliable recovery and improve long-term outcomes for adults with emotional disorders while providing evidence on its economic value. The findings may inform recovery-oriented, scalable mental health care in routine clinical settings.",
+   "license": "CC license (open-access journal)",
+   "relevance": "A planned economic evaluation of a scalable digital mental health intervention within routine psychiatric care.",
+   "doi": "10.2196/104667",
+   "link": "https://doi.org/10.2196/104667"
+  },
+  {
+   "id": "R0258",
+   "added": "2026-12-22",
+   "title": "App-Based Push Notifications to Improve Patient-Reported Outcome Measure Adherence in Pediatric Oncology: Investigator-Blinded Crossover Trial",
+   "authors": "Tilg A, Hetzer B, Kropshofer G, Salvador C, et al.",
+   "journal": "JMIR Formative Research",
+   "group": "JMIR",
+   "pub_date": "December 21, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Digital health",
+    "Quality & safety"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "Austria"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Investigator-blinded ABAB crossover trial, 19 patients, single center, Innsbruck 2025",
+   "summary": "An ABAB crossover trial in 19 pediatric oncology patients in Innsbruck found that app push notifications, sent when daily symptom reports were not completed by a set time, raised completion from 37% to 58.6% (odds ratio 2.51). Gains were largest among patients with low baseline compliance.",
+   "abstract": "Background:\n\nPatient-reported outcome measures (PROMs) are increasingly used in clinical practice and have been associated with improved survival in adult patients with cancer as well as important benefits in pediatric oncology. Despite this, many current implementation efforts show that PROMs are still used only to a limited extent and rarely become part of daily clinical workflows. A key challenge is maintaining high completion rates over time while collecting data frequently enough to enable real-time symptom monitoring and provide a robust basis for timely clinical interventions. Push notifications via electronic devices offer a simple strategy to support PROM completion and keep patients engaged. However, evidence for the effectiveness of such notifications in the context of daily symptom reporting in pediatric oncology remains scarce.\n\nObjective: The aim of this trial was to evaluate the effectiveness of app-based push notifications on the completion rates of daily symptom monitoring in pediatric oncology.\n\nMethods: This investigator-blinded crossover trial with an ABAB design was conducted between August 25 and October 19, 2025, as an embedded trial within an ongoing single-center cohort study on daily PROM assessment in pediatric oncology at the Medical University of Innsbruck. Nineteen patients were assigned to 2 groups and received app-based push notifications during alternating 2-week periods on days when the symptom assessment had not been completed before a predefined time point. Completion rates were analyzed and compared using SPSS Statistics (version 30.0.0.0).\n\nResults: Over 1064 patient-days, the mean completion rate for daily assessments increased from 37% (95% CI 20.8%‐53.2%) during nonpush periods to 58.6% (95% CI 41.7%‐75.6%) during push periods (absolute increase=21.6 percentage points, 95% CI 11.1‐32.2; odds ratio 2.51, 95% CI 1.73‐3.66; P <.001). On days when push notifications were sent, 46% (176/383) of participants subsequently completed the daily symptom assessment later that same day. In exploratory subgroup analyses, proxy-reported assessments were completed on 51.0% (314/616) of days compared to 43.5% (195/448) for self-reports without evidence of a difference in the effect of push notifications between the 2 groups. The absolute increase in completion with push notifications was 26.8, 23.5, and 12.1 percentage points in participants with low, medium, and high baseline compliance, respectively.\n\nConclusions: In conclusion, app-based push notifications significantly increased completion rates of daily symptom assessments. This simple approach enables high-frequency data collection, facilitating real-time symptom monitoring and supporting timely clinical interventions to improve supportive care in pediatric oncology.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Experimental evidence on reminder notifications and patient engagement with digital symptom monitoring.",
+   "doi": "10.2196/95471",
+   "link": "https://doi.org/10.2196/95471"
+  },
+  {
+   "id": "R0257",
+   "added": "2026-12-22",
+   "title": "Preserving equity under privatisation? Using decision trees with interrupted time series design for intersectional evaluation of a Swedish Primary Health Care reform",
+   "authors": "Pedrós Barnils N, Mosquera PA, Gustafsson PE",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 21, 2026 (online)",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Equity",
+    "Delivery & organization",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Interrupted time series",
+    "Machine learning"
+   ],
+   "populations": [],
+   "countries": [
+    "Sweden"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Decision trees (recursive partitioning) combined with interrupted time series; Swedish primary care privatisation reform",
+   "summary": "This study evaluates whether a Swedish primary health care reform involving privatisation preserved equity, using an intersectional approach. According to its title, it combines decision trees, a recursive-partitioning method that identifies intersectional population subgroups, with an interrupted time series design to estimate the reform's effects across those subgroups. The abstract was not available, so the data, outcomes and findings could not be verified. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Pairs recursive partitioning with interrupted time series for intersectional policy evaluation, linking health inequality research to data-driven subgroup discovery.",
+   "doi": "10.1016/j.socscimed.2026.120169",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120169"
+  },
+  {
+   "id": "R0256",
+   "added": "2026-12-22",
+   "title": "The Cook County Tax on Sweetened Beverages: The Impact on Purchases of Its Announcement, Implementation, and Repeal",
+   "authors": "Lozano-Rojas F, Cawley J, Frisvold D",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "December 20, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Prevention & screening"
+   ],
+   "methods": [
+    "Difference-in-differences"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Difference-in-differences, household-level beverage purchase data, Cook County vs comparison areas",
+   "summary": "This study estimates how household beverage purchases responded to the announcement, implementation and repeal of the Cook County, Illinois tax on sweetened beverages, and is described as the first to do so with household-level purchase data. It uses difference-in-differences models comparing changes in purchases in Cook County with changes in comparison areas. Purchases did not detectably respond to the announcement; implementation reduced purchases by 22.5% for all taxed beverages, 16.5% for high-calorie taxed beverages and 33% for low-calorie (diet) taxed beverages, implying price elasticities of -0.66, -0.48 and -0.97. Effects did not vary by household income, there was no detectable effect on possible substitutes (bottled water, fruit juice, milk), and after repeal purchases of taxed beverages returned to baseline, with no evidence of habit formation.",
+   "abstract": "",
+   "license": "",
+   "relevance": "A clean announcement-implementation-repeal DiD evaluation of a health tax, with demand elasticities and a test for habit formation.",
+   "doi": "10.1002/hec.70191",
+   "link": "https://doi.org/10.1002/hec.70191"
+  },
+  {
+   "id": "R0255",
+   "added": "2026-12-22",
+   "title": "The Impact of Long-Term Care Funding on Access to Life Sustaining Critical Care in the English NHS",
+   "authors": "Maharaj R, Machado S, Papanicolas I",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "December 20, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Access",
+    "Health outcomes",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Instrumental variables",
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Shift-share IV using austerity-era LTC budget cuts; English ICU registry 2009-2019 linked to local authority accounts",
+   "summary": "Uses a shift-share instrumental variable based on austerity-era cuts to local long-term care budgets and a national English ICU registry (2009-2019). Each £100 reduction in LTC spending per resident aged 65+ raised the probability of decisions to withhold or withdraw life-sustaining treatment by 0.15 percentage points, with a similar but non-significant effect on 30-day mortality.",
+   "abstract": "This study examines how long‐term care (LTC) funding shapes decisions to limit life‐sustaining treatment and short‐term outcomes among critically ill patients with potential new LTC needs in English intensive care units. Using a national registry of adult ICU admissions from 2009 to 2019 linked to Local Authority social care accounts, we use a shift‐share instrumental variable design exploiting austerity‐era cuts to LTC budgets. We find that lower LTC spending increases decisions to withhold or withdraw life‐sustaining treatment (DWLST): each £100 reduction in spending per resident aged 65 years and older raises the probability of DWLST by 0.15 percentage points. The estimated effect on 30‐day mortality is similar in magnitude (0.15 percentage points) but is not statistically significant. Our data cannot determine whether the additional treatment‐limitation decisions reflected earlier preference‐concordant care or responses to resource constraints. Our results are stable across extensive robustness and placebo checks. These results provide evidence that fiscal policy in LTC has spillover effects on acute care, with consequences for both treatment decisions and patient outcomes despite universal health coverage and highlight the importance of considering acute and long‐term care financing jointly.",
+   "license": "CC BY 4.0",
+   "relevance": "A shift-share IV design showing spillovers from social care financing to acute critical care decisions under universal coverage.",
+   "doi": "10.1002/hec.70196",
+   "link": "https://doi.org/10.1002/hec.70196"
+  },
+  {
+   "id": "R0254",
+   "added": "2026-12-22",
+   "title": "State Policies, School Counselors, and Mental Health Disparities Among LGBQ+ Youths",
+   "authors": "Zhang C, Vasilenko S, Merrin GJ, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 21, 2026",
+   "topics": [
+    "Mental Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Equity",
+    "Health outcomes",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Sexual & gender minorities"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional YRBS 2021 and 2023; Oaxaca-Blinder decomposition and multilevel models",
+   "summary": "Uses the 2021 and 2023 Youth Risk Behavior Survey with Oaxaca-Blinder decomposition and multilevel models to relate state LGBTQ+ policies, political context and school counselor availability to depressive-symptom disparities between LGBQ+ and heterosexual adolescents. Bullying explained under one-fifth of a 33.9-point disparity, and more counselor availability was associated with smaller disparities while state policy scores were not.",
+   "abstract": "Importance: Lesbian, gay, bisexual, questioning, or other nonheterosexual identity (LGBQ+) adolescents have higher rates of depressive symptoms and bullying and school violence than heterosexual adolescents, yet whether state policies and school resources are associated with smaller disparities between these 2 groups, and under what political conditions, is unclear.\n\nObjectives: To quantify how much bullying and school violence account for the disparity in depressive symptoms between LGBQ+ and heterosexual adolescents, and to examine associations of state lesbian, gay, bisexual, transgender, queer, and/or questioning (LGBTQ+) policies, political context, and school counselor availability with these disparities.\n\nDesign, Setting, and Participants: This cross-sectional study used 2021 and 2023 Youth Risk Behavior Survey data from US high school students nationally and in 29 states. Data were analyzed from October 2025 to September 2026.\n\nExposures: State LGBTQ+ policy score, enumerated antibullying laws, school counselor availability, and 2020 Republican presidential vote share.\n\nMain Outcomes and Measures: Disparities in depressive symptoms, school bullying, and cyberbullying, estimated with Oaxaca-Blinder decomposition and multilevel models. All percentages are weighted to account for the complex survey design.\n\nResults: Of 27 208 students nationally (mean [SD] age, 15.9 [1.2] years), 6532 (24.5%) identified as LGBQ+; 4986 LGBQ+ (76.0%) and 8568 heterosexual (40.4%) students were female. Depressive symptoms were reported by 4372 LGBQ+ (67.1%) and 6908 heterosexual (33.2%) students, a disparity of 33.9 percentage points (95% CI, 31.6-36.2 percentage points), of which bullying and school violence accounted for 18.3% (6.2 percentage points; 95% CI, 5.1-7.2 percentage points) of the disparity and 62.8% was unexplained. Among 205 967 students in 29 states, each 1-SD increase in counselor availability was associated with a 1.1–percentage point smaller depressive symptom disparity (95% CI, −2.1 to −0.1 percentage points); the policy score was not associated with the disparities (0.72 percentage points; 95% CI, −1.27 to 2.70 percentage points), and no 3-way interaction with political context was statistically significant. Within 12 politically conservative states, higher policy scores were associated with larger disparities in depressive symptoms between groups (0.40 percentage points; 95% CI, 0.02-0.77 percentage points); this association was attenuated when Arkansas was excluded (0.22 percentage points; 95% CI, −0.21 to 0.66 percentage points).\n\nConclusions and Relevance: In this cross-sectional study of US adolescents, measured bullying and school violence accounted for less than one-fifth of the disparity in depressive symptoms between LGBQ+ and heterosexual adolescents. State policy scores were not associated with the disparities, and a positive association within conservative states was not robust, whereas greater school counselor availability was associated with smaller disparities in depressive symptoms and warrants further study as a modifiable factor.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Decomposes a large adolescent mental health disparity and points to school counselor supply as a modifiable factor, touching mental health, disparities and policy evaluation.",
+   "doi": "10.1001/jamanetworkopen.2026.50065",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50065"
+  },
+  {
+   "id": "R0253",
+   "added": "2026-12-22",
+   "title": "Prior Authorization Denial or Delay Reported by Adults With Insurance",
+   "authors": "Hong YR, Lipscomb J, Mainous AG",
+   "journal": "JAMA",
+   "group": "JAMA Network",
+   "pub_date": "December 21, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Access",
+    "Insurance & financing",
+    "Utilization"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Chronic disease patients",
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "MEPS"
+   ],
+   "priority": false,
+   "design": "Research letter; cross-sectional analysis of a new 2024 MEPS item on prior authorization",
+   "summary": "This research letter estimates how often insured US adults report that prior authorization delayed or denied their care, and how this relates to forgone or delayed care, financial sacrifice and administrative time. It uses a new item in the nationally representative 2024 Medical Expenditure Panel Survey covering 9,808 adults with public or private insurance. According to the university press release, about 1 in 6 insured adults, or roughly 33.4 million people, reported a prior authorization delay or denial, more often women, people with chronic illness and adults under 65 with public coverage, with no difference by family income, residence or cancer history. Initial delays and denials were associated with delayed or forgone care, unaffordable prescriptions and time spent on appeals, even when treatment was eventually approved. (Abstract not accessible; summary based on the JAMA article page and the University of Florida Health press release.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Quantifies an administrative barrier to access among the insured with national survey data, relevant to access disparities and the hidden costs of utilization management.",
+   "doi": "10.1001/jama.2026.25953",
+   "link": "https://doi.org/10.1001/jama.2026.25953"
+  },
+  {
+   "id": "R0252",
+   "added": "2026-12-22",
+   "title": "Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial",
+   "authors": "Doctor JN, Sullivan MD, Meeker D, Persell SD, et al.",
+   "journal": "JAMA Internal Medicine",
+   "group": "JAMA Network",
+   "pub_date": "December 21, 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Pharmaceuticals",
+    "Quality & safety",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "RCT / field experiment",
+    "Difference-in-differences"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "EHR data"
+   ],
+   "priority": false,
+   "design": "Cluster RCT of 86 primary care clinics (California, Illinois), EHR prompts, 2020-2023",
+   "summary": "This cluster randomized trial tested whether a system-level behavioral intervention changes clinicians' opioid prescribing for patients at risk of dependence or harm. Eighty-six primary care clinics in California and Illinois were randomized for 18 months (June 2020 to August 2023, with 6-month follow-up); intervention clinics received electronic health record prompts showing the patient's opioid history and asking for public accountability, taper commitments and written justifications, while all clinicians received guideline education. Across 493 clinicians, 151,276 prescriptions and 27,704 patients, the difference-in-differences estimate of clinician-week morphine milligram equivalents (MME) for opioid-naive or recently exposed patients fell by 10.76 MME (95% CI, -13.93 to -5.94) during the intervention and 12.08 MME during follow-up, about 2 fewer 5-mg hydrocodone pills per clinician-week. For patients on long-term high-dose opioids, MME fell by 57.60 (95% CI, -72.04 to -34.25) during the intervention and 51.43 during follow-up, and prescription counts also declined. The authors conclude the prompts reduced targeted and overall opioid prescribing but that more research is needed on their benefit.",
+   "abstract": "",
+   "license": "",
+   "relevance": "A large cluster-randomized test of precommitment and accountability nudges aimed at clinicians, relevant to behavioral economics applied to prescribing behavior.",
+   "doi": "10.1001/jamainternmed.2026.6587",
+   "link": "https://doi.org/10.1001/jamainternmed.2026.6587"
+  },
   {
    "id": "R0251",
    "added": "2026-12-21",
