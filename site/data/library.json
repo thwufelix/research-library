@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-22 08:39",
-  "count": 258,
+  "generated": "2026-12-23 08:20",
+  "count": 270,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,477 @@
   }
  },
  "papers": [
+  {
+   "id": "R0272",
+   "added": "2026-12-23",
+   "title": "Past COVID-19 Testing Experiences and Preferences for Future Diagnostic Tests in Three European Countries: Cross-Sectional Mixed Methods Survey",
+   "authors": "Dongas E, Estrada-Jaramillo A, Kour P, et al.",
+   "journal": "JMIR Public Health and Surveillance",
+   "group": "JMIR",
+   "pub_date": "2026-12-21",
+   "topics": [
+    "WTP & Preference Elicitation",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Access"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [],
+   "countries": [
+    "France",
+    "Greece",
+    "Norway",
+    "Multi-country"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Quota-based online survey, N=3,300 adults in France, Greece and Norway, July 2024",
+   "summary": "A survey of 3,300 adults in three European countries found most preferred home self-testing, and past testing experience, access and trust predicted preferences for test mode and for a higher-cost, higher-accuracy test.",
+   "abstract": "Background:\n\nDiagnostic tests, including point-of-care testing (POCT), are an important tool for pandemic response, but their effectiveness depends on public acceptance, usability, trust, and accuracy. The COVID-19 pandemic revealed divergent public views about self-administered testing versus professionally administered diagnostic tests, cost, accuracy, and uncertainties about test instructions and actions to take after receiving test results.\n\nObjective: Identifying future testing preferences and whether and how past testing experiences are associated with such preferences is crucial for developing effective, acceptable testing, including POCT. We investigated these preferences in 3 European countries to inform diagnostic test design for future pandemics.\n\nMethods: We conducted a quota-based online panel survey in July 2024 among adults aged 18 to 64 years in France, Greece, and Norway (N=3300). The survey collected sociodemographic data, past COVID-19 testing experiences, and preferences regarding future testing modes (home self-testing vs professional testing), cost/accuracy trade-offs, and scope of instructions. We used descriptive statistics and univariate and multivariate logistic regression to identify associations between previous testing experiences and preferences for future tests. We conducted thematic analysis of open-text responses.\n\nResults: Most participants favored self-testing and instructions, including posttest guidance. Prior professional testing and low trust in test accuracy were associated with preferring professional testing. Previous self-testing and easier test access were associated with preferring home testing. Easier access and prior professional testing were associated with preferring a higher-cost, higher-accuracy test. Difficulty understanding instructions and low trust in test results were associated with preferring procedure-only instructions.\n\nConclusions: Public preferences for future diagnostics are associated with prior testing experiences, understanding, and trust. Embedding these experiential insights into diagnostic test design and communications will enhance trust, usability, and uptake during future pandemics.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Stated preferences over diagnostic test attributes including cost-accuracy trade-offs, informing test design for future pandemics.",
+   "doi": "10.2196/108352",
+   "link": "https://doi.org/10.2196/108352"
+  },
+  {
+   "id": "R0271",
+   "added": "2026-12-23",
+   "title": "Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data",
+   "authors": "Park H, Lee K",
+   "journal": "Journal of Medical Internet Research",
+   "group": "JMIR",
+   "pub_date": "2026-12-22",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Mental Health",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Digital health",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "People with mental illness",
+    "Rural populations",
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Repeated cross-sectional analysis, NSDUH 2022-2024, 139,532 adults",
+   "summary": "Using NSDUH 2022-2024, telehealth-based mental health treatment held steady at about 12% of US adults, and among service users it was lower for nonmetropolitan, uninsured and older adults.",
+   "abstract": "Background:\n\nTelehealth has become an enduring component of mental health care in the United States after the COVID-19 public health emergency, but access to broadband, digital devices and skills, and insurance coverage remains uneven. National evidence on postpandemic telehealth equity remains limited.\n\nObjective: This study examined temporal trends in telehealth-based mental health and substance use treatment among US adults from 2022 to 2024 and disparities in mental health telehealth use among all adults and mental health service users.\n\nMethods: We conducted a repeated cross-sectional analysis of the 2022 to 2024 National Survey on Drug Use and Health public-use files, comprising 139,532 adults, including 33,624 past-year mental health service users. Survey-weighted logistic regression estimated annual trends and adjusted odds ratios (AORs) for telehealth-based substance use services. Modified Poisson regression and logistic-model predictive margins estimated adjusted prevalence ratios, percentages, and percentage-point (pp) differences for telehealth-based mental health treatment. Models adjusted for access-related, clinical, and sociodemographic characteristics and survey year. Rurality-by-age interactions were explored.\n\nResults: Telehealth-based mental health treatment prevalence was 11.9% (95% CI 11.3%‐12.5%) in 2022 and 12.7% (95% CI 12.1%-13.2%) in 2024, with no significant linear trend (odds ratio per year 1.03, 95% CI 0.99‐1.08; P =.14; minimum detectable 2022‐2024 change, 1.35 pp). Among mental health service users, adjusted prevalence was lower among nonmetropolitan residents than among large metropolitan residents (45.3%, 95% CI 42.1%-48.5% vs 56.6%, 95% CI 54.9%-58.3%; difference −11.3, 95% CI −14.8 to −7.8 pp), uninsured adults than privately insured adults (45.7%, 95% CI 41.9%-49.5% vs 52.6%, 95% CI 51.2%-54.0%; difference −6.9, 95% CI −10.7 to −3.0 pp), and among adults aged 65 years or older than those aged 18 to 25 years (38.2%, 95% CI 34.8%-41.5% vs 61.0%, 95% CI 58.3%-63.7%; difference −22.8, 95% CI −27.3 to −18.4 pp). Prevalence increased monotonically with mental illness severity (serious vs no mental illness: +16.9 pp, 95% CI 14.5‐19.4). Rurality-related differences were descriptively larger among adults younger than 65 years (interaction P =.10). Telehealth-based substance use services were uncommon (1.3%, 95% CI 1.2%-1.5%‐1.5%, 95% CI 1.3%-1.7%) and strongly associated with substance use disorder (AOR 7.63, 95% CI 6.40‐9.09).\n\nConclusions: Telehealth-based mental health treatment remained stable from 2022 to 2024, while geographic, insurance-related, and age-related disparities persisted even among mental health service users. Sustained telehealth coverage should be accompanied by targeted investments in rural connectivity, digital support for older adults, and coverage pathways for uninsured populations. Telehealth equity should be evaluated among service users rather than by aggregate volume alone.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Post-pandemic demand-side evidence on telehealth for mental health care and its rural, insurance and age gaps.",
+   "doi": "10.2196/107029",
+   "link": "https://doi.org/10.2196/107029"
+  },
+  {
+   "id": "R0270",
+   "added": "2026-12-23",
+   "title": "Changes in gynaecological cancer follow-up care during the COVID-19 pandemic: a nationwide natural experiment on utilisation and costs",
+   "authors": "Vermaas EM, Wenzel HH, van der Aa MA, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Telehealth & Digital Health",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Utilization",
+    "Cost & spending",
+    "Digital health",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Natural / quasi-experiment",
+    "Cohort study"
+   ],
+   "populations": [
+    "Cancer patients & survivors",
+    "Women & maternal"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "data_sources": [
+    "Cancer registry",
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Retrospective cohort, 5,717 patients in 31 Dutch hospitals, prepandemic vs COVID-19 cohorts",
+   "summary": "Among 5,717 Dutch gynaecological cancer patients, follow-up visit frequency was stable during COVID-19 while teleconsultations rose from 19% to 35%, with lower health care costs, patient costs and patient time.",
+   "abstract": "Objective: The COVID-19 pandemic led to rapid changes in healthcare delivery. This provided a natural experiment to evaluate the feasibility of alternative models of gynaecological cancer follow-up care. This study assessed the impact of the COVID-19 pandemic on follow-up care utilisation and costs after gynaecological cancer.\n\nDesign: A multicentre retrospective cohort study.\n\nSetting: 31 hospitals in the Netherlands, using linked data from the Netherlands Cancer Registry and the Dutch Hospital Care Registry.\n\nMethods: Outcomes were compared between prepandemic and COVID-19 cohorts using negative binomial, linear and logistic regression, adjusted for age, travel distance and, where applicable, follow-up duration.\n\nMain outcome measures: Consultation frequency, consultation mode, healthcare consultation costs, patient costs and patient time.\n\nResults: A total of 5717 patients were included. Follow-up consultation frequency remained stable during COVID-19 (4.3 vs 4.3; rate ratio 1.00, 95% CI 0.96 to 1.04), while care delivery shifted. Teleconsultations increased from 19% to 35% of total consultations during COVID-19 (OR 2.49, 95% CI 2.25 to 2.76). Healthcare costs were lower during COVID-19 (adjusted mean difference -€58, 95% CI −93 to −24), based on teleconsultations requiring half the physician time of in-person consultations. Patient costs (-€48, 95% CI −62 to −35) and patient time investment (−1.50 hours, 95% CI −1.93 to −1.08) were lower during COVID-19.\n\nConclusion: Follow-up consultation frequency remained stable during the COVID-19 pandemic, while care delivery shifted towards teleconsultations. This shift was associated with lower healthcare and patient costs and less patient time investment, with the healthcare cost reduction driven by the shorter duration of teleconsultations. These findings support more flexible follow-up care in gynaecologic oncology.",
+   "license": "CC BY 4.0",
+   "relevance": "Uses the pandemic as a natural experiment to cost the shift to teleconsultation in cancer survivorship care.",
+   "doi": "10.1136/bmjopen-2026-126631",
+   "link": "https://doi.org/10.1136/bmjopen-2026-126631"
+  },
+  {
+   "id": "R0269",
+   "added": "2026-12-23",
+   "title": "Sociodemographic differences in GLP-1 receptor agonist use among US adults with diabetes or pre-diabetes: a cross-sectional study using the National Health Interview Survey",
+   "authors": "Chang VW, Cuevas AG, Dowd JB",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Pharmaceuticals",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Chronic disease patients",
+    "Racial & ethnic minorities",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "NHIS"
+   ],
+   "priority": false,
+   "design": "Cross-sectional analysis, NHIS 2024, adults with type 2 diabetes (n=2,971) or prediabetes (n=3,479)",
+   "summary": "Using the 2024 NHIS, GLP-1 receptor agonist use showed strong education and income gradients among adults with diabetes and prediabetes, even after adjusting for insurance status.",
+   "abstract": "Objectives: To examine sociodemographic differences in glucagon-like peptide-1 receptor agonist (GLP-1) use among US adults with type 2 diabetes and among adults with pre-diabetes using recent nationally representative data.\n\nDesign: Cross-sectional analysis.\n\nSetting: National Health Interview Survey, United States, 2024.\n\nParticipants: Nationally representative samples of adults aged ≥18 years with self-reported type 2 diabetes (n=2971) and pre-diabetes (n=3479).\n\nOutcome measure: We assessed current use of injectable GLP-1 medications. Multivariable regression models examined associations between GLP-1 use and sociodemographic characteristics, adjusting for insurance status and health-related factors.\n\nResults: Current GLP-1 use was 28.4% among adults with diabetes and 6.1% among those with pre-diabetes. Among adults with diabetes, strong socioeconomic gradients were observed: individuals with graduate-level education were 60% more likely to use GLP-1s than high school graduates (adjusted prevalence ratio (aPR) 1.60, 95% CI 1.28 to 2.00), and those in the highest income quartile were 30% more likely than those in the lowest (aPR 1.30, 95% CI 1.04 to 1.63). Asians were substantially less likely to use GLP-1s than Whites (aPR 0.58, 95% CI 0.36 to 0.92). Among adults with pre-diabetes, the education difference was more than twofold (aPR 2.19, 95% CI 1.29 to 3.69), and women were more likely to use GLP-1s than men (aPR 1.86, 95% CI 1.35 to 2.57).\n\nConclusions: Substantial disparities in GLP-1 use were observed among adults with type 2 diabetes and pre-diabetes. Greater use among adults with higher education and income may widen existing disparities in diabetes and obesity. Without policies to promote equitable access, current patterns of use risk undermining the potential of GLP-1 therapies to reduce inequities in these conditions.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Socioeconomic and racial disparities in access to a high-cost new drug class, using nationally representative survey data.",
+   "doi": "10.1136/bmjopen-2026-123925",
+   "link": "https://doi.org/10.1136/bmjopen-2026-123925"
+  },
+  {
+   "id": "R0268",
+   "added": "2026-12-23",
+   "title": "Government health financing, immunisation expenditure and zero-dose prevalence in 52 middle-income countries, 2006–2023: a panel study",
+   "authors": "Rahmatian S, Assari Arani A, Varahrami V, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Prevention & screening",
+    "Equity"
+   ],
+   "methods": [
+    "Panel / fixed effects"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "LMICs (multi-country)"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Country-year panel with fixed effects and Granger tests, 52 middle-income countries 2006-2023",
+   "summary": "In a balanced panel of 52 middle-income countries, higher per-child immunisation spending was associated with higher zero-dose prevalence, and Granger tests suggested spending responds to past coverage gaps rather than the reverse, consistent with reactive financing.",
+   "abstract": "Objectives: To examine the within-country associations between domestic health and immunisation financing and zero-dose prevalence in middle-income countries from 2006 to 2023.\n\nDesign: Longitudinal country–year panel study.\n\nSetting: World Bank-classified lower-middle- and upper-middle-income countries. Data were obtained from publicly available sources, including the WHO and the United Nations Children’s Fund (UNICEF) immunisation coverage estimates, WHO–UNICEF Joint Reporting Form routine immunisation expenditure data, WHO Global Health Expenditure Database indicators and World Bank covariates.\n\nParticipants: Of 101 initially identified middle-income countries, 52 with complete annual observations for the key study variables were included in the balanced panel.\n\nPrimary and secondary outcome measures: The primary outcome was zero-dose prevalence, defined as 100 minus coverage of the first dose of diphtheria–tetanus–pertussis-containing vaccine (DTP1). Coverage of the third dose of this vaccine (DTP3) was examined as an alternative outcome. The main explanatory variables were per-child routine immunisation expenditure and the government share of total health expenditure. Models adjusted for gross domestic product per capita, urbanisation and fertility.\n\nResults: In country fixed-effects models, higher per-child routine immunisation expenditure was positively associated with zero-dose prevalence (β=3.56, 95% CI 3.07 to 4.06; p<0.001) and negatively associated with DTP3 coverage (β=−6.71, 95% CI −7.18 to −6.23; p<0.001). A higher government share of total health expenditure was associated with lower zero-dose prevalence (β=−0.052, 95% CI −0.102 to −0.002; p=0.044). Granger tests indicated that past zero-dose prevalence predicted subsequent increases in immunisation spending (p≤0.015), whereas past spending did not predict subsequent changes in zero-dose prevalence (p≥0.164).\n\nConclusions: Higher immunisation spending was associated with higher zero-dose prevalence and lower DTP3 coverage. These findings are consistent with reactive financing in response to existing coverage gaps rather than a straightforward protective association. Adequate financing should be accompanied by proactive, equitable resource allocation and stronger routine immunisation services.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Health financing and child immunisation equity across countries; illustrates reverse causality concerns in spending-outcome panels.",
+   "doi": "10.1136/bmjopen-2026-126260",
+   "link": "https://doi.org/10.1136/bmjopen-2026-126260"
+  },
+  {
+   "id": "R0267",
+   "added": "2026-12-23",
+   "title": "Validation and Application of a Tool to Evaluate Low-Value Prescribing in Older Adults",
+   "authors": "Radomski TR, Pickering AN, Tran K, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-21",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Quality & safety",
+    "Pharmaceuticals",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Older adults",
+    "Veterans"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "EHR data",
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Validation of an 18-item low-value prescribing tool against EMR review, VA data 2021, 2.8 million veterans 65+",
+   "summary": "A new 18-practice tool for measuring low-value prescribing in administrative data was validated against medical record review in VA data and found that 29%-41% of veterans aged 65 or older were exposed to at least one low-value prescribing practice, most often prolonged proton pump inhibitor use.",
+   "abstract": "Importance: Few tools to measure low-value care are validated or focus on low-value prescribing (LVP). To address this gap, we developed the Evaluating Opportunities to Decrease Low-Value Prescribing tool that includes 18 evidence-based LVP practices.\n\nObjective: To validate and apply the LVP tool to evaluate the use of LVP among older adults using administrative data.\n\nDesign, Setting, and Participants: This cross-sectional study assessed the specification validity of the LVP tool using an electronic medical record (EMR) review of Veterans Health Administration (VA) data from calendar year 2021 as the reference standard. Criteria developed in the tool were used to identify veterans aged 65 years or older exposed to each LVP practice using broadly inclusive and more restrictive definitions. An EMR review of randomly selected patients who met both the inclusive and restrictive criteria for each LVP practice was conducted to confirm a true-positive finding. The EMR reviews and analyses were conducted from December 2022 to October 2026.\n\nExposure: All 18 evidence-based LVP practices.\n\nMain Outcomes and Measures: To establish the specification validity for each LVP practice, the positive predictive value (PPV) for the inclusive and restrictive criteria, with a PPV target of 80%, was calculated. These criteria were then applied to determine the overall count and percentage of VA-enrolled veterans exposed to any LVP and the count and percentage for each LVP practice in calendar year 2021.\n\nResults: The primary sample included 2 804 246 veterans (mean [SD] age, 76.4 [6.7] years; 97.1% male). The inclusive criteria met the 80% PPV target for 15 LVP practices, while the restrictive criteria met this target for all 18 LVP practices. When applying the inclusive and restrictive criteria, 40.5% and 29.0% of veterans were exposed to 1 or more LVP practices, respectively. The most common LVP practice was prolonged use of proton pump inhibitors based on inclusive criteria (20.36%; 95% CI, 20.31%-20.41%) and restrictive criteria (19.00%; 95% CI, 18.95%-19.04%).\n\nConclusions and Relevance: This cross-sectional study validated the LVP tool and showed that LVP is prevalent among older veterans. The tool addresses a critical gap in measuring LVP, and its applications may guide efforts to reduce low-value care and improve health care value.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Measurement tool for low-value care, useful for health care value and spending research using administrative data.",
+   "doi": "10.1001/jamanetworkopen.2026.49985",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.49985"
+  },
+  {
+   "id": "R0266",
+   "added": "2026-12-23",
+   "title": "Intersectional Perinatal Disparities Among Ethnoracial Minority Same-Gender Couples",
+   "authors": "Tordoff DM, Leonard SA, McKenzie-Sampson S, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-22",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Sexual & gender minorities",
+    "Racial & ethnic minorities"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Vital statistics / birth records",
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Cohort of 2.6 million California live births 2016-2022, linked birth and discharge records",
+   "summary": "Using linked California birth and hospital discharge records, women in mother-mother couples had higher risks of postpartum hemorrhage and severe maternal morbidity than those in mother-father couples across ethnoracial groups, while elevated preterm birth and low birth weight risk appeared only among White mothers.",
+   "abstract": "Importance: Sexual minority (eg, lesbian bisexual, queer) and ethnoracially minoritized women face elevated risks of adverse perinatal outcomes. However, whether perinatal disparities by sexual minority status vary across ethnoracial groups remains unclear.\n\nObjective: To examine disparities in adverse perinatal outcomes among ethnoracially minoritized women in same-gender couples.\n\nDesign, Setting, and Participants: This cohort study used linked vital statistics and hospital discharge records of live births at 20 weeks’ gestation or later in California hospitals from 2016 through 2022. Analyses included births in which the birthing parent was designated as mother. Unlinked birth records, single mothers, records with missing maternal race and ethnicity, and records with maternal age of 55 years or older were excluded. Data analyses were conducted in June 2026.\n\nExposures: Parental structure (mother-mother couple vs mother-father couple) intersected with 5 ethnoracial groups: American Indian or Alaska Native, Asian, Black, Hispanic, and White.\n\nMain Outcomes and Measures: Maternal outcomes were postpartum hemorrhage (PPH) and severe maternal morbidity (SMM), which were obtained from hospital discharge data. Infant outcomes were preterm birth and low birth weight, which were obtained from birth certificates. Predicted probabilities and risk differences (RD) per 100 births were estimated from logistic regression models with an interaction term between parental structure and ethnoracial group.\n\nResults: Of the 2 646 133 live births in California from 2016 to 2022, there were 2 637 930 births (99.7%) to mother-father couples, 6307 births (0.2%) to mother-mother couples, and 1896 births (0.1%) to mother-parent couples. The median (IQR) maternal age was 30 (26-34) years. Maternal ethnoracial groups included 1.4% American Indian or Alaska Native; 16.9% Asian; 5.9% Black; 44.3% Hispanic; 31.1% White; and 0.5% multiracial, Pacific Islander, or other race. Women in mother-mother couples had higher predicted probabilities of PPH and SMM than women in mother-father couples across all ethnoracial groups, with highest risks among American Indian or Alaska Native mothers for PPH (9.3%; 95% CI, 5.25%-16.1%) and Black mothers for SMM (5.6%; 95% CI, 4.0%-8.0%). Within-group RDs were significant for PPH among Asian (2.0 [95% CI, 0.1-3.9] per 100 births), Hispanic (1.4 [95% CI, 0.4-2.5] per 100 births), and White mothers (1.8 [95% CI, 1.0-2.6] per 100 births) and for SMM among Hispanic (0.7 [95% CI, 0.1-1.5] per 100 births) and White mothers (0.8 [95% CI, 0.2-1.5] per 100 births). Infant outcomes followed a distinct pattern: among White mothers, mother-mother couples had elevated risk of preterm birth (RD, 1.3 [95% CI, 0.3-2.2] per 100 births) and low birth weight (RD, 0.8 [95% CI, 0.1-1.6] per 100 births), but elevated risk was not found among ethnoracially minoritized mothers.\n\nConclusions and Relevance: In this cohort study of California live births, ethnoracially minoritized women in same-gender couples had the highest absolute risk of PPH and SMM, whereas same-gender parental structure was associated with preterm birth and low birth weight only among White mothers. These findings highlight the importance of intersectional approaches to maternal health equity.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Intersectional analysis of perinatal disparities by sexual minority status and race and ethnicity, using population birth records.",
+   "doi": "10.1001/jamanetworkopen.2026.50207",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50207"
+  },
+  {
+   "id": "R0265",
+   "added": "2026-12-23",
+   "title": "Web-Based Checklist With Electronic Health Records to Identify Actionable Breast Cancer Risks",
+   "authors": "Eden KB, Bensching KL, Orwoll BE, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-22",
+   "topics": [
+    "Cancer Screening & Decision Modeling",
+    "Telehealth & Digital Health"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Digital health",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "EHR data",
+    "Primary survey / trial data"
+   ],
+   "priority": true,
+   "design": "Cross-sectional study, 958 women aged 40-74 invited via patient portal, academic internal medicine clinic",
+   "summary": "A web-based breast cancer risk checklist and decision aid integrated with the EHR had high uptake and identified 14.8% of women as meeting genetic counseling referral criteria, versus 5.4% found by EHR queries alone.",
+   "abstract": "Importance: Breast cancer screening and prevention guidelines rely on understanding patients’ risk factors; however, risk information in the electronic health record (EHR) is often incomplete, inaccurate, or outdated.\n\nObjective: To determine uptake of a web-based patient-reported breast cancer risk checklist and decision tool (the MammoScreen Decision Aid), and whether its integration with the EHR identifies additional women with clinically actionable risk factors than EHRs alone.\n\nDesign, Setting, and Participants: A cross-sectional study in an academic internal medicine clinic between February 1, 2023, and April 30, 2025, in patients eligible for screening mammography, aged 40 to 74 years with no prior diagnosis of breast or ovarian cancer, recruited to the study via an EHR patient portal (MyChart; Epic).\n\nExposures: Use of a web-based cancer risk checklist and decision tool integrated with patient EHRs.\n\nMain Outcomes and Measures: Main outcomes included use rates (completion of the decision aid) and patient-reported cancer-related family history and other clinically actionable breast cancer risk factors. Cancer-related family history identified through decision aid integration was compared with the EHR using medical record queries.\n\nResults: In this study of 958 female participants, the mean (SD) age was 58.6 (10.6) years. Of the 2686 patients invited to participate, 2224 (82.8%) read a patient portal invitation; 43.8% completed the invitation (974 of 2224), representing 92.1% (974 of 1057) of consenting patients. Excluding 16 ineligible patients, 43.4% (958 of 2208) responded, 32.6% (312 of 958) reported new risk information, 15.7% (150 of 958) reported clinically actionable risk factors, and 9.3% (89 of 958) were unsure about risk factors. Of participants with complete medical histories, the decision aid identified 14.8% (129 of 869) meeting criteria for genetic counseling referrals, compared with 5.4% (47 of 869) by EHR queries (difference, 9.4%; 95% CI, 7.2%-11.7%; P < .001).\n\nConclusions and Relevance: This cross-sectional study found that decision aid uptake was high and participants reported additional risk information not included in the EHR. This approach identified more than twice as many patients meeting criteria for genetic counseling referrals than EHRs alone.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Digital tool for risk-based breast cancer screening; shows how patient-reported data can close gaps in EHR risk information.",
+   "doi": "10.1001/jamanetworkopen.2026.50175",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50175"
+  },
+  {
+   "id": "R0264",
+   "added": "2026-12-23",
+   "title": "Veterans’ Experiences of Care in VA and Non-VA Emergency Departments",
+   "authors": "Egelfeld JR, Nevedal AL, Vashi AA",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-22",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Quality & safety",
+    "Delivery & organization",
+    "Access"
+   ],
+   "methods": [
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Veterans",
+    "Rural populations"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Qualitative interview study, 50 veterans with recent VA or non-VA ED visits",
+   "summary": "Semistructured interviews with 50 veterans compare experiences of VA and non-VA (community) emergency department care, as policy has expanded community care access. VA EDs were seen as culturally competent and better integrated but sometimes rigid or stigmatizing, while non-VA EDs offered prompt relief but felt fragmented and overcrowded.",
+   "abstract": "Importance: Recent policy changes have expanded veterans’ access to community-based emergency care in addition to services provided within the Department of Veterans Affairs (VA) health system. As veterans increasingly receive emergency care across both settings, understanding differences in their care experiences is important.\n\nObjective: To identify and compare factors shaping veterans’ experiences in VA and non-VA emergency departments (EDs).\n\nDesign, Setting, and Participants: This exploratory qualitative study used thematic saliency analysis grounded in a constructivist paradigm. Using purposeful criterion sampling, veterans with a recent VA or non-VA ED visit were recruited via the VA Corporate Data Warehouse and stratified by rurality, age, gender, and race and ethnicity to enhance diversity. Veterans participated in semistructured interviews, conducted between November 2018 and February 2020. Data analysis took place from January 2023 to September 2024.\n\nMain Outcomes and Measures: Outcomes of interest were perceptions of ED care quality, clinician interactions, and environmental factors. Following abductive coding, thematic saliency analysis incorporated both frequency (recurrence) and perceived impact (importance) to identify and compare experiential factors between VA and non-VA EDs.\n\nResults: The sample included 50 veterans (39 [78%] male; mean [SD] age, 61 [15] years), with 1 Asian veteran (2%), 10 Black or African American veterans (20%), and 39 White veterans (78%); 3 veterans (6%) identified as Hispanic or Latino and 47 veterans (94%) did not. Thirteen factors were salient to veterans’ ED experiences, clustered into 3 domains: (1) interactions with clinicians and care team, (2) ED environment, and (3) care management and quality. Positive factors across both settings included humanism, clinician competency, and ED capabilities. Wait times were salient as both a strength and a frustration in both settings, whereas stigma or prejudice and lack of validation were negative factors more commonly in VA EDs. VA EDs were culturally competent and better integrated, but at times rigid or stigmatizing; non-VA EDs offered prompt symptom relief and validation but were viewed as fragmented and overcrowded.\n\nConclusions and Relevance: In this qualitative study of 50 veterans, ED experiences were shaped by relational, environmental, and systemic factors. Trauma-informed communication training, shared decision-making, and strategies to reduce perceived stigma may improve care perceptions. Enhancing coordination and consistency across VA and non-VA systems is critical to building trust and improving outcomes for veteran patients.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Health services evidence on how veterans experience care across VA and community settings after expansions of community emergency care.",
+   "doi": "10.1001/jamanetworkopen.2026.50142",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50142"
+  },
+  {
+   "id": "R0263",
+   "added": "2026-12-23",
+   "title": "Biological Aging, Survival Beliefs, and Social Security Claiming",
+   "authors": "Tharp D",
+   "journal": "Health Economics",
+   "group": "Wiley",
+   "pub_date": "2026-12-21",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Insurance & financing"
+   ],
+   "methods": [
+    "Cohort study",
+    "Panel / fixed effects"
+   ],
+   "populations": [
+    "Older adults",
+    "Workers & labor force"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "HRS"
+   ],
+   "priority": false,
+   "design": "Panel analysis of 2,484 HRS respondents aged 62-70, Pace of Aging biomarker vs subjective survival expectations",
+   "summary": "The paper compares an objective biomarker of aging (Pace of Aging) with subjective survival expectations as predictors of when people claim Social Security. It follows 2,484 Health and Retirement Study respondents, measured before claiming, from age 62 to 70. Five-year mortality was 3.4% in the lowest quarter of Pace of Aging and 10.6% in the highest; people with faster aging expect shorter lives, but among those with similar self-rated health, Pace of Aging makes no detectable difference to expectations. The share claiming by 65 falls from 36.0% to 32.6% between the 25th and 75th percentiles of the gap between reported and life-table survival chances, but differs by only 1.1 points (95% CI -0.9 to 3.2) across the same percentiles of Pace of Aging. The author concludes that claiming aligns with survival expectations but not clearly with biological aging.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Links a health biomarker and subjective beliefs to a major retirement decision; relevant to health economics of aging and behavioral decision-making.",
+   "doi": "10.1002/hec.70198",
+   "link": "https://doi.org/10.1002/hec.70198"
+  },
+  {
+   "id": "R0262",
+   "added": "2026-12-23",
+   "title": "Online information is not sex education: Evidence from a Wikipedia access experiment in Malawi",
+   "authors": "Derksen L, Michaud-Leclerc C, Nordstrom A",
+   "journal": "Journal of Health Economics",
+   "group": "Elsevier",
+   "pub_date": "December 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Prevention & screening",
+    "Health outcomes",
+    "Digital health"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Malawi"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Individual-level RCT of Wikipedia access, 1,508 students in 4 Malawian boarding schools, with 5-7 year follow-up",
+   "summary": "The study tests whether giving secondary-school students access to Wikipedia corrects misinformation about HIV and pregnancy and changes sexual behavior. In four Malawian government boarding schools in 2017-18, 1,508 students in the final three years of secondary school were randomized (301 treated, 1,207 control); treated students browsed Wikipedia on supervised devices for about 29 hours on average, and surveys were repeated in the short run and 5-7 years later (85.3% long-run response). Fewer than 5% of students answered any HIV question correctly at the first endline and treatment effects on knowledge were near zero; long-run knowledge effects were also insignificant, and there were no significant effects on unprotected sex, HIV testing or most attitudes after multiple-hypothesis adjustment. HIV pages received only about 6 minutes of browsing per student, while brief direct messages raised correct answers in follow-up exercises. The authors conclude that online information access is not a substitute for targeted sex education. (Abstract not accessible; summary based on the February 2026 working-paper version.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Field experiment on information access and health knowledge and behavior in a low-income setting; a null result relevant to digital-information and health-promotion policy.",
+   "doi": "10.1016/j.jhealeco.2026.103213",
+   "link": "https://doi.org/10.1016/j.jhealeco.2026.103213"
+  },
+  {
+   "id": "R0261",
+   "added": "2026-12-23",
+   "title": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance",
+   "authors": "Dillender M",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Utilization",
+    "Cost & spending",
+    "Payment & reimbursement"
+   ],
+   "methods": [
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data",
+    "Commercial claims",
+    "Medicare data",
+    "Medicaid data"
+   ],
+   "priority": false,
+   "design": "Comparison of coverage sources during medical emergencies, linked Colorado administrative health care data",
+   "summary": "The paper asks how Medicare compares with private insurance and Medicaid in the care and spending it generates during medical emergencies, using linked administrative health care data from Colorado. Medicare is associated with about 9.5% more care (measured in relative value units) than private insurance and about 12.3% more than Medicaid. Relative to private insurance, Medicare lowers total costs by about 46% because its lower prices outweigh the additional care, and it also lowers patient out-of-pocket costs and financial risk; relative to Medicaid, Medicare raises total costs by about 27% and raises out-of-pocket costs. The author concludes that the source of coverage can strongly shape utilization and spending, and that higher utilization need not mean higher spending when payment rates differ widely across insurers. (Abstract not accessible verbatim; summary based on the NBER working paper page.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Health economics of insurance design: separates quantity and price effects of Medicare, Medicaid and private coverage on emergency care utilization, spending and financial risk.",
+   "doi": "10.3386/w36150",
+   "link": "https://doi.org/10.3386/w36150"
+  },
   {
    "id": "R0260",
    "added": "2026-12-22",
