@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-27 08:19",
-  "count": 299,
+  "generated": "2026-12-28 08:18",
+  "count": 300,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,47 @@
   }
  },
  "papers": [
+  {
+   "id": "R0302",
+   "added": "2026-12-28",
+   "title": "Scalable interventions to improve postnatal care and postpartum family planning use among adolescent and young first-time mothers: Evidence from a mixed methods cluster-randomized controlled trial in Bangladesh",
+   "authors": "Yahner M, Cook S, Elaraby S, Nitu, Mitu, Baird S, Seager J",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Behavioral & Experimental (Health)"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Delivery & organization",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "RCT / field experiment",
+    "Qualitative / mixed methods"
+   ],
+   "populations": [
+    "Women & maternal",
+    "Children & adolescents"
+   ],
+   "countries": [
+    "Bangladesh"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Mixed-methods cluster-randomized controlled trial, Bangladesh",
+   "summary": "The paper reports a mixed-methods cluster-randomized controlled trial in Bangladesh testing scalable community- and facility-level interventions intended to raise postnatal care use and postpartum family planning adoption among adolescent and young first-time mothers. The underlying CONNECT project (Save the Children and George Washington University, with the Ministry of Health and Family Welfare) ran in six upazilas of Noakhali and Madaripur districts and combined home visits with risk screening, courtyard meetings and invitation cards at community level with pre-discharge counseling and a postnatal care quality bundle at facilities. The project's June 2025 final report states that no statistically significant effects were found on the primary outcomes of postpartum family planning adoption and postnatal care uptake, while moderate depression among first-time mothers fell by 27% and family planning self-efficacy showed suggestive improvement. The report attributes limited impact to staff shortages, high workloads and under-resourced facilities. (Abstract not accessible; summary based on the article metadata and the CONNECT project's final report, whose figures may differ from the published paper.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "A cluster-randomized field evaluation of health-service uptake interventions for a disadvantaged group (young first-time mothers in a low-income setting), relevant to access disparities and experimental evidence on health behavior and service use.",
+   "doi": "10.1016/j.socscimed.2026.120177",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120177"
+  },
   {
    "id": "R0301",
    "added": "2026-12-27",
