@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-28 08:18",
-  "count": 300,
+  "generated": "2026-12-29 08:15",
+  "count": 307,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,262 @@
   }
  },
  "papers": [
+  {
+   "id": "R0309",
+   "added": "2026-12-29",
+   "title": "Performance pay and managerial tasks in healthcare – Experimental evidence from Zambia",
+   "authors": "Chibuye B, Hangoma P, Khadjavi M",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026",
+   "topics": [
+    "Behavioral & Experimental (Health)",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Workforce",
+    "Payment & reimbursement"
+   ],
+   "methods": [
+    "RCT / field experiment"
+   ],
+   "populations": [
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "Zambia"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Experiment on performance pay and managerial tasks among health workers, Zambia",
+   "summary": "This Social Science & Medicine article reports experimental evidence from Zambia on how performance pay affects managerial tasks in healthcare. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Experimental health-workforce economics on incentive pay in a low-income health system.",
+   "doi": "10.1016/j.socscimed.2026.120145",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120145"
+  },
+  {
+   "id": "R0308",
+   "added": "2026-12-29",
+   "title": "Delayed Discharge in Transition: Evidence from Canada on Shifting Risk Profiles Across Two Decades of Health Policy Reforms",
+   "authors": "Zargoush M, Ghazalbash S",
+   "journal": "Health Policy",
+   "group": "Elsevier",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Delivery & organization",
+    "Policy evaluation",
+    "Quality & safety"
+   ],
+   "methods": [
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Canada, delayed discharge risk profiles across two decades of health policy reforms",
+   "summary": "This Health Policy article examines delayed hospital discharge in Canada and how the risk profiles of affected patients shifted across two decades of health policy reforms. (Abstract not accessible; summary based on the title and Crossref metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Relevant to health system delivery and policy evaluation, since delayed discharge links hospital capacity to post-acute and long-term care policy.",
+   "doi": "10.1016/j.healthpol.2026.105880",
+   "link": "https://doi.org/10.1016/j.healthpol.2026.105880"
+  },
+  {
+   "id": "R0307",
+   "added": "2026-12-29",
+   "title": "Neighbourhood social mix and healthcare-seeking delay in stroke: a cross-sectional study in Gironde (southwestern France) using data from the ObA2 observatory, 2019",
+   "authors": "Mesa E, Lesaine E, Domecq S, et al.",
+   "journal": "BMJ Open",
+   "group": "BMJ Group",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "France"
+   ],
+   "data_sources": [
+    "Primary survey / trial data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional study, 860 acute stroke patients in 476 neighbourhoods, Aquitaine Stroke Observatory (ObA2), 2019",
+   "summary": "Cross-sectional study of 860 acute stroke patients from 476 neighbourhoods in the Bordeaux stroke unit in 2019, testing whether neighbourhood social mix in education or occupation is associated with symptoms-to-care delay. No statistically significant association was found, and the authors caution that the design and selected sample preclude a definitive conclusion.",
+   "abstract": "Objectives: We aim to examine the association between neighbourhood social mix in France and healthcare-seeking delay in acute stroke patients. Social mix refers to the co-existence of different social groups within a neighbourhood. It is hypothesised that social mix improves healthcare processes via social capital, social cohesion and health literacy. No study has examined the effect of social mix on acute stroke healthcare process; a critical determinant of stroke outcome.\n\nDesign: A cross-sectional study from the Aquitaine Stroke Observatory (ObA2).\n\nSetting: The stroke unit (neurovascular unit) of the Bordeaux University Hospital.\n\nParticipants: Overall, 1632 patients entered the study and 860 across 476 neighbourhoods were analysed. Inclusion criteria: patients admitted for a new acute stroke in 2019, aged ≥18 years and living in metropolitan France. Exclusion criteria: patients who refused to participate, who were treated for a transient ischaemic attack or for any other neurological disease.\n\nPrimary and secondary outcome measures: The primary outcome was the healthcare-seeking delay for stroke patients (symptoms-to-care time). No secondary outcome was measured.\n\nResults: No association was observed between healthcare-seeking delay and neighbourhood social mix in educational levels (β=0.05, 95% CI −24 to 46, p=0.76) or socio-professional categories (β=−0.01, 95% CI −22 to 26, p=0.97).\n\nConclusion: No statistically significant association was detected between neighbourhood social mix and healthcare-seeking delay among ObA2 stroke patients mainly from Gironde (district in southwestern France). However, the design and highly selected sample do not allow for a definitive conclusion on whether such a relationship truly exists. Considering the strength of the underlying hypotheses, the evidence from previous studies, and the fact that this is the first French study on the topic, further investigations are warranted. Clarifying this relationship is crucial, as any confirmed association would have significant implications for health, social and urban policies.",
+   "license": "CC BY-NC 4.0",
+   "relevance": "Tests a neighbourhood socioeconomic-composition mechanism for disparities in timely access to acute care.",
+   "doi": "10.1136/bmjopen-2026-121208",
+   "link": "https://doi.org/10.1136/bmjopen-2026-121208"
+  },
+  {
+   "id": "R0306",
+   "added": "2026-12-29",
+   "title": "Formulary Coverage and Access to Guideline-Recommended Supportive Oncology Medications in Medicare Part D",
+   "authors": "Jiang C, Tang Y, Lu CA, Jiao B, Shih YCT, Lin JK, Hu X",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-28",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Access",
+    "Pharmaceuticals",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Cross-sectional / survey",
+    "Descriptive trends"
+   ],
+   "populations": [
+    "Cancer patients & survivors",
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "Cross-sectional analysis of Q4 2025 CMS Part D public use files, 2,862 plans, 23 drugs",
+   "summary": "Research letter analyzing fourth-quarter 2025 CMS Medicare Part D formulary, plan and pricing files for 2,862 plans and 23 NCCN-recommended supportive oncology drugs (nonopioid analgesics, opioids, oral 5-HT3 antiemetics). All plans covered at least one nonopioid analgesic and 99.3% at least one short-acting opioid without prior authorization, but only 71.8% covered a long-acting opioid and 28.0% an antiemetic without prior authorization. Antiemetics had prior authorization in 72% to 99.9% of covering plans despite costing about $9 to $18 per month. The authors note that formulary files cannot capture actual beneficiary experience or out-of-pocket spending.",
+   "abstract": "This cross-sectional study of Medicaid Part D public data summarizes access to supportive care medications among Medicaid patients with cancer, with a focus on formulary coverage, prior authorization, and retail costs.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Documents insurance-design barriers (coverage gaps and prior authorization) to supportive cancer care in Medicare Part D.",
+   "doi": "10.1001/jamanetworkopen.2026.51391",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.51391"
+  },
+  {
+   "id": "R0305",
+   "added": "2026-12-29",
+   "title": "Pediatric Obesity and Labor Market Outcomes",
+   "authors": "Putri RR, Marcus C, Danielsson P, Hagman E",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-28",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Cohort study"
+   ],
+   "populations": [
+    "Children & adolescents",
+    "Workers & labor force",
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Nationwide register-based matched cohort, Swedish Childhood Obesity Treatment Register linked to national registers",
+   "summary": "Swedish nationwide cohort of 3,514 people treated for pediatric obesity and 16,809 matched population comparators, followed to age 25. Those with pediatric obesity were 6.5 percentage points less likely to be working and 5.8 points more likely to be on long-term medical leave; the working gap was not significant among the most educated.",
+   "abstract": "Importance: Pediatric obesity has been associated with adverse educational and health outcomes, but its impact on early labor market participation has been less studied, despite important implications for population health and social inequality.\n\nObjective: To examine whether pediatric obesity is associated with labor market participation at age 25 years, compared with matched population comparators.\n\nDesign, Setting, and Participants: This is a nationwide cohort study in Sweden with general population comparators. Children initiating obesity treatment and recorded in The Swedish Childhood Obesity Treatment Register between December 1994 and May 2015 and matched general population comparators were linked to mandatory national registers, with a median follow-up time to age 25 years of 11.0 years. Participants were children and adolescents with obesity aged 3 to 19 years. General population comparators were matched (ratio 1:5) based on sex, birth year, and residential area. Study data were analyzed from January to April 2026.\n\nExposure: Pediatric obesity according to International Obesity Task Force.\n\nMain Outcomes and Measures: Labor market participation at age 25 years was classified into 6 mutually exclusive categories: working, low-paid work, studying, parental leave, long-term medical leave, and welfare recipient or other.\n\nResults: This cohort study included 3514 individuals with pediatric obesity (1855 male [52.8%]) and 16 809 general population comparators (8897 [52.9%] male). The median (IQR) age at obesity treatment initiation was 14.0 (12.0-15.7) years. At age 25 years, individuals with a history of pediatric obesity were less likely to be working than population comparators (−6.5 percentage points [pp]; 95% CI, −8.3 to −4.6 pp) and more likely to be on long-term medical leave, (5.8 pp; 95% CI, 4.9 to 6.8 pp). Differences varied markedly by educational attainment: among individuals with the highest attained education, pediatric obesity was not associated with a lower probability of working, (−2.7 pp; 95% CI, −6.2 to 1.0 pp), while a small increase in long-term medical leave still was observed (3.3 pp; 95% CI, 2.1 to 4.7 pp).\n\nConclusions and Relevance: In this cohort study, pediatric obesity was associated with lower labor market participation and higher risk of long-term medical leave at age 25 years. These findings suggest that pediatric obesity may contribute to long-term socioeconomic disadvantages and health-associated exclusion from the labor market. Educational attainment appeared to mitigate some of these differences, highlighting the potential importance of educational and social support across the life course.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Links childhood health to early labor market outcomes and socioeconomic disadvantage, with education as a possible mitigating factor.",
+   "doi": "10.1001/jamanetworkopen.2026.50775",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50775"
+  },
+  {
+   "id": "R0304",
+   "added": "2026-12-29",
+   "title": "Socioeconomic Deprivation, Urbanicity, and Geographic Access to US Trauma Centers",
+   "authors": "Alvarado FJ, Helderop E, Williams T, et al.",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-28",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Equity",
+    "Delivery & organization"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Low-income",
+    "Rural populations"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "ACS / Census"
+   ],
+   "priority": false,
+   "design": "Cross-sectional geospatial study of 25,708 US ZCTAs, ADI and trauma center designations, multinomial logit with state fixed effects",
+   "summary": "Cross-sectional geospatial study linking neighborhood deprivation (Area Deprivation Index) to network-based travel time to level I or II trauma centers across 25,708 US zip code areas. Each 10-percentile increase in deprivation was associated with lower odds of being within 30 minutes of a level I or II center (OR 0.48 rural, 0.73 urban).",
+   "abstract": "Importance: Geographic proximity to trauma centers (TCs) is commonly used as a surrogate measure of trauma care access and system performance, yet distance-based metrics may not fully capture how socioeconomic deprivation intersects with access. Identifying where deprivation is concentrated across travel time strata may inform more equitable trauma system planning.\n\nObjective: To evaluate the association among neighborhood socioeconomic deprivation, urbanicity, and geographic access to level I or II TCs across the US.\n\nDesign, Setting, and Participants: This cross-sectional geospatial study used 2018 to 2022 US Census Bureau population data, 2020 Area Deprivation Index (ADI) data, and 2022 to 2025 TC designation data for contiguous US zip code tabulation areas (ZCTAs). Network-based travel times, estimated with historical traffic data, were categorized as less than 30 minutes, 30 to 60 minutes, or more than 60 minutes. ZCTAs lacking deprivation data were excluded.\n\nExposure: Neighborhood socioeconomic deprivation measured using the ADI.\n\nMain Outcomes and Measures: The primary outcome was travel time category to the nearest level I or II TC. Level I to III TC access was the secondary outcome. Multinomial logistic regression analysis with state fixed effects, fit separately for rural and urban ZCTAs, was used to evaluate associations.\n\nResults: This study included 325 232 210 US residents (ZCTA-level median age, 42.5 years [IQR, 38.2-47.7 years]; 50.5% female) in 25 708 ZCTAs (17 873 rural [69.5%] and 7835 urban [30.5%]) and 2966 TCs. A total of 9549 ZCTAs (37.1%) were less than 30 minutes from a level I or II TC, 7731 (30.1%) were 30 to 60 minutes away, and 8428 (32.8%) were more than 60 minutes away. In both rural and urban settings, mean ADI increased with travel time to the nearest level I or II TC (rural: 51.55 [95% CI, 50.77-52.33] for less than 30 minutes vs 71.17 [95% CI, 70.73-71.61] for more than 60 minutes; urban: 42.67 [95% CI, 42.04-43.30] vs 58.96 [95% CI, 56.31-61.61]) and was greatest among rural ZCTAs more than 60 minutes from a level I or II TC. In adjusted models using travel time of more than 60 minutes as the reference, each 10-percentile increase in deprivation was associated with lower odds of being less than 30 minutes from a level I or II TC in rural ZCTAs (odds ratio [OR], 0.48 [95% CI, 0.46-0.49]) and urban ZCTAs (OR, 0.73 [95% CI, 0.69-0.77]).\n\nConclusions and Relevance: In this cross-sectional study of US ZCTAs, socioeconomic neighborhood deprivation increased with travel time to level I or II TCs and was highest in the most remote rural areas. These findings support use of deprivation-sensitive metrics when evaluating access to definitive trauma care.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Shows that socioeconomic deprivation and geographic access to trauma care overlap, most strongly in remote rural areas, supporting deprivation-sensitive access metrics.",
+   "doi": "10.1001/jamanetworkopen.2026.50723",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50723"
+  },
+  {
+   "id": "R0303",
+   "added": "2026-12-29",
+   "title": "Use of the Regression Discontinuity Design for Causal Inference With Observational Data",
+   "authors": "Wang MC, Venkataramani AS",
+   "journal": "JAMA Internal Medicine",
+   "group": "JAMA Network",
+   "pub_date": "2026-12-28",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Regression discontinuity"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Methods tutorial (JAMA Guide to Statistics and Methods) on regression discontinuity",
+   "summary": "This JAMA Guide to Statistics and Methods article explains how regression discontinuity designs can estimate causal effects with observational data. It notes that clinical practice and health policy often rely on numeric cutoffs such as birth weight, age, a policy start date or an income level. The design compares outcomes for patients whose values fall just above or just below the cutoff and who are otherwise similar in baseline health and other attributes. The article cites Calonico, Cattaneo and Farrell (2020) on optimal bandwidth choice for robust bias-corrected inference. (Abstract not accessible; summary based on the article page introduction and metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Accessible guide to regression discontinuity, a core quasi-experimental design for evaluating threshold-based clinical rules and health policies.",
+   "doi": "10.1001/jamainternmed.2026.6799",
+   "link": "https://doi.org/10.1001/jamainternmed.2026.6799"
+  },
   {
    "id": "R0302",
    "added": "2026-12-28",
