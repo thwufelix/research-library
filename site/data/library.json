@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-29 08:15",
-  "count": 307,
+  "generated": "2026-12-30 08:30",
+  "count": 316,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,341 @@
   }
  },
  "papers": [
+  {
+   "id": "R0318",
+   "added": "2026-12-30",
+   "title": "Doing Regression Discontinuity Designs",
+   "authors": "Alberto Abadie, Joshua Angrist, Brigham Frandsen, Jörn-Steffen Pischke",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Regression discontinuity"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Methodological review chapter on RD designs",
+   "summary": "This chapter reviews regression discontinuity (RD) designs, whose use has grown rapidly since 2000. It covers practical pitfalls including manipulated or discrete running variables, bandwidth selection, and designs with multiple running variables and cutoffs. It also discusses estimation and inference, the use of covariates in RD, and extrapolation of effects away from the cutoff, with applications throughout. (Summary based on the NBER working paper page.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Up-to-date practitioner guide to RD by leading econometricians, directly useful for causal inference in health policy evaluation.",
+   "doi": "10.3386/w36203",
+   "link": "https://doi.org/10.3386/w36203"
+  },
+  {
+   "id": "R0317",
+   "added": "2026-12-30",
+   "title": "Intergenerational Correlation in Mortality: The Role of Chronic Conditions",
+   "authors": "Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Health outcomes",
+    "Equity"
+   ],
+   "methods": [
+    "Structural model",
+    "Cohort study"
+   ],
+   "populations": [
+    "Chronic disease patients"
+   ],
+   "countries": [
+    "Israel"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Linked parent-child administrative health data from Israel's largest health system, model-based decomposition",
+   "summary": "The paper asks how much of the intergenerational correlation in mortality is explained by the transmission of chronic conditions from parents to children. Using linked administrative data from Israel's largest healthcare system, the authors estimate how family history raises the risk of developing each condition and how each condition raises mortality risk, and combine these estimates in a model of life expectancy. Family history of common chronic conditions reduces life expectancy by several months. Intergenerational transmission of these conditions accounts for 9-15% of the intergenerational mortality correlation, with a stronger role among women than men. (Summary based on the NBER working paper page.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Quantifies a health channel in intergenerational persistence of mortality, relevant to the measurement of health inequality across generations.",
+   "doi": "10.3386/w36174",
+   "link": "https://doi.org/10.3386/w36174"
+  },
+  {
+   "id": "R0316",
+   "added": "2026-12-30",
+   "title": "Going for Broker? Intermediation in Health Insurance Markets",
+   "authors": "Anran Li, Tong Liu, Anthony T. Lo Sasso, Nicholas Tilipman",
+   "journal": "NBER Working Paper",
+   "group": "NBER",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Insurance & financing",
+    "Payment & reimbursement",
+    "Cost & spending"
+   ],
+   "methods": [
+    "Structural model"
+   ],
+   "populations": [
+    "Workers & labor force"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Structural model of broker intermediation, New York employer-sponsored insurance data",
+   "summary": "The paper studies whether insurance brokers raise or lower welfare in health insurance markets, weighing agency distortions against their effect on upstream insurer competition. Using a new dataset on employer-sponsored insurance in New York State, the authors document that brokers steer employers toward products that pay them higher commissions and contract selectively with insurers, which weakens competition. They estimate a structural model and simulate policies, finding that commission caps reduce steering but shrink broker-insurer networks and can raise prices, so welfare effects are non-monotonic. Regulating brokers' access to insurers yields larger gains than regulating commissions or advice, and brokers still create value relative to a market without intermediation. (Summary based on the NBER working paper page, which reports no numerical results.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Industrial-organization analysis of intermediaries in employer health insurance, informing broker commission regulation.",
+   "doi": "10.3386/w36206",
+   "link": "https://doi.org/10.3386/w36206"
+  },
+  {
+   "id": "R0315",
+   "added": "2026-12-30",
+   "title": "(How) Should Cost-Utility Analysis Accommodate Heterogeneity in Patient Preferences?",
+   "authors": "Shelagh M. Szabo, Evi Germeni, Neil Hawkins",
+   "journal": "Medical Decision Making",
+   "group": "HSR & medicine",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "WTP & Preference Elicitation"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Pharmaceuticals"
+   ],
+   "methods": [
+    "Cost-effectiveness analysis",
+    "Theoretical model"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Methodological framework with worked example and two HTA case illustrations",
+   "summary": "The paper proposes decision rules for when cost-utility analysis and HTA should allow treatments preferred by patient subgroups to be offered, extending Brazier et al's proposal to cover options more costly than the cost-effective choice. It suggests ancillary analyses such as incremental net monetary benefit, uptake, willingness to pay and qualitative work, illustrated with apremilast and long-acting cabotegravir.",
+   "abstract": "Background: Cost-utility analysis (CUA) identifies the intervention maximizing expected quality-adjusted life-years within available resources, using average general population preferences. It cannot accommodate heterogeneity in patient preferences, although individuals value treatment characteristics and outcomes differently, and shared decision making requires patients be offered a choice. Few health technology assessment (HTA) agencies explicitly consider preference heterogeneity, and some proscribe subgroups defined solely on them. Our objective was to extend Brazier et al’s proposal that treatments cheaper than the most cost-effective option be made available, by considering treatments more costly than the cost-effective option but remaining cost-effective relative to no treatment.\n\nMethods: Using a worked example of 3 treatments with 6 possible preference orderings for 2 active treatments and a default option, we identified when offering multiple treatments is consistent with technical efficiency and when deliberation is required. Decision rules were specified according to relative treatment costs.\n\nResults: Only 2 preference orderings require consideration—both where the nonrecommended treatment is preferred. Where that treatment is cheaper than the alternative these patients would otherwise select, or remains cost-effective against it, provision maximizes technical efficiency. Where it is neither, tradeoffs between individual utility and population opportunity costs require deliberation. We propose ancillary analyses to inform these discussions, including estimating incremental net monetary benefit, likely uptake, willingness to pay, and qualitative studies to explain observed heterogeneity. HTA assessments of apremilast for psoriasis and long-acting cabotegravir for preexposure prophylaxis illustrate the framework.\n\nConclusions: Considering patient treatment preferences is warranted on ethical, economic, and clinical grounds. Identifying preference subgroups remains difficult, as they are unobservable and most evidence derives from hypothetical choice tasks. The framework offers a starting point for incorporating preference heterogeneity within deliberative HTA processes.",
+   "license": "CC BY 4.0",
+   "relevance": "Methodological contribution on integrating patient preference heterogeneity and willingness to pay into cost-effectiveness decision rules.",
+   "doi": "10.1177/0272989x261513117",
+   "link": "https://doi.org/10.1177/0272989X261513117"
+  },
+  {
+   "id": "R0314",
+   "added": "2026-12-30",
+   "title": "Air Emergency Medical Transportation and Debt After Traumatic Injuries Before the No Surprises Act",
+   "authors": "John W. Scott, Cody L. Mullens, ... Mark R. Hemmila",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Insurance & financing",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Event study",
+    "Cohort study"
+   ],
+   "populations": [],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Hospital discharge / admin data"
+   ],
+   "priority": false,
+   "design": "Entropy-balanced event-study DiD, Michigan trauma registry linked to credit reports",
+   "summary": "This cohort study links 10,875 Michigan trauma patients injured in 2019-2020 to quarterly credit reports and uses an entropy-balanced event-study difference-in-differences model to compare medical debt after air versus ground EMS transport. Air EMS was associated with $1,325 more medical debt in collections at 18 months, driven by larger rather than more frequent debt and concentrated among privately insured patients.",
+   "abstract": "Importance: Air ambulance transport can be lifesaving, but charges routinely exceed $40 000. Patients have little choice in transport mode, and whether these charges are followed by lasting financial harm is not known.\n\nObjective: To examine whether air emergency medical services (EMS) transport, compared with ground EMS transport, is associated with higher medical debt after traumatic injury before the federal No Surprises Act.\n\nDesign, Setting, and Participants: This retrospective cohort study included adult trauma patients transported by air or ground EMS to 19 Michigan level I or II trauma centers. Injuries occurred from January 1, 2019, to December 31, 2020, before the No Surprises Act; registry data were linked to quarterly consumer credit reports from 2018 through mid-2022. Data were analyzed from January to September 2026.\n\nExposure: Air EMS vs ground EMS transport.\n\nMain Outcomes and Measures: The primary outcome was medical debt in collections, measured quarterly through 18 months after injury. An entropy-balanced event study difference-in-differences model estimated differences in debt trajectories. Secondary analyses separated the rate of developing increased debt from its magnitude; payer-stratified analyses were exploratory.\n\nResults: Among 10 875 patients (331 air EMS and 10 544 ground EMS), the median (IQR) age was 61 (41-75) years, and 4690 (43.1%) were female. Mean (SD) 18-month change in medical debt was $1660 ($12 493) in the air EMS group and $237 ($3895) in the ground EMS group. Air EMS transport was associated with $1325 higher medical debt in collections at 18 months (95% CI, $573-$2077; P = .002), first evident at 9 months and widening thereafter. An increase in debt occurred in 73 air EMS patients (22.1%) and 1798 ground EMS patients (17.1%) (adjusted difference, −0.1 percentage points; 95% CI, −4.1 to 3.9 percentage points; P = .96). Among the 1871 patients (17.2%) whose debt increased, air EMS transport was associated with $8350 more debt (95% CI, $1742-$14 957; P = .02). The association was only significant among privately insured patients ($14 629; 95% CI, $3675-$25 583; P = .01).\n\nConclusions and Relevance: In this single-state cohort study of patients injured before the No Surprises Act, air EMS transport was associated with larger, not more frequent, medical debt over 18 months. Ensuring that lifesaving transport does not leave patients with lasting financial harm should be a priority for policymakers, payers, and trauma systems.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Quasi-experimental evidence on financial harm from surprise air ambulance billing, providing a pre-No Surprises Act baseline for policy evaluation.",
+   "doi": "10.1001/jamanetworkopen.2026.50860",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50860"
+  },
+  {
+   "id": "R0313",
+   "added": "2026-12-30",
+   "title": "Health Care Coverage, Access, and Affordability Among Adult Immigrant Cancer Survivors in the US",
+   "authors": "John W. J. Pottow, Mokshad Gaonkar, ... Patricia Mae G. Santos",
+   "journal": "JAMA Network Open",
+   "group": "JAMA Network",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Access",
+    "Insurance & financing",
+    "Utilization",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Immigrants & refugees",
+    "Cancer patients & survivors"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "NHIS"
+   ],
+   "priority": false,
+   "design": "Survey study (research letter), NHIS 2019-2024, 22,106 cancer survivors",
+   "summary": "Using 2019-2024 National Health Interview Survey data on 22,106 adult cancer survivors, this research letter compares insurance, affordability and care use of noncitizens and non-US-born citizens with US-born citizens in adjusted logistic models. Noncitizens had higher odds of being uninsured (aOR 3.12), having Medicaid (aOR 2.33) and reporting difficulty paying for care (aOR 1.91), and non-US-born citizens also had higher odds of Medicaid and payment difficulty, while most utilization outcomes were similar.",
+   "abstract": "This survey study assesses insurance, financial barriers, and health care utilization among immigrant cancer survivors in the US compared with US-born and non–US-born citizens.",
+   "license": "CC license (open-access journal)",
+   "relevance": "Documents nativity- and citizenship-based gaps in coverage and financial hardship among cancer survivors, relevant to disparities in access.",
+   "doi": "10.1001/jamanetworkopen.2026.50802",
+   "link": "https://doi.org/10.1001/jamanetworkopen.2026.50802"
+  },
+  {
+   "id": "R0312",
+   "added": "2026-12-30",
+   "title": "Dental Coverage, Access, and Financial Protection Among Medicare Beneficiaries With and Without Dual Eligibility",
+   "authors": "Hawazin W. Elani, Meriem Fouad, Benjamin D. Sommers, Renuka Tipirneni, Eric T. Roberts",
+   "journal": "Health Services Research",
+   "group": "HSR & medicine",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Health Econ & Cost-Effectiveness"
+   ],
+   "hsr": [
+    "Access",
+    "Utilization",
+    "Insurance & financing",
+    "Cost & spending",
+    "Equity"
+   ],
+   "methods": [
+    "Cross-sectional / survey"
+   ],
+   "populations": [
+    "Older adults",
+    "Low-income"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "Pooled cross-sectional IPW with regression adjustment, MCBS 2015-2023",
+   "summary": "The study compares dental care access, use, oral health and out-of-pocket spending across dental coverage sources among Medicare beneficiaries with and without dual Medicaid eligibility. It pools Medicare Current Beneficiary Survey data from 2015 to 2023 on community-dwelling beneficiaries aged 65 and older (53,153 non-dual and 5,071 dual-eligible person-years) and uses inverse probability weighting with regression adjustment. Among non-dual beneficiaries, traditional Medicare with private supplemental dental coverage was associated with 14.1 percentage points higher preventive dental use than Medicare Advantage (MA) dental benefits (95% CI 11.4-16.9) but higher out-of-pocket spending. Among dual-eligible beneficiaries, having no dental coverage was associated with an 11.7 point lower likelihood of getting dental care without cost barriers and 18.7 points worse oral health than MA dental benefits, while D-SNPs did not differ significantly from conventional MA plans. The authors conclude that MA dental benefits reduce cost barriers for duals relative to no coverage but D-SNPs offer no measurable advantage.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Evidence on insurance design and financial protection for low-income older adults, relevant to disparities in access by dual-eligibility status.",
+   "doi": "10.1111/1475-6773.70202",
+   "link": "https://doi.org/10.1111/1475-6773.70202"
+  },
+  {
+   "id": "R0311",
+   "added": "2026-12-30",
+   "title": "Changes in Hospice Operating Expenses Following Private Equity Acquisition of Hospice Agencies",
+   "authors": "Alexander E. Soltoff, Xin Hu, Ilana Graetz, Dunc Williams, Dio Kavalieratos, Robert Tyler Braun",
+   "journal": "Health Services Research",
+   "group": "HSR & medicine",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Econ & Cost-Effectiveness",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Cost & spending",
+    "Delivery & organization",
+    "Quality & safety",
+    "Workforce"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Event study",
+    "Panel / fixed effects"
+   ],
+   "populations": [
+    "Older adults"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "Medicare data"
+   ],
+   "priority": false,
+   "design": "DiD event study, Medicare hospice cost reports 2015-2022, 722 for-profit hospices",
+   "summary": "The study estimates how private equity (PE) acquisition of hospice agencies changes operating expenses. It applies a difference-in-differences event-study design to Medicare Cost Reports from 2015 to 2022, identifying acquisitions from Irving Levin Associates and CMS ownership files, with 234 PE-acquired and 488 never-acquired for-profit hospices. PE acquisition was associated with a $5.5 (6.6%) decrease in direct patient care spending per patient-day (95% CI -$8.5 to -$2.6) and no significant change in total operating expenses. The reductions were concentrated among three firms responsible for 43% of acquisitions, whose hospices cut direct patient care spending by $14.5 per patient-day (15.9%) while raising general service spending by $13.6 (17.0%); acquisitions by other PE firms were associated with a $6.1 (7.7%) decrease in general service expenses. The authors interpret this as a reallocation from clinical care toward administrative functions among those firms and call for better staffing reporting.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Causal evidence on market structure and ownership in post-acute care, showing heterogeneous effects across PE acquirers using Medicare cost reports.",
+   "doi": "10.1111/1475-6773.70203",
+   "link": "https://doi.org/10.1111/1475-6773.70203"
+  },
+  {
+   "id": "R0310",
+   "added": "2026-12-30",
+   "title": "The Impact of Nurse Practitioner Scope of Practice Laws on Primary Care Access: A Causal Analysis",
+   "authors": "Kun Huang",
+   "journal": "Health Services Research",
+   "group": "HSR & medicine",
+   "pub_date": "December 29, 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Access",
+    "Workforce",
+    "Prevention & screening",
+    "Equity",
+    "Policy evaluation"
+   ],
+   "methods": [
+    "Difference-in-differences",
+    "Event study",
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Racial & ethnic minorities",
+    "Health workers & physicians"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "data_sources": [
+    "BRFSS"
+   ],
+   "priority": false,
+   "design": "Staggered DiD and event study of state NP scope-of-practice reforms, BRFSS",
+   "summary": "The study asks whether state reforms expanding nurse practitioner (NP) scope-of-practice autonomy improve access to primary care and use of preventive care, with attention to racial and ethnic disparities. It uses Behavioral Risk Factor Surveillance System data linked to state-level controls from the Bureau of Labor Statistics, FRED and the Area Health Resources Files, and estimates difference-in-differences and event-study models across US states. Expanding NP autonomy was associated with a 0.7 percentage point higher probability of having a personal primary care provider (p<0.01). Under wild cluster bootstrap inference the gain was significant only for White respondents (0.8 percentage points), while initial estimates for Asian (increase) and Hispanic (decrease) respondents lost significance and no change was found for Black respondents. The author concludes that the reforms modestly improve overall access but alone may not close racial and ethnic gaps in primary care access.",
+   "abstract": "",
+   "license": "",
+   "relevance": "Quasi-experimental policy evaluation of workforce regulation with explicit disparity analysis and wild cluster bootstrap inference across a small number of treated states.",
+   "doi": "10.1111/1475-6773.70193",
+   "link": "https://doi.org/10.1111/1475-6773.70193"
+  },
   {
    "id": "R0309",
    "added": "2026-12-29",
