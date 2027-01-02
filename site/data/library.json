@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2027-01-01 08:15",
-  "count": 329,
+  "generated": "2027-01-02 08:09",
+  "count": 331,
   "topics": [
    "Cancer Screening & Decision Modeling",
    "Health Econ & Cost-Effectiveness",
@@ -144,6 +144,74 @@
   }
  },
  "papers": [
+  {
+   "id": "R0333",
+   "added": "2027-01-02",
+   "title": "What is missing was already there: the multilevel analysis of individual heterogeneity and discriminatory accuracy as a conceptual framework",
+   "authors": "Merlo J",
+   "journal": "Social Science & Medicine",
+   "group": "HSR & medicine",
+   "pub_date": "December 2026",
+   "topics": [
+    "Health Inequality & Disparities",
+    "Causal Inference & Econometrics"
+   ],
+   "hsr": [
+    "Equity"
+   ],
+   "methods": [
+    "Theoretical model"
+   ],
+   "populations": [],
+   "countries": [],
+   "data_sources": [],
+   "priority": false,
+   "design": "Conceptual/methodological paper on MAIHDA",
+   "summary": "This single-author paper by Juan Merlo in Social Science & Medicine presents the multilevel analysis of individual heterogeneity and discriminatory accuracy (MAIHDA) as a conceptual framework, as its title states. MAIHDA is an approach used in intersectional studies of health disparities that places individuals within strata and examines between-stratum variance and how well strata discriminate individual outcomes. The indexed keywords are individual heterogeneity, discriminatory accuracy, multilevel analysis and health disparities. (Abstract not accessible; summary based on the title, Crossref and OpenAlex metadata.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Methodological contribution on quantifying heterogeneity within and between social strata in health inequality research, relevant to intersectional disparities analysis.",
+   "doi": "10.1016/j.socscimed.2026.120190",
+   "link": "https://doi.org/10.1016/j.socscimed.2026.120190"
+  },
+  {
+   "id": "R0332",
+   "added": "2027-01-02",
+   "title": "Can Cash Incentives Counteract Uncertainty? Lessons from Greece’s Fertility Policy during COVID-19",
+   "authors": "Mavropoulos G, Kyriopoulos I, Mossialos E, Panagiotidis T",
+   "journal": "SSM - Population Health",
+   "group": "Public health",
+   "pub_date": "December 2026",
+   "topics": [
+    "Causal Inference & Econometrics",
+    "Health Inequality & Disparities"
+   ],
+   "hsr": [
+    "Policy evaluation",
+    "Health outcomes"
+   ],
+   "methods": [
+    "Event study",
+    "Panel / fixed effects",
+    "Natural / quasi-experiment"
+   ],
+   "populations": [
+    "Women & maternal"
+   ],
+   "countries": [
+    "Greece",
+    "Multi-country"
+   ],
+   "data_sources": [],
+   "priority": false,
+   "design": "Panel event study, Eurostat regional data, Greek vs other European regions",
+   "summary": "The study examines whether Greece's lump-sum birth allowance, enacted in 2020 as the COVID-19 pandemic began, was associated with regional fertility rates under heightened uncertainty. Using Eurostat regional data in a panel event study framework, the authors compare Greek regions with other European regions. They report a positive, statistically significant short-term effect of the allowance on regional fertility, strongest and most persistent in regions whose fertility declined in 2021; without the allowance, the total fertility rate in some Greek regions would have been 7.7% lower. The authors conclude that the allowance mainly cushioned pandemic-related fertility declines rather than inducing additional births, with results robust to controls, propensity score matching and placebo treatment years (2017, 2018). (Summary based on the abstract indexed by OpenAlex.)",
+   "abstract": "",
+   "license": "",
+   "relevance": "Quasi-experimental evaluation of a cash-transfer family policy using an event study design with placebo tests; relevant to policy evaluation methods and population health.",
+   "doi": "10.1016/j.ssmph.2026.102012",
+   "link": "https://doi.org/10.1016/j.ssmph.2026.102012"
+  },
   {
    "id": "R0331",
    "added": "2027-01-01",
